@@ -6,6 +6,7 @@
 **Итоговый отчёт:** [`report/ОТЧЁТ.md`](report/ОТЧЁТ.md)
 **Журнал итераций:** [`research_log.md`](research_log.md)
 **Источники:** [`sources.md`](sources.md)
+**Права и порядок удаления данных:** [`NOTICE.md`](NOTICE.md)
 
 ## Что здесь есть
 

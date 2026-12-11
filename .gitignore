@@ -4,16 +4,6 @@ __pycache__/
 *.py[cod]
 .pytest_cache/
 
-# Данные с полными текстами комментариев не публикуются (см. data/README.md)
-data/raw/html/
-data/raw/corpus_raw.jsonl
-data/interim/comments_clean.jsonl
-data/interim/lectures_text.json
-data/processed/corpus.jsonl
-data/processed/tokens*.jsonl
-data/gold/doc_texts.json
-data/gold/sample_texts.txt
-
 # Прочее
 *.log
 .DS_Store
