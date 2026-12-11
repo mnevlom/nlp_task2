@@ -1,0 +1,55 @@
+{
+  "cases": [
+    {
+      "text": "У агента другой ключ API.",
+      "target": "ключ",
+      "expected": "credential",
+      "predicted": "credential",
+      "subset": "synthetic",
+      "ok": true
+    },
+    {
+      "text": "В лесу бьёт ключ.",
+      "target": "ключ",
+      "expected": "spring",
+      "predicted": "spring",
+      "subset": "synthetic",
+      "ok": true
+    },
+    {
+      "text": "Код лежит в репе.",
+      "target": "репе",
+      "expected": "repo",
+      "predicted": "repo",
+      "subset": "synthetic",
+      "ok": true
+    },
+    {
+      "text": "В репе много витаминов.",
+      "target": "репе",
+      "expected": "vegetable",
+      "predicted": "vegetable",
+      "subset": "synthetic",
+      "ok": true
+    },
+    {
+      "text": "Сделайте мелкую репу в Гите, дате тестовое.",
+      "target": "репу",
+      "expected": "repo",
+      "predicted": "repo",
+      "subset": "natural:30114750",
+      "ok": true
+    },
+    {
+      "text": "его можно найти в моем репо в бранче publish",
+      "target": "репо",
+      "expected": "repo",
+      "predicted": "repo",
+      "subset": "natural:30562060",
+      "ok": true
+    }
+  ],
+  "n": 6,
+  "ok": 6,
+  "accuracy": 1.0
+}

@@ -1,0 +1,109 @@
+# 15 диагностических примеров. Это НЕ цитаты Хабра, а сконструированные
+# минимальные пары и микро-диалоги (is_synthetic=true).
+# Формат тот же: surface|lemma|UPOS|Feats|alt|note
+###syn01|Вайбкодеры закоммитили фиксы.
+Вайбкодеры|вайбкодер|NOUN|Animacy=Anim,Case=Nom,Gender=Masc,Number=Plur||кандидат в неологизмы, словарной нормы нет
+закоммитили|закоммитить|VERB|Aspect=Perf,Mood=Ind,Number=Plur,Tense=Past,VerbForm=Fin||профессиональный жаргонизм
+фиксы|фикс|NOUN|Animacy=Inan,Case=Acc,Gender=Masc,Number=Plur||жаргонизм
+.|.|PUNCT||
+###syn02|Агент завайбкодил прототип.
+Агент|агент|NOUN|Animacy=Anim,Case=Nom,Gender=Masc,Number=Sing|
+завайбкодил|завайбкодить|VERB|Aspect=Perf,Mood=Ind,Gender=Masc,Number=Sing,Tense=Past,VerbForm=Fin||окказионализм, словообразовательно правильный
+прототип|прототип|NOUN|Animacy=Inan,Case=Acc,Gender=Masc,Number=Sing|
+.|.|PUNCT||
+###syn03|Оркестратор спавнит сабагентов.
+Оркестратор|оркестратор|NOUN|Animacy=Anim,Case=Nom,Gender=Masc,Number=Sing|
+спавнит|спавнить|VERB|Aspect=Imp,Mood=Ind,Number=Sing,Person=3,Tense=Pres,VerbForm=Fin||сленговый заимствованный глагол
+сабагентов|сабагент|NOUN|Animacy=Anim,Case=Acc,Gender=Masc,Number=Plur|NOUN:Case=Gen|Gen/Acc омонимия у одушевлённых
+.|.|PUNCT||
+###syn04|Это какой-то JS-слоп.
+Это|это|PRON|Case=Nom,Gender=Neut,Number=Sing|DET|
+какой-то|какой-то|DET|Case=Nom,Gender=Masc,Number=Sing|
+JS-слоп|JS-слоп|NOUN|Animacy=Inan,Case=Nom,Gender=Masc,Number=Sing||латиница + кириллица в одном дефисном токене
+.|.|PUNCT||
+###syn05|Настройки модели слетели.
+Настройки|настройка|NOUN|Animacy=Inan,Case=Nom,Gender=Fem,Number=Plur|NOUN:Case=Gen,Number=Sing|«настройки» = им. мн. при сказуемом «слетели»
+модели|модель|NOUN|Animacy=Inan,Case=Gen,Gender=Fem,Number=Sing|NOUN:Case=Nom,Number=Plur|
+слетели|слететь|VERB|Aspect=Perf,Mood=Ind,Number=Plur,Tense=Past,VerbForm=Fin|
+.|.|PUNCT||
+###syn06|Мы сравнили модели.
+Мы|мы|PRON|Case=Nom,Number=Plur,Person=1|
+сравнили|сравнить|VERB|Aspect=Perf,Mood=Ind,Number=Plur,Tense=Past,VerbForm=Fin|
+модели|модель|NOUN|Animacy=Inan,Case=Acc,Gender=Fem,Number=Plur|NOUN:Case=Gen,Number=Sing|вин. мн. при переходном глаголе
+.|.|PUNCT||
+###syn07|Агент собрал данные.
+Агент|агент|NOUN|Animacy=Anim,Case=Nom,Gender=Masc,Number=Sing|
+собрал|собрать|VERB|Aspect=Perf,Mood=Ind,Gender=Masc,Number=Sing,Tense=Past,VerbForm=Fin|
+данные|данные|NOUN|Animacy=Inan,Case=Acc,Gender=Neut,Number=Plur||pluralia tantum
+.|.|PUNCT||
+###syn08|Данные агенту инструкции устарели.
+Данные|данный|VERB|Animacy=Inan,Aspect=Perf,Case=Nom,Number=Plur,Tense=Past,VerbForm=Part,Voice=Pass|ADJ|причастие «данные (кем-то)»
+агенту|агент|NOUN|Animacy=Anim,Case=Dat,Gender=Masc,Number=Sing|
+инструкции|инструкция|NOUN|Animacy=Inan,Case=Nom,Gender=Fem,Number=Plur|
+устарели|устареть|VERB|Aspect=Perf,Mood=Ind,Number=Plur,Tense=Past,VerbForm=Fin|
+.|.|PUNCT||
+###syn09|У агента другой ключ API.
+У|у|ADP|Case=Gen|
+агента|агент|NOUN|Animacy=Anim,Case=Gen,Gender=Masc,Number=Sing|
+другой|другой|ADJ|Case=Nom,Degree=Pos,Gender=Masc,Number=Sing|
+ключ|ключ|NOUN|Animacy=Inan,Case=Nom,Gender=Masc,Number=Sing||значение «credential»
+API|API|X||NOUN|латинское несклоняемое, приложение к «ключ»
+.|.|PUNCT||
+###syn10|В лесу бьёт ключ.
+В|в|ADP|Case=Loc|
+лесу|лес|NOUN|Animacy=Inan,Case=Loc,Gender=Masc,Number=Sing|
+бьёт|бить|VERB|Aspect=Imp,Mood=Ind,Number=Sing,Person=3,Tense=Pres,VerbForm=Fin|
+ключ|ключ|NOUN|Animacy=Inan,Case=Nom,Gender=Masc,Number=Sing||значение «родник»
+.|.|PUNCT||
+###syn11|Код лежит в репе.
+Код|код|NOUN|Animacy=Inan,Case=Nom,Gender=Masc,Number=Sing|
+лежит|лежать|VERB|Aspect=Imp,Mood=Ind,Number=Sing,Person=3,Tense=Pres,VerbForm=Fin|
+в|в|ADP|Case=Loc|
+репе|репа|NOUN|Animacy=Inan,Case=Loc,Gender=Fem,Number=Sing||сленговое «репозиторий», словарная лемма «репа»
+.|.|PUNCT||
+###syn12|В репе много витаминов.
+В|в|ADP|Case=Loc|
+репе|репа|NOUN|Animacy=Inan,Case=Loc,Gender=Fem,Number=Sing|
+много|много|ADV||NUM|
+витаминов|витамин|NOUN|Animacy=Inan,Case=Gen,Gender=Masc,Number=Plur|
+.|.|PUNCT||
+###syn13|Файл лежит в ~/repo/api-keys.yaml, проверь https://habr.com/ru/articles/1/
+Файл|файл|NOUN|Animacy=Inan,Case=Nom,Gender=Masc,Number=Sing|
+лежит|лежать|VERB|Aspect=Imp,Mood=Ind,Number=Sing,Person=3,Tense=Pres,VerbForm=Fin|
+в|в|ADP|Case=Loc|
+~/repo/api-keys.yaml|~/repo/api-keys.yaml|X|||путь одним токеном: не словоформа
+,|,|PUNCT||
+проверь|проверить|VERB|Aspect=Perf,Mood=Imp,Number=Sing,Person=2,VerbForm=Fin|
+https://habr.com/ru/articles/1/|https://habr.com/ru/articles/1/|X|||URL одним токеном
+###syn14|— Он починил? — Починил. — А тесты? — Тоже.
+—|—|PUNCT||
+Он|он|PRON|Case=Nom,Gender=Masc,Number=Sing,Person=3|
+починил|починить|VERB|Aspect=Perf,Mood=Ind,Gender=Masc,Number=Sing,Tense=Past,VerbForm=Fin|
+?|?|PUNCT||
+—|—|PUNCT||
+Починил|починить|VERB|Aspect=Perf,Mood=Ind,Gender=Masc,Number=Sing,Tense=Past,VerbForm=Fin||эллипсис подлежащего
+.|.|PUNCT||
+—|—|PUNCT||
+А|а|CCONJ||
+тесты|тест|NOUN|Animacy=Inan,Case=Nom,Gender=Masc,Number=Plur||эллипсис предиката «[починил ли он] тесты»
+?|?|PUNCT||
+—|—|PUNCT||
+Тоже|тоже|ADV||PART|эллипсис «тоже [починил]»
+.|.|PUNCT||
+###syn15|Агент поправил конфиг, но он всё равно падал: видимо, он читал старый.
+Агент|агент|NOUN|Animacy=Anim,Case=Nom,Gender=Masc,Number=Sing|
+поправил|поправить|VERB|Aspect=Perf,Mood=Ind,Gender=Masc,Number=Sing,Tense=Past,VerbForm=Fin|
+конфиг|конфиг|NOUN|Animacy=Inan,Case=Acc,Gender=Masc,Number=Sing|
+,|,|PUNCT||
+но|но|CCONJ||
+он|он|PRON|Case=Nom,Gender=Masc,Number=Sing,Person=3||«он» = конфиг, не агент
+всё|всё|PART||ADV|в составе «всё равно»
+равно|равно|PART||ADV|в составе «всё равно»
+падал|падать|VERB|Aspect=Imp,Mood=Ind,Gender=Masc,Number=Sing,Tense=Past,VerbForm=Fin|
+:|:|PUNCT||
+видимо|видимо|ADV||
+,|,|PUNCT||
+он|он|PRON|Case=Nom,Gender=Masc,Number=Sing,Person=3|
+читал|читать|VERB|Aspect=Imp,Mood=Ind,Gender=Masc,Number=Sing,Tense=Past,VerbForm=Fin|
+старый|старый|ADJ|Case=Acc,Degree=Pos,Gender=Masc,Number=Sing||эллипсис «старый [конфиг]»
+.|.|PUNCT||

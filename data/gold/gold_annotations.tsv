@@ -1,0 +1,551 @@
+# Эталон для 12 случайных комментариев (dev 6 / holdout 6).
+# Формат: surface|lemma|UPOS|Feats|alt|note
+# Feats — через запятую в алфавитном порядке: Animacy, Aspect, Case, Degree,
+#   Gender, Mood, Number, Person, Tense, Variant, VerbForm, Voice.
+# Леммы даны в орфографической норме (с ё); расхождение только по ё
+# разбирается в отчёте отдельно и не считается морфологической ошибкой.
+# Разметка выполнена LLM (MultiTool) как предварительная экспертная:
+# студенту следует проверить спорные места, они помечены note=TODO-CHECK.
+### 30114946
+Проблемы|проблема|NOUN|Animacy=Inan,Case=Nom,Gender=Fem,Number=Plur|
+с|с|ADP||
+чтением|чтение|NOUN|Animacy=Inan,Case=Ins,Gender=Neut,Number=Sing|
+были|быть|VERB|Aspect=Imp,Mood=Ind,Number=Plur,Tense=Past,VerbForm=Fin|
+и|и|CCONJ||
+раньше|раньше|ADV||
+,|,|PUNCT||
+примерно|примерно|ADV||
+у|у|ADP||
+каждого|каждый|DET|Animacy=Anim,Case=Gen,Gender=Masc,Number=Sing|
+второго|второй|ADJ|Animacy=Anim,Case=Gen,Gender=Masc,Number=Sing|NOUN|субстантивация порядкового числительного
+.|.|PUNCT||
+И|и|CCONJ||
+по|по|ADP||
+всей|весь|DET|Case=Dat,Gender=Fem,Number=Sing|
+видимости|видимость|NOUN|Animacy=Inan,Case=Dat,Gender=Fem,Number=Sing|
+,|,|PUNCT||
+теперь|теперь|ADV||
+ИИ|ИИ|NOUN|Animacy=Inan,Case=Nom,Gender=Masc,Number=Sing|PROPN|неизменяемая аббревиатура
+эту|этот|DET|Case=Acc,Gender=Fem,Number=Sing|
+ситуацию|ситуация|NOUN|Animacy=Inan,Case=Acc,Gender=Fem,Number=Sing|
+сильно|сильно|ADV||
+усугубляет|усугублять|VERB|Aspect=Imp,Mood=Ind,Number=Sing,Person=3,Tense=Pres,VerbForm=Fin|
+.|.|PUNCT||
+### 30116690
+Автору|автор|NOUN|Animacy=Anim,Case=Dat,Gender=Masc,Number=Sing|
+:|:|PUNCT||
+а|а|PART||CCONJ|вопрос с оттенком возражения
+кого|кто|PRON|Animacy=Anim,Case=Acc|
+вы|вы|PRON|Case=Nom,Number=Plur,Person=2|
+ищите|искать|VERB|Aspect=Imp,Mood=Ind,Number=Plur,Person=2,Tense=Pres,VerbForm=Fin|VERB:Mood=Imp|омонимия изъявительного и повелительного наклонения
+то|то|PART||
+?|?|PUNCT||
+Джуна|джун|NOUN|Animacy=Anim,Case=Acc,Gender=Masc,Number=Sing|
+,|,|PUNCT||
+которого|который|PRON|Animacy=Anim,Case=Acc,Gender=Masc,Number=Sing|
+в|в|ADP||
+любом|любой|DET|Case=Loc,Gender=Masc,Number=Sing|
+случае|случай|NOUN|Animacy=Inan,Case=Loc,Gender=Masc,Number=Sing|
+придется|прийтись|VERB|Aspect=Perf,Mood=Ind,Number=Sing,Person=3,Tense=Pres,VerbForm=Fin|
+учить|учить|VERB|Aspect=Imp,VerbForm=Inf|
+,|,|PUNCT||
+или|или|CCONJ||
+состоявшегося|состояться|VERB|Animacy=Anim,Aspect=Perf,Case=Acc,Gender=Masc,Number=Sing,Tense=Past,VerbForm=Part,Voice=Mid|VERB:Case=Gen|форма совпадает с родительным; падеж снимается управлением
+разработчика|разработчик|NOUN|Animacy=Anim,Case=Acc,Gender=Masc,Number=Sing|NOUN:Case=Gen|Gen/Acc омонимия у одушевлённых
+,|,|PUNCT||
+умеющего|уметь|VERB|Aspect=Imp,Case=Acc,Gender=Masc,Number=Sing,Tense=Pres,VerbForm=Part|
+решать|решать|VERB|Aspect=Imp,VerbForm=Inf|
+задачи|задача|NOUN|Animacy=Inan,Case=Acc,Gender=Fem,Number=Plur|
+самостоятельно|самостоятельно|ADV||
+?|?|PUNCT||
+### 30116900
+Я|я|PRON|Case=Nom,Number=Sing,Person=1|
+возможно|возможно|ADV|||вводное слово
+уже|уже|ADV||
+старый|старый|ADJ|Case=Nom,Gender=Masc,Number=Sing|
+,|,|PUNCT||
+но|но|CCONJ||
+лично|лично|ADV||
+мне|я|PRON|Case=Dat,Number=Sing,Person=1|
+вообще|вообще|ADV||
+пофиг|пофиг|ADV||PRED|предикатив; словарная норма не устоялась
+что|что|PRON|Animacy=Inan,Case=Acc|SCONJ|
+именно|именно|PART||
+делать|делать|VERB|Aspect=Imp,VerbForm=Inf|
+.|.|PUNCT||
+Есть|быть|VERB|Aspect=Imp,Mood=Ind,Number=Sing,Person=3,Tense=Pres,VerbForm=Fin|
+задача|задача|NOUN|Animacy=Inan,Case=Nom,Gender=Fem,Number=Sing|
+-|-|PUNCT||
+решаем|решать|VERB|Aspect=Imp,Mood=Ind,Number=Plur,Person=1,Tense=Pres,VerbForm=Fin|
+.|.|PUNCT||
+Задача|задача|NOUN|Animacy=Inan,Case=Nom,Gender=Fem,Number=Sing|
+не|не|PART||
+очень|очень|ADV||
+знакомая|знакомый|ADJ|Case=Nom,Gender=Fem,Number=Sing|
+-|-|PUNCT||
+сначала|сначала|ADV||
+разбираемся|разбираться|VERB|Aspect=Imp,Mood=Ind,Number=Plur,Person=1,Tense=Pres,VerbForm=Fin|
+,|,|PUNCT||
+а|а|CCONJ||
+потом|потом|ADV||
+,|,|PUNCT||
+опять|опять|ADV||
+же|же|PART||
+,|,|PUNCT||
+решаем|решать|VERB|Aspect=Imp,Mood=Ind,Number=Plur,Person=1,Tense=Pres,VerbForm=Fin|
+.|.|PUNCT||
+Ну|ну|PART||INTJ|
+да|да|PART||INTJ|
+,|,|PUNCT||
+в|в|ADP||
+общем|общий|ADJ|Case=Loc,Gender=Neut,Number=Sing|NOUN|вводное сочетание «в общем»
+и|и|CCONJ||
+целом|целый|NOUN|Animacy=Inan,Case=Loc,Gender=Neut,Number=Sing|ADJ|субстантивация
+,|,|PUNCT||
+конечно|конечно|ADV|||вводное слово
+,|,|PUNCT||
+некоторыми|некоторый|DET|Case=Ins,Number=Plur|
+вещами|вещь|NOUN|Animacy=Inan,Case=Ins,Gender=Fem,Number=Plur|
+интересней|интересный|ADJ|Degree=Cmp|ADV|предикативное употребление компаратива
+заниматься|заниматься|VERB|Aspect=Imp,VerbForm=Inf|
+чем|что|SCONJ||PRON|эллипсис «чем другими [вещами]»
+другими|другой|ADJ|Case=Ins,Number=Plur|
+,|,|PUNCT||
+но|но|CCONJ||
+по|по|ADP||
+большому|большой|ADJ|Case=Dat,Gender=Masc,Number=Sing|
+счету|счёт|NOUN|Animacy=Inan,Case=Dat,Gender=Masc,Number=Sing|
+-|-|PUNCT||
+какая|какой|DET|Case=Nom,Gender=Fem,Number=Sing|
+разница|разница|NOUN|Animacy=Inan,Case=Nom,Gender=Fem,Number=Sing|
+?|?|PUNCT||
+Это|это|PRON|Case=Nom,Gender=Neut,Number=Sing|DET|
+как|как|SCONJ||ADV|
+прийти|прийти|VERB|Aspect=Perf,VerbForm=Inf|
+к|к|ADP||
+парикмахеру|парикмахер|NOUN|Animacy=Anim,Case=Dat,Gender=Masc,Number=Sing|
+,|,|PUNCT||
+а|а|CCONJ||
+он|он|PRON|Case=Nom,Gender=Masc,Number=Sing,Person=3|
+тебе|ты|PRON|Case=Dat,Number=Sing,Person=2|
+-|-|PUNCT||
+не|не|PART||
+буду|быть|VERB|Aspect=Imp,Mood=Ind,Number=Sing,Person=1,Tense=Fut,VerbForm=Fin|AUX|
+вас|вы|PRON|Case=Acc,Number=Plur,Person=2|
+стричь|стричь|VERB|Aspect=Imp,VerbForm=Inf|
+,|,|PUNCT||
+вы|вы|PRON|Case=Nom,Number=Plur,Person=2|
+мне|я|PRON|Case=Dat,Number=Sing,Person=1|
+не|не|PART||
+нравитесь|нравиться|VERB|Aspect=Imp,Mood=Ind,Number=Plur,Person=2,Tense=Pres,VerbForm=Fin|
+...|...|PUNCT||
+А|а|CCONJ||
+молодежь|молодёжь|NOUN|Animacy=Anim,Case=Nom,Gender=Fem,Number=Sing||в тексте без ё
+все|всё|PART||PRON|усилительная частица «всё больше»
+больше|много|ADV|Degree=Cmp|
+за|за|ADP||
+хайпом|хайп|NOUN|Animacy=Inan,Case=Ins,Gender=Masc,Number=Sing|
+гонится|гнаться|VERB|Aspect=Imp,Mood=Ind,Number=Sing,Person=3,Tense=Pres,VerbForm=Fin|
+,|,|PUNCT||
+а|а|CCONJ||
+нынче|нынче|ADV||
+LLM|LLM|NOUN|Animacy=Inan,Case=Nom|PROPN|латиница; род в тексте не выражен
+на|на|ADP||
+хайпе|хайп|NOUN|Animacy=Inan,Case=Loc,Gender=Masc,Number=Sing|
+,|,|PUNCT||
+потому|потому|ADV||SCONJ|
+и|и|PART||CCONJ|
+имеем|иметь|VERB|Aspect=Imp,Mood=Ind,Number=Plur,Person=1,Tense=Pres,VerbForm=Fin|
+что|что|PRON|Animacy=Inan,Case=Acc|SCONJ|
+имеем|иметь|VERB|Aspect=Imp,Mood=Ind,Number=Plur,Person=1,Tense=Pres,VerbForm=Fin|
+.|.|PUNCT||
+Другой|другой|ADJ|Case=Nom,Gender=Masc,Number=Sing|
+вопрос|вопрос|NOUN|Animacy=Inan,Case=Nom,Gender=Masc,Number=Sing|
+что|что|SCONJ||
+и|и|PART||CCONJ|
+некоторые|некоторый|DET|Case=Nom,Number=Plur|
+работодатели|работодатель|NOUN|Animacy=Anim,Case=Nom,Gender=Masc,Number=Plur|
+(|(|PUNCT||
+пока|пока|ADV||SCONJ|
+?|?|PUNCT||
+)|)|PUNCT||
+считают|считать|VERB|Aspect=Imp,Mood=Ind,Number=Plur,Person=3,Tense=Pres,VerbForm=Fin|
+LLM|LLM|NOUN|Animacy=Inan,Case=Acc|PROPN|
+абсолютным|абсолютный|ADJ|Case=Ins,Gender=Neut,Number=Sing|
+оружием|оружие|NOUN|Animacy=Inan,Case=Ins,Gender=Neut,Number=Sing|
+...|...|PUNCT||
+### 30116904
+Очень|очень|ADV||
+жаль|жаль|ADV||PRED|предикатив
+,|,|PUNCT||
+что|что|SCONJ||
+в|в|ADP||
+таких|такой|DET|Case=Loc,Number=Plur|
+статьях|статья|NOUN|Animacy=Inan,Case=Loc,Gender=Fem,Number=Plur|
+никогда|никогда|ADV||
+нет|нет|VERB|Aspect=Imp,Mood=Ind,Number=Sing,Person=3,Tense=Pres,VerbForm=Fin|PRED|отрицательное бытийное «нет»
+зарплаты|зарплата|NOUN|Animacy=Inan,Case=Gen,Gender=Fem,Number=Sing|
+.|.|PUNCT||
+Без|без|ADP||
+неё|она|PRON|Case=Gen,Gender=Fem,Number=Sing,Person=3|
+оценить|оценить|VERB|Aspect=Perf,VerbForm=Inf|
+масштаб|масштаб|NOUN|Animacy=Inan,Case=Acc,Gender=Masc,Number=Sing|
+проблемы|проблема|NOUN|Animacy=Inan,Case=Gen,Gender=Fem,Number=Sing|
+невозможно|невозможно|ADV||PRED|предикатив
+.|.|PUNCT||
+### 30117254
+Времена|время|NOUN|Animacy=Inan,Case=Nom,Gender=Neut,Number=Plur|
+изменились|измениться|VERB|Aspect=Perf,Mood=Ind,Number=Plur,Tense=Past,VerbForm=Fin|
+.|.|PUNCT||
+Изменились|измениться|VERB|Aspect=Perf,Mood=Ind,Number=Plur,Tense=Past,VerbForm=Fin|
+подходы|подход|NOUN|Animacy=Inan,Case=Nom,Gender=Masc,Number=Plur|
+к|к|ADP||
+решению|решение|NOUN|Animacy=Inan,Case=Dat,Gender=Neut,Number=Sing|
+дел|дело|NOUN|Animacy=Inan,Case=Gen,Gender=Neut,Number=Plur|
+.|.|PUNCT||
+Раньше|раньше|ADV||
+выводили|выводить|VERB|Aspect=Imp,Mood=Ind,Number=Plur,Tense=Past,VerbForm=Fin|
+лошадь|лошадь|NOUN|Animacy=Anim,Case=Acc,Gender=Fem,Number=Sing|
+в|в|ADP||
+поле|поле|NOUN|Animacy=Inan,Case=Acc,Gender=Neut,Number=Sing|
+,|,|PUNCT||
+прилаживали|прилаживать|VERB|Aspect=Imp,Mood=Ind,Number=Plur,Tense=Past,VerbForm=Fin|
+соху|соха|NOUN|Animacy=Inan,Case=Acc,Gender=Fem,Number=Sing|
+,|,|PUNCT||
+и|и|CCONJ||
+отсюда|отсюда|ADV||
+и|и|CCONJ||
+до|до|ADP||
+вечера|вечер|NOUN|Animacy=Inan,Case=Gen,Gender=Masc,Number=Sing|
+проходили|проходить|VERB|Aspect=Imp,Mood=Ind,Number=Plur,Tense=Past,VerbForm=Fin|
+борозду|борозда|NOUN|Animacy=Inan,Case=Acc,Gender=Fem,Number=Sing|
+за|за|ADP||
+бороздой|борозда|NOUN|Animacy=Inan,Case=Ins,Gender=Fem,Number=Sing|
+.|.|PUNCT||
+Потом|потом|ADV||
+полегче|полегче|ADV|Degree=Cmp|ADJ|предикатив
+стало|стать|VERB|Aspect=Perf,Mood=Ind,Number=Sing,Tense=Past,VerbForm=Fin|
+,|,|PUNCT||
+появились|появиться|VERB|Aspect=Perf,Mood=Ind,Number=Plur,Tense=Past,VerbForm=Fin|
+паровые|паровой|ADJ|Case=Nom,Number=Plur|
+трактора|трактор|NOUN|Animacy=Inan,Case=Nom,Gender=Masc,Number=Plur|NOUN:Case=Gen,Number=Sing|просторечная форма им. п. мн. ч. омонимична род. п. ед. ч.
+с|с|ADP||
+многозубчатым|многозубчатый|ADJ|Case=Ins,Gender=Masc,Number=Sing|
+плугом|плуг|NOUN|Animacy=Inan,Case=Ins,Gender=Masc,Number=Sing|
+.|.|PUNCT||
+Водитель|водитель|NOUN|Animacy=Anim,Case=Nom,Gender=Masc,Number=Sing|
+сменил|сменить|VERB|Aspect=Perf,Mood=Ind,Gender=Masc,Number=Sing,Tense=Past,VerbForm=Fin|
+крестьянина|крестьянин|NOUN|Animacy=Anim,Case=Acc,Gender=Masc,Number=Sing|NOUN:Case=Gen|
+,|,|PUNCT||
+в|в|ADP||
+его|его|DET|Case=Loc,Gender=Neut,Number=Sing,Person=3|PRON:Case=Gen|притяжательное употребление
+нелегкой|нелёгкий|ADJ|Case=Loc,Gender=Fem,Number=Sing|
+работе|работа|NOUN|Animacy=Inan,Case=Loc,Gender=Fem,Number=Sing|
+.|.|PUNCT||
+Спустя|спустя|ADP||VERB|производный предлог
+немного|немного|ADV||DET|
+времени|время|NOUN|Animacy=Inan,Case=Gen,Gender=Neut,Number=Sing|
+,|,|PUNCT||
+паровые|паровой|ADJ|Case=Nom,Number=Plur|
+трактора|трактор|NOUN|Animacy=Inan,Case=Nom,Gender=Masc,Number=Plur|
+заменили|заменить|VERB|Aspect=Perf,Mood=Ind,Number=Plur,Tense=Past,VerbForm=Fin|
+на|на|ADP||
+трактора|трактор|NOUN|Animacy=Inan,Case=Acc,Gender=Masc,Number=Plur|NOUN:Case=Nom|
+с|с|ADP||
+ДВС|ДВС|NOUN|Animacy=Inan,Case=Ins,Gender=Masc|PROPN|неизменяемая аббревиатура
+.|.|PUNCT||
+Водителю|водитель|NOUN|Animacy=Anim,Case=Dat,Gender=Masc,Number=Sing|
+стало|стать|VERB|Aspect=Perf,Mood=Ind,Number=Sing,Tense=Past,VerbForm=Fin|
+легче|легко|ADV|Degree=Cmp|
+управлять|управлять|VERB|Aspect=Imp,VerbForm=Inf|
+,|,|PUNCT||
+КПД|КПД|NOUN|Animacy=Inan,Case=Nom,Gender=Masc|PROPN|неизменяемая аббревиатура
+его|его|PRON|Case=Gen,Gender=Masc,Number=Sing,Person=3|DET|
+возрос|возрасти|VERB|Aspect=Perf,Mood=Ind,Gender=Masc,Number=Sing,Tense=Past,VerbForm=Fin|
+.|.|PUNCT||
+Спустя|спустя|ADP||VERB|
+еще|ещё|ADV||PART|
+время|время|NOUN|Animacy=Inan,Case=Acc,Gender=Neut,Number=Sing|
+,|,|PUNCT||
+появились|появиться|VERB|Aspect=Perf,Mood=Ind,Number=Plur,Tense=Past,VerbForm=Fin|
+первые|первый|ADJ|Case=Nom,Number=Plur||порядковое прилагательное
+беспилотные|беспилотный|ADJ|Case=Nom,Number=Plur|
+трактора|трактор|NOUN|Animacy=Inan,Case=Nom,Gender=Masc,Number=Plur|
+управляемые|управляемый|VERB|Aspect=Imp,Case=Nom,Number=Plur,Tense=Pres,VerbForm=Part,Voice=Pass|
+по|по|ADP||
+GPS|GPS|PROPN|Case=Dat|X|несклоняемое латинское сокращение
+.|.|PUNCT||
+Оператор|оператор|NOUN|Animacy=Anim,Case=Nom,Gender=Masc,Number=Sing|
+сменил|сменить|VERB|Aspect=Perf,Mood=Ind,Gender=Masc,Number=Sing,Tense=Past,VerbForm=Fin|
+водителя|водитель|NOUN|Animacy=Anim,Case=Acc,Gender=Masc,Number=Sing|NOUN:Case=Gen|
+и|и|CCONJ||
+стал|стать|VERB|Aspect=Perf,Mood=Ind,Gender=Masc,Number=Sing,Tense=Past,VerbForm=Fin|
+отслеживать|отслеживать|VERB|Aspect=Imp,VerbForm=Inf|
+работу|работа|NOUN|Animacy=Inan,Case=Acc,Gender=Fem,Number=Sing|
+сразу|сразу|ADV||
+нескольких|несколько|DET|Case=Gen,Number=Plur|NUM|
+таких|такой|DET|Case=Gen,Number=Plur|
+тракторов|трактор|NOUN|Animacy=Inan,Case=Gen,Gender=Masc,Number=Plur|
+.|.|PUNCT||
+Прошло|пройти|VERB|Aspect=Perf,Mood=Ind,Gender=Neut,Number=Sing,Tense=Past,VerbForm=Fin|
+чуть-чуть|чуть-чуть|ADV||
+времени|время|NOUN|Animacy=Inan,Case=Gen,Gender=Neut,Number=Sing|
+и|и|CCONJ||
+ИИ|ИИ|NOUN|Animacy=Inan,Case=Nom,Gender=Masc,Number=Sing|PROPN|
+сменил|сменить|VERB|Aspect=Perf,Mood=Ind,Gender=Masc,Number=Sing,Tense=Past,VerbForm=Fin|
+оператора|оператор|NOUN|Animacy=Anim,Case=Acc,Gender=Masc,Number=Sing|NOUN:Case=Gen|
+на|на|ADP||
+посту|пост|NOUN|Animacy=Inan,Case=Loc,Gender=Masc,Number=Sing|
+.|.|PUNCT||
+Теперь|теперь|ADV||
+есть|быть|VERB|Aspect=Imp,Mood=Ind,Number=Sing,Person=3,Tense=Pres,VerbForm=Fin|
+ведущий|ведущий|ADJ|Case=Nom,Gender=Masc,Number=Sing|VERB|адъективация причастия
+трактор|трактор|NOUN|Animacy=Inan,Case=Nom,Gender=Masc,Number=Sing|
+и|и|CCONJ||
+ведомые|ведомый|ADJ|Case=Nom,Number=Plur|VERB|адъективация причастия
+трактора|трактор|NOUN|Animacy=Inan,Case=Nom,Gender=Masc,Number=Plur|
+.|.|PUNCT||
+Также|также|ADV||CCONJ|
+происходит|происходить|VERB|Aspect=Imp,Mood=Ind,Number=Sing,Person=3,Tense=Pres,VerbForm=Fin|
+и|и|PART||CCONJ|
+в|в|ADP||
+IT|IT|NOUN|Animacy=Inan,Case=Loc|PROPN|несклоняемое латинское сокращение
+,|,|PUNCT||
+понимание|понимание|NOUN|Animacy=Inan,Case=Nom,Gender=Neut,Number=Sing|
+процесса|процесс|NOUN|Animacy=Inan,Case=Gen,Gender=Masc,Number=Sing|
+заменяется|заменяться|VERB|Aspect=Imp,Mood=Ind,Number=Sing,Person=3,Tense=Pres,VerbForm=Fin|
+на|на|ADP||
+отслеживание|отслеживание|NOUN|Animacy=Inan,Case=Acc,Gender=Neut,Number=Sing|
+процесса|процесс|NOUN|Animacy=Inan,Case=Gen,Gender=Masc,Number=Sing|
+.|.|PUNCT||
+### 30143972
+Ну|ну|PART||INTJ|
+,|,|PUNCT||
+насчёт|насчёт|ADP||
+знака|знак|NOUN|Animacy=Inan,Case=Gen,Gender=Masc,Number=Sing|
+зодиака|зодиак|NOUN|Animacy=Inan,Case=Gen,Gender=Masc,Number=Sing|
+-|-|PUNCT||
+перебор|перебор|NOUN|Animacy=Inan,Case=Nom,Gender=Masc,Number=Sing|PRED|предикативное употребление
+,|,|PUNCT||
+слишком|слишком|ADV||
+большая|большой|ADJ|Case=Nom,Gender=Fem,Number=Sing|
+неопределённость|неопределённость|NOUN|Animacy=Inan,Case=Nom,Gender=Fem,Number=Sing|
+.|.|PUNCT||
+Неужели|неужели|PART||
+документ|документ|NOUN|Animacy=Inan,Case=Nom,Gender=Masc,Number=Sing|
+об|о|ADP||
+образовании|образование|NOUN|Animacy=Inan,Case=Loc,Gender=Neut,Number=Sing|
+вообще|вообще|ADV||
+ни|ни|PART||
+о|о|ADP||
+чём|что|PRON|Animacy=Inan,Case=Loc|SCONJ|
+не|не|PART||
+говорит|говорить|VERB|Aspect=Imp,Mood=Ind,Number=Sing,Person=3,Tense=Pres,VerbForm=Fin|
+?|?|PUNCT||
+### 30201328
+Для|для|ADP||
+этого|это|DET|Case=Gen,Gender=Neut,Number=Sing|PRON|
+гит|гит|NOUN|Animacy=Inan,Case=Nom,Gender=Masc,Number=Sing||разговорное написание без заглавной
+есть|быть|VERB|Aspect=Imp,Mood=Ind,Number=Sing,Person=3,Tense=Pres,VerbForm=Fin|
+,|,|PUNCT||
+рядом|рядом|ADV||
+с|с|ADP||
+кодом|код|NOUN|Animacy=Inan,Case=Ins,Gender=Masc,Number=Sing|
+должна|должный|ADJ|Case=Nom,Gender=Fem,Number=Sing,Variant=Short||краткое прилагательное
+лежать|лежать|VERB|Aspect=Imp,VerbForm=Inf|
+документация|документация|NOUN|Animacy=Inan,Case=Nom,Gender=Fem,Number=Sing|
+актуальных|актуальный|ADJ|Case=Gen,Number=Plur|
+версий|версия|NOUN|Animacy=Inan,Case=Gen,Gender=Fem,Number=Plur|
+.|.|PUNCT||
+Людям|люди|NOUN|Animacy=Anim,Case=Dat,Gender=Masc,Number=Plur|
+тоже|тоже|ADV||PART|
+непросто|непросто|ADV||PRED|предикатив
+искать|искать|VERB|Aspect=Imp,VerbForm=Inf|
+подобные|подобный|ADJ|Case=Acc,Number=Plur|
+баги|баг|NOUN|Animacy=Inan,Case=Acc,Gender=Masc,Number=Plur|
+,|,|PUNCT||
+логи|лог|NOUN|Animacy=Inan,Case=Nom,Gender=Masc,Number=Plur|
+нужны|нужный|ADJ|Case=Nom,Number=Plur,Variant=Short||краткое прилагательное
+и|и|CCONJ||
+много|много|ADV||NUM|
+времени|время|NOUN|Animacy=Inan,Case=Gen,Gender=Neut,Number=Sing|
+в|в|ADP||
+них|они|PRON|Case=Loc,Number=Plur,Person=3|
+разбираться|разбираться|VERB|Aspect=Imp,VerbForm=Inf|
+.|.|PUNCT||
+### 30201628
+Статья|статья|NOUN|Animacy=Inan,Case=Nom,Gender=Fem,Number=Sing|
+интересная|интересный|ADJ|Case=Nom,Gender=Fem,Number=Sing|
+.|.|PUNCT||
+Честно|честно|ADV||
+про|про|ADP||
+вайб-кодинг|вайб-кодинг|NOUN|Animacy=Inan,Case=Acc,Gender=Masc,Number=Sing||дефисное неологизм-заимствование
+и|и|CCONJ||
+косяки|косяк|NOUN|Animacy=Inan,Case=Acc,Gender=Masc,Number=Plur|
+.|.|PUNCT||
+Только|только|PART||CCONJ|
+видно|видно|ADV||PRED|предикатив
+,|,|PUNCT||
+что|что|SCONJ||
+её|она|PRON|Case=Acc,Gender=Fem,Number=Sing,Person=3||«её» = «статью»
+тоже|тоже|ADV||PART|
+Claude|Claude|PROPN|Animacy=Anim,Case=Nom|NOUN|латинское имя, несклоняемое
+писал|писать|VERB|Aspect=Imp,Mood=Ind,Gender=Masc,Number=Sing,Tense=Past,VerbForm=Fin|
+xD|xD|X|||смайл-эмотикон
+В|в|ADP||
+остальном|остальной|ADJ|Case=Loc,Gender=Neut,Number=Sing|
+интересный|интересный|ADJ|Case=Nom,Gender=Masc,Number=Sing|
+опыт|опыт|NOUN|Animacy=Inan,Case=Nom,Gender=Masc,Number=Sing|
+.|.|PUNCT||
+### 30561492
+А|а|CCONJ||
+дальше|дальше|ADV||
+вайбсекс|вайбсекс|NOUN|Animacy=Inan,Case=Nom,Gender=Masc,Number=Sing||окказионализм
+,|,|PUNCT||
+вайбспорт|вайбспорт|NOUN|Animacy=Inan,Case=Nom,Gender=Masc,Number=Sing||окказионализм
+,|,|PUNCT||
+вайбжизнь|вайбжизнь|NOUN|Animacy=Inan,Case=Nom,Gender=Fem,Number=Sing||окказионализм
+.|.|PUNCT||
+### 30562608
+Вообще|вообще|ADV||
+не|не|PART||
+факт|факт|NOUN|Animacy=Inan,Case=Nom,Gender=Masc,Number=Sing|
+что|что|SCONJ||
+RUST|RUST|PROPN|Animacy=Inan,Case=Nom|NOUN|название языка, латиница
+.|.|PUNCT||
+Это|это|PRON|Case=Nom,Gender=Neut,Number=Sing|DET|
+просто|просто|PART||ADV|
+одна|один|NUM|Case=Nom,Gender=Fem,Number=Sing|
+из|из|ADP||
+опций|опция|NOUN|Animacy=Inan,Case=Gen,Gender=Fem,Number=Plur|
+,|,|PUNCT||
+которая|который|PRON|Case=Nom,Gender=Fem,Number=Sing|
+имеет|иметь|VERB|Aspect=Imp,Mood=Ind,Number=Sing,Person=3,Tense=Pres,VerbForm=Fin|
+адептов|адепт|NOUN|Animacy=Anim,Case=Gen,Gender=Masc,Number=Plur|
+)|)|PUNCT||
+Я|я|PRON|Case=Nom,Number=Sing,Person=1|
+вижу|видеть|VERB|Aspect=Imp,Mood=Ind,Number=Sing,Person=1,Tense=Pres,VerbForm=Fin|
+что|что|SCONJ||
+скорее|скоро|ADV|Degree=Cmp||в составе «скорее всего»
+всего|всего|PART||PRON|в составе «скорее всего»
+это|это|PRON|Case=Nom,Gender=Neut,Number=Sing|DET|
+должен|должный|ADJ|Case=Nom,Gender=Masc,Number=Sing,Variant=Short||краткое прилагательное
+быть|быть|VERB|Aspect=Imp,VerbForm=Inf||связка
+компилируемый|компилируемый|VERB|Aspect=Imp,Case=Nom,Gender=Masc,Number=Sing,Tense=Pres,VerbForm=Part,Voice=Pass|
+язык|язык|NOUN|Animacy=Inan,Case=Nom,Gender=Masc,Number=Sing|
+программирования|программирование|NOUN|Animacy=Inan,Case=Gen,Gender=Neut,Number=Sing|
+с|с|ADP||
+четкой|чёткий|ADJ|Case=Ins,Gender=Fem,Number=Sing|
+типизацией|типизация|NOUN|Animacy=Inan,Case=Ins,Gender=Fem,Number=Sing|
+(|(|PUNCT||
+гораздо|гораздо|ADV||
+проще|просто|ADV|Degree=Cmp|ADJ|
+оптимизировать|оптимизировать|VERB|Aspect=Imp,VerbForm=Inf|
+под|под|ADP||
+конкретную|конкретный|ADJ|Case=Acc,Gender=Fem,Number=Sing|
+платформу|платформа|NOUN|Animacy=Inan,Case=Acc,Gender=Fem,Number=Sing|
+)|)|PUNCT||
+,|,|PUNCT||
+с|с|ADP||
+минимумом|минимум|NOUN|Animacy=Inan,Case=Ins,Gender=Masc,Number=Sing|
+языковых|языковой|ADJ|Case=Gen,Number=Plur|
+конструкций|конструкция|NOUN|Animacy=Inan,Case=Gen,Gender=Fem,Number=Plur|
+(|(|PUNCT||
+размер|размер|NOUN|Animacy=Inan,Case=Nom,Gender=Masc,Number=Sing|
+кода|код|NOUN|Animacy=Inan,Case=Gen,Gender=Masc,Number=Sing|
+и|и|CCONJ||
+его|его|DET|Case=Nom,Gender=Masc,Number=Sing,Person=3|PRON:Case=Gen|
+читаемость|читаемость|NOUN|Animacy=Inan,Case=Nom,Gender=Fem,Number=Sing|
+не|не|PART||
+важна|важный|ADJ|Case=Nom,Gender=Fem,Number=Sing,Variant=Short||краткое прилагательное
+,|,|PUNCT||
+если|если|SCONJ||
+принять|принять|VERB|Aspect=Perf,VerbForm=Inf|
+что|что|SCONJ||
+код|код|NOUN|Animacy=Inan,Case=Nom,Gender=Masc,Number=Sing|
+написанный|написать|VERB|Aspect=Perf,Case=Nom,Gender=Masc,Number=Sing,Tense=Past,VerbForm=Part,Voice=Pass|
+ИИ|ИИ|NOUN|Animacy=Inan,Case=Ins,Gender=Masc,Number=Sing|PROPN|омонимия им. и тв. падежа
+будет|быть|VERB|Aspect=Imp,Mood=Ind,Number=Sing,Person=3,Tense=Fut,VerbForm=Fin||связка
+в|в|ADP||
+дальнейшем|дальнейший|ADJ|Case=Loc,Gender=Neut,Number=Sing|
+поддерживаться|поддерживаться|VERB|Aspect=Imp,VerbForm=Inf,Voice=Pass|
+только|только|PART||
+ИИ|ИИ|NOUN|Animacy=Inan,Case=Ins,Gender=Masc,Number=Sing|PROPN|
+и|и|CCONJ||
+ИИ|ИИ|NOUN|Animacy=Inan,Case=Nom,Gender=Masc,Number=Sing|PROPN|
+не|не|PART||
+делает|делать|VERB|Aspect=Imp,Mood=Ind,Number=Sing,Person=3,Tense=Pres,VerbForm=Fin|
+ошибки|ошибка|NOUN|Animacy=Inan,Case=Gen,Gender=Fem,Number=Sing|NOUN:Case=Acc,Number=Plur|родительный при отрицании конкурирует с винительным мн. ч.
+за|за|ADP||
+которые|который|PRON|Case=Acc,Number=Plur|
+мы|мы|PRON|Case=Nom,Number=Plur,Person=1|
+все|все|PRON|Case=Nom,Number=Plur|DET|
+так|так|ADV||
+"|"|PUNCT||
+любим|любить|VERB|Aspect=Imp,Mood=Ind,Number=Plur,Person=1,Tense=Pres,VerbForm=Fin|
+"|"|PUNCT||
+С|С|PROPN|Case=Acc,Gender=Masc,Number=Sing||кириллическая «С» вместо латинской C
+)|)|PUNCT||
+)|)|PUNCT||
+)|)|PUNCT||
+)|)|PUNCT||
+)|)|PUNCT||
+.|.|PUNCT||
+Скорее|скоро|ADV|Degree=Cmp||
+всего|всего|PART||PRON|
+С|С|PROPN|Case=Nom,Gender=Masc,Number=Sing||
+подобное|подобный|ADJ|Case=Nom,Gender=Neut,Number=Sing|
+,|,|PUNCT||
+с|с|ADP||
+сильно|сильно|ADV||
+урезанным|урезанный|VERB|Aspect=Perf,Case=Ins,Gender=Masc,Number=Sing,Tense=Past,VerbForm=Part,Voice=Pass|
+синтаксисом|синтаксис|NOUN|Animacy=Inan,Case=Ins,Gender=Masc,Number=Sing|
+.|.|PUNCT||
+### 30563196
+Извини|извинить|VERB|Aspect=Perf,Mood=Imp,Number=Sing,Person=2,VerbForm=Fin|PART|вводное употребление
+.|.|PUNCT||
+(|(|PUNCT||
+с|с|X||ADP|подпись «(с)», не предлог
+)|)|PUNCT||
+ИИ|ИИ|NOUN|Animacy=Inan,Case=Nom,Gender=Masc,Number=Sing|PROPN|подпись автора-ИИ
+.|.|PUNCT||
+### 30565282
+Интересный|интересный|ADJ|Case=Nom,Gender=Masc,Number=Sing|
+подход|подход|NOUN|Animacy=Inan,Case=Nom,Gender=Masc,Number=Sing|
+.|.|PUNCT||
+А|а|CCONJ||
+как|как|ADV||SCONJ|
+у|у|ADP||
+вас|вы|PRON|Case=Gen,Number=Plur,Person=2|
+решается|решаться|VERB|Aspect=Imp,Mood=Ind,Number=Sing,Person=3,Tense=Pres,VerbForm=Fin|
+ситуация|ситуация|NOUN|Animacy=Inan,Case=Nom,Gender=Fem,Number=Sing|
+,|,|PUNCT||
+когда|когда|SCONJ||ADV|
+аудитор|аудитор|NOUN|Animacy=Anim,Case=Nom,Gender=Masc,Number=Sing|
+дал|дать|VERB|Aspect=Perf,Mood=Ind,Gender=Masc,Number=Sing,Tense=Past,VerbForm=Fin|
+PASS|PASS|NOUN|Animacy=Inan,Case=Acc,Gender=Masc,Number=Sing||латинское несклоняемое
+,|,|PUNCT||
+а|а|CCONJ||
+после|после|ADP||
+этого|это|PRON|Case=Gen,Gender=Neut,Number=Sing|DET|
+код|код|NOUN|Animacy=Inan,Case=Nom,Gender=Masc,Number=Sing|
+в|в|ADP||
+ветке|ветка|NOUN|Animacy=Inan,Case=Loc,Gender=Fem,Number=Sing|
+ещё|ещё|ADV||
+изменился|измениться|VERB|Aspect=Perf,Mood=Ind,Gender=Masc,Number=Sing,Tense=Past,VerbForm=Fin|
+?|?|PUNCT||
+Проверка|проверка|NOUN|Animacy=Inan,Case=Nom,Gender=Fem,Number=Sing|
+как-то|как-то|ADV||
+привязана|привязать|VERB|Aspect=Perf,Case=Nom,Gender=Fem,Number=Sing,Tense=Past,VerbForm=Part,Voice=Pass||краткое страдательное причастие
+к|к|ADP||
+конкретной|конкретный|ADJ|Case=Dat,Gender=Fem,Number=Sing|
+ревизии|ревизия|NOUN|Animacy=Inan,Case=Dat,Gender=Fem,Number=Sing|
+/|/|PUNCT||
+commit|commit|X||NOUN|иноязычное вкрапление без адаптации
+SHA|SHA|PROPN|Animacy=Inan,Case=Nom||латинское сокращение
+или|или|CCONJ||
+цикл|цикл|NOUN|Animacy=Inan,Case=Nom,Gender=Masc,Number=Sing|
+просто|просто|ADV||PART|
+запускается|запускаться|VERB|Aspect=Imp,Mood=Ind,Number=Sing,Person=3,Tense=Pres,VerbForm=Fin|
+заново|заново|ADV||
+?|?|PUNCT||

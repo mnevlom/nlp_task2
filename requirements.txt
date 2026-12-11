@@ -1,0 +1,22 @@
+# Зафиксированные версии (Python 3.14.7, Windows 11). Файл сформирован по
+# фактическому окружению, в котором получены результаты.
+beautifulsoup4==4.15.0
+lxml==6.2.1
+requests==2.34.2
+PyYAML==6.0.4
+razdel==0.5.0
+pymorphy3==2.0.6
+pymorphy3-dicts-ru==2.4.417150.4580142
+natasha==1.6.0
+navec==0.10.0
+slovnet==0.6.0
+yargy==0.16.0
+# natasha 1.6 использует pymorphy2 в MorphVocab; pymorphy2 требует pkg_resources,
+# поэтому setuptools должен быть < 81 (в 81+ pkg_resources удалён).
+pymorphy2==0.9.1
+pymorphy2-dicts-ru==2.4.417127.4579844
+setuptools==80.10.2
+pandas==3.1.2
+numpy==2.5.5
+matplotlib==3.11.2
+pypdf==7.3.1

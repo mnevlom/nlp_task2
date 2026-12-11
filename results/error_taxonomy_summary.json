@@ -1,0 +1,247 @@
+{
+  "summary": {
+    "M0": {
+      "total": 531,
+      "ok": 394,
+      "errors": {
+        "upos_error": 54,
+        "case_error": 36,
+        "convention": 18,
+        "lemma_pos_homonymy": 8,
+        "feat_error_Animacy": 7,
+        "lemma_other": 5,
+        "lemma_oov": 2,
+        "feat_error_Aspect": 2,
+        "feat_error_Mood": 1,
+        "feat_error_Tense": 1,
+        "feat_error_Voice": 1,
+        "yo_only": 1,
+        "feat_error_Person": 1
+      }
+    },
+    "M1": {
+      "total": 531,
+      "ok": 423,
+      "errors": {
+        "upos_error": 31,
+        "case_error": 19,
+        "convention": 10,
+        "feat_error_Animacy": 10,
+        "lemma_pos_homonymy": 9,
+        "yo_only": 9,
+        "lemma_other": 6,
+        "feat_error_Gender": 5,
+        "convention_aux": 4,
+        "feat_error_Aspect": 3,
+        "feat_error_Tense": 1,
+        "feat_error_Number": 1
+      }
+    },
+    "M2a": {
+      "total": 531,
+      "ok": 431,
+      "errors": {
+        "upos_error": 30,
+        "case_error": 19,
+        "convention": 11,
+        "feat_error_Animacy": 11,
+        "lemma_pos_homonymy": 9,
+        "lemma_other": 5,
+        "feat_error_Gender": 5,
+        "convention_aux": 4,
+        "feat_error_Aspect": 3,
+        "feat_error_Tense": 1,
+        "feat_error_Number": 1,
+        "yo_only": 1
+      }
+    }
+  },
+  "examples": {
+    "M1:convention_aux": [
+      "были",
+      "буду",
+      "быть",
+      "будет"
+    ],
+    "M2a:convention_aux": [
+      "были",
+      "буду",
+      "быть",
+      "будет"
+    ],
+    "M1:upos_error": [
+      "и",
+      "ИИ",
+      "а",
+      "целом"
+    ],
+    "M2a:upos_error": [
+      "и",
+      "ИИ",
+      "а",
+      "целом"
+    ],
+    "M0:convention": [
+      "раньше",
+      "ИИ",
+      "Джуна",
+      "Раньше"
+    ],
+    "M1:convention": [
+      "раньше",
+      "Джуна",
+      "Раньше",
+      "его"
+    ],
+    "M2a:convention": [
+      "раньше",
+      "Джуна",
+      "Раньше",
+      "полегче"
+    ],
+    "M0:feat_error_Animacy": [
+      "каждого",
+      "второго",
+      "кого",
+      "состоявшегося"
+    ],
+    "M1:feat_error_Animacy": [
+      "каждого",
+      "второго",
+      "кого",
+      "состоявшегося"
+    ],
+    "M2a:feat_error_Animacy": [
+      "каждого",
+      "второго",
+      "кого",
+      "состоявшегося"
+    ],
+    "M0:case_error": [
+      "всей",
+      "разработчика",
+      "умеющего",
+      "задачи"
+    ],
+    "M0:upos_error": [
+      "а",
+      "то",
+      "которого",
+      "возможно"
+    ],
+    "M0:feat_error_Mood": [
+      "ищите"
+    ],
+    "M1:lemma_pos_homonymy": [
+      "то",
+      "больше",
+      "неё",
+      "невозможно"
+    ],
+    "M2a:lemma_pos_homonymy": [
+      "то",
+      "больше",
+      "неё",
+      "невозможно"
+    ],
+    "M0:feat_error_Tense": [
+      "придется"
+    ],
+    "M1:feat_error_Tense": [
+      "придется"
+    ],
+    "M2a:feat_error_Tense": [
+      "придется"
+    ],
+    "M1:feat_error_Aspect": [
+      "умеющего",
+      "управляемые",
+      "Извини"
+    ],
+    "M2a:feat_error_Aspect": [
+      "умеющего",
+      "управляемые",
+      "Извини"
+    ],
+    "M0:lemma_oov": [
+      "пофиг",
+      "вайб-кодинг"
+    ],
+    "M0:lemma_other": [
+      "Есть",
+      "целом",
+      "есть",
+      "большая"
+    ],
+    "M1:lemma_other": [
+      "интересней",
+      "чем",
+      "большая",
+      "скорее"
+    ],
+    "M0:lemma_pos_homonymy": [
+      "чем",
+      "больше",
+      "легче",
+      "её"
+    ],
+    "M2a:lemma_other": [
+      "чем",
+      "большая",
+      "скорее",
+      "Скорее"
+    ],
+    "M1:yo_only": [
+      "счету",
+      "молодежь",
+      "все",
+      "нелегкой"
+    ],
+    "M1:feat_error_Number": [
+      "нравитесь"
+    ],
+    "M2a:feat_error_Number": [
+      "нравитесь"
+    ],
+    "M0:feat_error_Aspect": [
+      "выводили",
+      "оптимизировать"
+    ],
+    "M1:case_error": [
+      "соху",
+      "бороздой",
+      "трактора",
+      "его"
+    ],
+    "M2a:case_error": [
+      "соху",
+      "бороздой",
+      "трактора",
+      "его"
+    ],
+    "M1:feat_error_Gender": [
+      "многозубчатым",
+      "зодиака",
+      "баги",
+      "логи"
+    ],
+    "M2a:feat_error_Gender": [
+      "многозубчатым",
+      "зодиака",
+      "баги",
+      "логи"
+    ],
+    "M2a:yo_only": [
+      "насчёт"
+    ],
+    "M0:feat_error_Voice": [
+      "поддерживаться"
+    ],
+    "M0:yo_only": [
+      "все"
+    ],
+    "M0:feat_error_Person": [
+      "Извини"
+    ]
+  }
+}

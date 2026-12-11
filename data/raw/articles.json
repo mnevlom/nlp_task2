@@ -1,0 +1,99 @@
+[
+  {
+    "article_id": "avito_1060190",
+    "article_title": "Агентская разработка: как обеспечить качество",
+    "article_url": "https://habr.com/ru/companies/avito/articles/1060190/",
+    "published_at": "2026-07-17T12:23:11.000Z",
+    "hubs": [
+      "Искусственный интеллект",
+      "Тестирование IT-систем*",
+      "Управление разработкой*"
+    ],
+    "comments_on_page": 14,
+    "missing_text": 0,
+    "deleted": 0,
+    "topic": "Агентная разработка и качество кода",
+    "source_id": "avito_1060190"
+  },
+  {
+    "article_id": "vibe_1047830",
+    "article_title": "А вас вайб-кодеры уже достали?",
+    "article_url": "https://habr.com/ru/articles/1047830/",
+    "published_at": "2026-06-15T16:53:28.000Z",
+    "hubs": [
+      "Искусственный интеллект",
+      "Программирование*"
+    ],
+    "comments_on_page": 158,
+    "missing_text": 1,
+    "deleted": 0,
+    "topic": "Вайб-кодеры: обсуждение явления",
+    "source_id": "vibe_1047830"
+  },
+  {
+    "article_id": "vibe_1098676",
+    "article_title": "Вайбкодинг: что дальше?",
+    "article_url": "https://habr.com/ru/articles/1098676/",
+    "published_at": "2026-10-23T15:33:46.000Z",
+    "hubs": [
+      ".NET*",
+      "C#*",
+      "Искусственный интеллект",
+      "Управление разработкой*"
+    ],
+    "comments_on_page": 130,
+    "missing_text": 0,
+    "deleted": 0,
+    "topic": "Вайбкодинг: практика",
+    "source_id": "vibe_1098676"
+  },
+  {
+    "article_id": "vibe_1057200",
+    "article_title": "Вайб-кодинг без розовых очков: как я писала свой продукт с Claude",
+    "article_url": "https://habr.com/ru/articles/1057200/",
+    "published_at": "2026-07-08T17:51:52.000Z",
+    "hubs": [
+      "DevOps*",
+      "Веб-разработка*",
+      "Искусственный интеллект",
+      "Управление продуктом*"
+    ],
+    "comments_on_page": 28,
+    "missing_text": 0,
+    "deleted": 0,
+    "topic": "Опыт вайб-кодинга",
+    "source_id": "vibe_1057200"
+  },
+  {
+    "article_id": "vibe_1046698",
+    "article_title": "Вайб-кодеры пришли на биржу. Что стало с фрилансом к середине 2026",
+    "article_url": "https://habr.com/ru/articles/1046698/",
+    "published_at": "2026-06-12T09:24:24.000Z",
+    "hubs": [
+      "Искусственный интеллект",
+      "Исследования и прогнозы в IT*",
+      "Карьера в IT-индустрии",
+      "Программирование*",
+      "Фриланс"
+    ],
+    "comments_on_page": 27,
+    "missing_text": 0,
+    "deleted": 0,
+    "topic": "Вайб-кодеры и биржа",
+    "source_id": "vibe_1046698"
+  },
+  {
+    "article_id": "agents_1107826",
+    "article_title": "Кладбище пет-проектов, куда вайб-кодинг девает наши ненужные идеи",
+    "article_url": "https://habr.com/ru/articles/1107826/",
+    "published_at": "2026-11-14T10:50:04.000Z",
+    "hubs": [
+      "Искусственный интеллект"
+    ],
+    "comments_on_page": 18,
+    "missing_text": 0,
+    "deleted": 0,
+    "topic": "Пет-проекты и агенты",
+    "source_id": "agents_1107826"
+  }
+]

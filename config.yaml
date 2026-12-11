@@ -1,0 +1,54 @@
+# Конфигурация исследования ДЗ № 2 (морфоразбор и WSD на комментариях Хабра).
+# Все параметры, влияющие на результаты, вынесены сюда, чтобы прогон был воспроизводим.
+
+seed: 42
+collected_at: "2026-12-11"
+
+net:
+  user_agent: "MultiToolResearchBot/1.0 (student research project; +https://habr.com/ru/about/)"
+  crawl_delay_sec: 11          # robots.txt: Crawl-delay: 10 для User-agent: *
+  timeout_sec: 40
+  retries: 1
+  cache_dir: "data/raw/html"
+
+selection:
+  target_comments: 100
+  min_comments: 90
+  max_comments: 110
+  max_articles: 4
+  max_share_one_article: 0.5
+  min_thread_messages: 2       # ветка с 2+ репликами
+  sample_size: 12              # случайная ручная выборка
+  dev_size: 6
+  holdout_size: 6
+  synthetic_count: 15
+
+sources:
+  - id: avito_1060190
+    url: "https://habr.com/ru/companies/avito/articles/1060190/comments/"
+    topic: "Агентная разработка и качество кода"
+    role: "candidate"
+  - id: vibe_1047830
+    url: "https://habr.com/ru/articles/1047830/comments/"
+    topic: "Вайб-кодеры: обсуждение явления"
+    role: "candidate"
+  - id: vibe_1098676
+    url: "https://habr.com/ru/articles/1098676/comments/"
+    topic: "Вайбкодинг: практика"
+    role: "candidate"
+  - id: vibe_1057200
+    url: "https://habr.com/ru/articles/1057200/comments/"
+    topic: "Опыт вайб-кодинга"
+    role: "candidate"
+  - id: vibe_1046698
+    url: "https://habr.com/ru/articles/1046698/comments/"
+    topic: "Вайб-кодеры и биржа"
+    role: "candidate"
+  - id: agents_1107826
+    url: "https://habr.com/ru/articles/1107826/comments/"
+    topic: "Пет-проекты и агенты"
+    role: "candidate"
+
+models:
+  morph_dict: "pymorphy3"
+  morph_context: "natasha"

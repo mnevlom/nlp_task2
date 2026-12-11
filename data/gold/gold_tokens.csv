@@ -1,0 +1,623 @@
+﻿doc_id,subset,tok_id,sent_id,start,end,surface,lemma,upos,feats,alt,note,is_synthetic
+30114946,dev,0,0,0,8,Проблемы,проблема,NOUN,"Animacy=Inan,Case=Nom,Gender=Fem,Number=Plur",,,False
+30114946,dev,1,0,9,10,с,с,ADP,,,,False
+30114946,dev,2,0,11,18,чтением,чтение,NOUN,"Animacy=Inan,Case=Ins,Gender=Neut,Number=Sing",,,False
+30114946,dev,3,0,19,23,были,быть,VERB,"Aspect=Imp,Mood=Ind,Number=Plur,Tense=Past,VerbForm=Fin",,,False
+30114946,dev,4,0,24,25,и,и,CCONJ,,,,False
+30114946,dev,5,0,26,32,раньше,раньше,ADV,,,,False
+30114946,dev,6,0,32,33,",",",",PUNCT,,,,False
+30114946,dev,7,0,34,42,примерно,примерно,ADV,,,,False
+30114946,dev,8,0,43,44,у,у,ADP,,,,False
+30114946,dev,9,0,45,52,каждого,каждый,DET,"Animacy=Anim,Case=Gen,Gender=Masc,Number=Sing",,,False
+30114946,dev,10,0,53,60,второго,второй,ADJ,"Animacy=Anim,Case=Gen,Gender=Masc,Number=Sing",NOUN,субстантивация порядкового числительного,False
+30114946,dev,11,0,60,61,.,.,PUNCT,,,,False
+30114946,dev,12,1,62,63,И,и,CCONJ,,,,False
+30114946,dev,13,1,64,66,по,по,ADP,,,,False
+30114946,dev,14,1,67,71,всей,весь,DET,"Case=Dat,Gender=Fem,Number=Sing",,,False
+30114946,dev,15,1,72,81,видимости,видимость,NOUN,"Animacy=Inan,Case=Dat,Gender=Fem,Number=Sing",,,False
+30114946,dev,16,1,81,82,",",",",PUNCT,,,,False
+30114946,dev,17,1,83,89,теперь,теперь,ADV,,,,False
+30114946,dev,18,1,90,92,ИИ,ИИ,NOUN,"Animacy=Inan,Case=Nom,Gender=Masc,Number=Sing",PROPN,неизменяемая аббревиатура,False
+30114946,dev,19,1,93,96,эту,этот,DET,"Case=Acc,Gender=Fem,Number=Sing",,,False
+30114946,dev,20,1,97,105,ситуацию,ситуация,NOUN,"Animacy=Inan,Case=Acc,Gender=Fem,Number=Sing",,,False
+30114946,dev,21,1,106,112,сильно,сильно,ADV,,,,False
+30114946,dev,22,1,113,123,усугубляет,усугублять,VERB,"Aspect=Imp,Mood=Ind,Number=Sing,Person=3,Tense=Pres,VerbForm=Fin",,,False
+30114946,dev,23,1,123,124,.,.,PUNCT,,,,False
+30116690,holdout,0,0,0,6,Автору,автор,NOUN,"Animacy=Anim,Case=Dat,Gender=Masc,Number=Sing",,,False
+30116690,holdout,1,0,6,7,:,:,PUNCT,,,,False
+30116690,holdout,2,0,8,9,а,а,PART,,CCONJ,вопрос с оттенком возражения,False
+30116690,holdout,3,0,10,14,кого,кто,PRON,"Animacy=Anim,Case=Acc",,,False
+30116690,holdout,4,0,15,17,вы,вы,PRON,"Case=Nom,Number=Plur,Person=2",,,False
+30116690,holdout,5,0,18,23,ищите,искать,VERB,"Aspect=Imp,Mood=Ind,Number=Plur,Person=2,Tense=Pres,VerbForm=Fin",VERB:Mood=Imp,омонимия изъявительного и повелительного наклонения,False
+30116690,holdout,6,0,24,26,то,то,PART,,,,False
+30116690,holdout,7,0,26,27,?,?,PUNCT,,,,False
+30116690,holdout,8,1,28,33,Джуна,джун,NOUN,"Animacy=Anim,Case=Acc,Gender=Masc,Number=Sing",,,False
+30116690,holdout,9,1,33,34,",",",",PUNCT,,,,False
+30116690,holdout,10,1,35,43,которого,который,PRON,"Animacy=Anim,Case=Acc,Gender=Masc,Number=Sing",,,False
+30116690,holdout,11,1,44,45,в,в,ADP,,,,False
+30116690,holdout,12,1,46,51,любом,любой,DET,"Case=Loc,Gender=Masc,Number=Sing",,,False
+30116690,holdout,13,1,52,58,случае,случай,NOUN,"Animacy=Inan,Case=Loc,Gender=Masc,Number=Sing",,,False
+30116690,holdout,14,1,59,67,придется,прийтись,VERB,"Aspect=Perf,Mood=Ind,Number=Sing,Person=3,Tense=Pres,VerbForm=Fin",,,False
+30116690,holdout,15,1,68,73,учить,учить,VERB,"Aspect=Imp,VerbForm=Inf",,,False
+30116690,holdout,16,1,73,74,",",",",PUNCT,,,,False
+30116690,holdout,17,1,75,78,или,или,CCONJ,,,,False
+30116690,holdout,18,1,79,92,состоявшегося,состояться,VERB,"Animacy=Anim,Aspect=Perf,Case=Acc,Gender=Masc,Number=Sing,Tense=Past,VerbForm=Part,Voice=Mid",VERB:Case=Gen,форма совпадает с родительным; падеж снимается управлением,False
+30116690,holdout,19,1,93,105,разработчика,разработчик,NOUN,"Animacy=Anim,Case=Acc,Gender=Masc,Number=Sing",NOUN:Case=Gen,Gen/Acc омонимия у одушевлённых,False
+30116690,holdout,20,1,105,106,",",",",PUNCT,,,,False
+30116690,holdout,21,1,107,115,умеющего,уметь,VERB,"Aspect=Imp,Case=Acc,Gender=Masc,Number=Sing,Tense=Pres,VerbForm=Part",,,False
+30116690,holdout,22,1,116,122,решать,решать,VERB,"Aspect=Imp,VerbForm=Inf",,,False
+30116690,holdout,23,1,123,129,задачи,задача,NOUN,"Animacy=Inan,Case=Acc,Gender=Fem,Number=Plur",,,False
+30116690,holdout,24,1,130,144,самостоятельно,самостоятельно,ADV,,,,False
+30116690,holdout,25,1,144,145,?,?,PUNCT,,,,False
+30116900,holdout,0,0,0,1,Я,я,PRON,"Case=Nom,Number=Sing,Person=1",,,False
+30116900,holdout,1,0,2,10,возможно,возможно,ADV,,,вводное слово,False
+30116900,holdout,2,0,11,14,уже,уже,ADV,,,,False
+30116900,holdout,3,0,15,21,старый,старый,ADJ,"Case=Nom,Gender=Masc,Number=Sing",,,False
+30116900,holdout,4,0,21,22,",",",",PUNCT,,,,False
+30116900,holdout,5,0,23,25,но,но,CCONJ,,,,False
+30116900,holdout,6,0,26,31,лично,лично,ADV,,,,False
+30116900,holdout,7,0,32,35,мне,я,PRON,"Case=Dat,Number=Sing,Person=1",,,False
+30116900,holdout,8,0,36,42,вообще,вообще,ADV,,,,False
+30116900,holdout,9,0,43,48,пофиг,пофиг,ADV,,PRED,предикатив; словарная норма не устоялась,False
+30116900,holdout,10,0,49,52,что,что,PRON,"Animacy=Inan,Case=Acc",SCONJ,,False
+30116900,holdout,11,0,53,59,именно,именно,PART,,,,False
+30116900,holdout,12,0,60,66,делать,делать,VERB,"Aspect=Imp,VerbForm=Inf",,,False
+30116900,holdout,13,0,66,67,.,.,PUNCT,,,,False
+30116900,holdout,14,1,68,72,Есть,быть,VERB,"Aspect=Imp,Mood=Ind,Number=Sing,Person=3,Tense=Pres,VerbForm=Fin",,,False
+30116900,holdout,15,1,73,79,задача,задача,NOUN,"Animacy=Inan,Case=Nom,Gender=Fem,Number=Sing",,,False
+30116900,holdout,16,1,80,81,-,-,PUNCT,,,,False
+30116900,holdout,17,1,82,88,решаем,решать,VERB,"Aspect=Imp,Mood=Ind,Number=Plur,Person=1,Tense=Pres,VerbForm=Fin",,,False
+30116900,holdout,18,1,88,89,.,.,PUNCT,,,,False
+30116900,holdout,19,2,90,96,Задача,задача,NOUN,"Animacy=Inan,Case=Nom,Gender=Fem,Number=Sing",,,False
+30116900,holdout,20,2,97,99,не,не,PART,,,,False
+30116900,holdout,21,2,100,105,очень,очень,ADV,,,,False
+30116900,holdout,22,2,106,114,знакомая,знакомый,ADJ,"Case=Nom,Gender=Fem,Number=Sing",,,False
+30116900,holdout,23,2,115,116,-,-,PUNCT,,,,False
+30116900,holdout,24,2,117,124,сначала,сначала,ADV,,,,False
+30116900,holdout,25,2,125,136,разбираемся,разбираться,VERB,"Aspect=Imp,Mood=Ind,Number=Plur,Person=1,Tense=Pres,VerbForm=Fin",,,False
+30116900,holdout,26,2,136,137,",",",",PUNCT,,,,False
+30116900,holdout,27,2,138,139,а,а,CCONJ,,,,False
+30116900,holdout,28,2,140,145,потом,потом,ADV,,,,False
+30116900,holdout,29,2,145,146,",",",",PUNCT,,,,False
+30116900,holdout,30,2,147,152,опять,опять,ADV,,,,False
+30116900,holdout,31,2,153,155,же,же,PART,,,,False
+30116900,holdout,32,2,155,156,",",",",PUNCT,,,,False
+30116900,holdout,33,2,157,163,решаем,решать,VERB,"Aspect=Imp,Mood=Ind,Number=Plur,Person=1,Tense=Pres,VerbForm=Fin",,,False
+30116900,holdout,34,2,163,164,.,.,PUNCT,,,,False
+30116900,holdout,35,3,165,167,Ну,ну,PART,,INTJ,,False
+30116900,holdout,36,3,168,170,да,да,PART,,INTJ,,False
+30116900,holdout,37,3,170,171,",",",",PUNCT,,,,False
+30116900,holdout,38,3,172,173,в,в,ADP,,,,False
+30116900,holdout,39,3,174,179,общем,общий,ADJ,"Case=Loc,Gender=Neut,Number=Sing",NOUN,вводное сочетание «в общем»,False
+30116900,holdout,40,3,180,181,и,и,CCONJ,,,,False
+30116900,holdout,41,3,182,187,целом,целый,NOUN,"Animacy=Inan,Case=Loc,Gender=Neut,Number=Sing",ADJ,субстантивация,False
+30116900,holdout,42,3,187,188,",",",",PUNCT,,,,False
+30116900,holdout,43,3,189,196,конечно,конечно,ADV,,,вводное слово,False
+30116900,holdout,44,3,196,197,",",",",PUNCT,,,,False
+30116900,holdout,45,3,198,208,некоторыми,некоторый,DET,"Case=Ins,Number=Plur",,,False
+30116900,holdout,46,3,209,215,вещами,вещь,NOUN,"Animacy=Inan,Case=Ins,Gender=Fem,Number=Plur",,,False
+30116900,holdout,47,3,216,226,интересней,интересный,ADJ,Degree=Cmp,ADV,предикативное употребление компаратива,False
+30116900,holdout,48,3,227,237,заниматься,заниматься,VERB,"Aspect=Imp,VerbForm=Inf",,,False
+30116900,holdout,49,3,238,241,чем,что,SCONJ,,PRON,эллипсис «чем другими [вещами]»,False
+30116900,holdout,50,3,242,249,другими,другой,ADJ,"Case=Ins,Number=Plur",,,False
+30116900,holdout,51,3,249,250,",",",",PUNCT,,,,False
+30116900,holdout,52,3,251,253,но,но,CCONJ,,,,False
+30116900,holdout,53,3,254,256,по,по,ADP,,,,False
+30116900,holdout,54,3,257,265,большому,большой,ADJ,"Case=Dat,Gender=Masc,Number=Sing",,,False
+30116900,holdout,55,3,266,271,счету,счёт,NOUN,"Animacy=Inan,Case=Dat,Gender=Masc,Number=Sing",,,False
+30116900,holdout,56,3,272,273,-,-,PUNCT,,,,False
+30116900,holdout,57,3,274,279,какая,какой,DET,"Case=Nom,Gender=Fem,Number=Sing",,,False
+30116900,holdout,58,3,280,287,разница,разница,NOUN,"Animacy=Inan,Case=Nom,Gender=Fem,Number=Sing",,,False
+30116900,holdout,59,3,287,288,?,?,PUNCT,,,,False
+30116900,holdout,60,4,289,292,Это,это,PRON,"Case=Nom,Gender=Neut,Number=Sing",DET,,False
+30116900,holdout,61,4,293,296,как,как,SCONJ,,ADV,,False
+30116900,holdout,62,4,297,303,прийти,прийти,VERB,"Aspect=Perf,VerbForm=Inf",,,False
+30116900,holdout,63,4,304,305,к,к,ADP,,,,False
+30116900,holdout,64,4,306,317,парикмахеру,парикмахер,NOUN,"Animacy=Anim,Case=Dat,Gender=Masc,Number=Sing",,,False
+30116900,holdout,65,4,317,318,",",",",PUNCT,,,,False
+30116900,holdout,66,4,319,320,а,а,CCONJ,,,,False
+30116900,holdout,67,4,321,323,он,он,PRON,"Case=Nom,Gender=Masc,Number=Sing,Person=3",,,False
+30116900,holdout,68,4,324,328,тебе,ты,PRON,"Case=Dat,Number=Sing,Person=2",,,False
+30116900,holdout,69,4,329,330,-,-,PUNCT,,,,False
+30116900,holdout,70,4,331,333,не,не,PART,,,,False
+30116900,holdout,71,4,334,338,буду,быть,VERB,"Aspect=Imp,Mood=Ind,Number=Sing,Person=1,Tense=Fut,VerbForm=Fin",AUX,,False
+30116900,holdout,72,4,339,342,вас,вы,PRON,"Case=Acc,Number=Plur,Person=2",,,False
+30116900,holdout,73,4,343,349,стричь,стричь,VERB,"Aspect=Imp,VerbForm=Inf",,,False
+30116900,holdout,74,4,349,350,",",",",PUNCT,,,,False
+30116900,holdout,75,4,351,353,вы,вы,PRON,"Case=Nom,Number=Plur,Person=2",,,False
+30116900,holdout,76,4,354,357,мне,я,PRON,"Case=Dat,Number=Sing,Person=1",,,False
+30116900,holdout,77,4,358,360,не,не,PART,,,,False
+30116900,holdout,78,4,361,370,нравитесь,нравиться,VERB,"Aspect=Imp,Mood=Ind,Number=Plur,Person=2,Tense=Pres,VerbForm=Fin",,,False
+30116900,holdout,79,4,370,373,...,...,PUNCT,,,,False
+30116900,holdout,80,5,374,375,А,а,CCONJ,,,,False
+30116900,holdout,81,5,376,384,молодежь,молодёжь,NOUN,"Animacy=Anim,Case=Nom,Gender=Fem,Number=Sing",,в тексте без ё,False
+30116900,holdout,82,5,385,388,все,всё,PART,,PRON,усилительная частица «всё больше»,False
+30116900,holdout,83,5,389,395,больше,много,ADV,Degree=Cmp,,,False
+30116900,holdout,84,5,396,398,за,за,ADP,,,,False
+30116900,holdout,85,5,399,405,хайпом,хайп,NOUN,"Animacy=Inan,Case=Ins,Gender=Masc,Number=Sing",,,False
+30116900,holdout,86,5,406,413,гонится,гнаться,VERB,"Aspect=Imp,Mood=Ind,Number=Sing,Person=3,Tense=Pres,VerbForm=Fin",,,False
+30116900,holdout,87,5,413,414,",",",",PUNCT,,,,False
+30116900,holdout,88,5,415,416,а,а,CCONJ,,,,False
+30116900,holdout,89,5,417,422,нынче,нынче,ADV,,,,False
+30116900,holdout,90,5,423,426,LLM,LLM,NOUN,"Animacy=Inan,Case=Nom",PROPN,латиница; род в тексте не выражен,False
+30116900,holdout,91,5,427,429,на,на,ADP,,,,False
+30116900,holdout,92,5,430,435,хайпе,хайп,NOUN,"Animacy=Inan,Case=Loc,Gender=Masc,Number=Sing",,,False
+30116900,holdout,93,5,435,436,",",",",PUNCT,,,,False
+30116900,holdout,94,5,437,443,потому,потому,ADV,,SCONJ,,False
+30116900,holdout,95,5,444,445,и,и,PART,,CCONJ,,False
+30116900,holdout,96,5,446,451,имеем,иметь,VERB,"Aspect=Imp,Mood=Ind,Number=Plur,Person=1,Tense=Pres,VerbForm=Fin",,,False
+30116900,holdout,97,5,452,455,что,что,PRON,"Animacy=Inan,Case=Acc",SCONJ,,False
+30116900,holdout,98,5,456,461,имеем,иметь,VERB,"Aspect=Imp,Mood=Ind,Number=Plur,Person=1,Tense=Pres,VerbForm=Fin",,,False
+30116900,holdout,99,5,461,462,.,.,PUNCT,,,,False
+30116900,holdout,100,6,463,469,Другой,другой,ADJ,"Case=Nom,Gender=Masc,Number=Sing",,,False
+30116900,holdout,101,6,470,476,вопрос,вопрос,NOUN,"Animacy=Inan,Case=Nom,Gender=Masc,Number=Sing",,,False
+30116900,holdout,102,6,477,480,что,что,SCONJ,,,,False
+30116900,holdout,103,6,481,482,и,и,PART,,CCONJ,,False
+30116900,holdout,104,6,483,492,некоторые,некоторый,DET,"Case=Nom,Number=Plur",,,False
+30116900,holdout,105,6,493,505,работодатели,работодатель,NOUN,"Animacy=Anim,Case=Nom,Gender=Masc,Number=Plur",,,False
+30116900,holdout,106,6,506,507,(,(,PUNCT,,,,False
+30116900,holdout,107,6,507,511,пока,пока,ADV,,SCONJ,,False
+30116900,holdout,108,6,511,512,?,?,PUNCT,,,,False
+30116900,holdout,109,6,512,513,),),PUNCT,,,,False
+30116900,holdout,110,6,514,521,считают,считать,VERB,"Aspect=Imp,Mood=Ind,Number=Plur,Person=3,Tense=Pres,VerbForm=Fin",,,False
+30116900,holdout,111,6,522,525,LLM,LLM,NOUN,"Animacy=Inan,Case=Acc",PROPN,,False
+30116900,holdout,112,6,526,536,абсолютным,абсолютный,ADJ,"Case=Ins,Gender=Neut,Number=Sing",,,False
+30116900,holdout,113,6,537,544,оружием,оружие,NOUN,"Animacy=Inan,Case=Ins,Gender=Neut,Number=Sing",,,False
+30116900,holdout,114,6,544,547,...,...,PUNCT,,,,False
+30116904,dev,0,0,0,5,Очень,очень,ADV,,,,False
+30116904,dev,1,0,6,10,жаль,жаль,ADV,,PRED,предикатив,False
+30116904,dev,2,0,10,11,",",",",PUNCT,,,,False
+30116904,dev,3,0,12,15,что,что,SCONJ,,,,False
+30116904,dev,4,0,16,17,в,в,ADP,,,,False
+30116904,dev,5,0,18,23,таких,такой,DET,"Case=Loc,Number=Plur",,,False
+30116904,dev,6,0,24,31,статьях,статья,NOUN,"Animacy=Inan,Case=Loc,Gender=Fem,Number=Plur",,,False
+30116904,dev,7,0,32,39,никогда,никогда,ADV,,,,False
+30116904,dev,8,0,40,43,нет,нет,VERB,"Aspect=Imp,Mood=Ind,Number=Sing,Person=3,Tense=Pres,VerbForm=Fin",PRED,отрицательное бытийное «нет»,False
+30116904,dev,9,0,44,52,зарплаты,зарплата,NOUN,"Animacy=Inan,Case=Gen,Gender=Fem,Number=Sing",,,False
+30116904,dev,10,0,52,53,.,.,PUNCT,,,,False
+30116904,dev,11,1,54,57,Без,без,ADP,,,,False
+30116904,dev,12,1,58,61,неё,она,PRON,"Case=Gen,Gender=Fem,Number=Sing,Person=3",,,False
+30116904,dev,13,1,62,69,оценить,оценить,VERB,"Aspect=Perf,VerbForm=Inf",,,False
+30116904,dev,14,1,70,77,масштаб,масштаб,NOUN,"Animacy=Inan,Case=Acc,Gender=Masc,Number=Sing",,,False
+30116904,dev,15,1,78,86,проблемы,проблема,NOUN,"Animacy=Inan,Case=Gen,Gender=Fem,Number=Sing",,,False
+30116904,dev,16,1,87,97,невозможно,невозможно,ADV,,PRED,предикатив,False
+30116904,dev,17,1,97,98,.,.,PUNCT,,,,False
+30117254,dev,0,0,0,7,Времена,время,NOUN,"Animacy=Inan,Case=Nom,Gender=Neut,Number=Plur",,,False
+30117254,dev,1,0,8,18,изменились,измениться,VERB,"Aspect=Perf,Mood=Ind,Number=Plur,Tense=Past,VerbForm=Fin",,,False
+30117254,dev,2,0,18,19,.,.,PUNCT,,,,False
+30117254,dev,3,1,20,30,Изменились,измениться,VERB,"Aspect=Perf,Mood=Ind,Number=Plur,Tense=Past,VerbForm=Fin",,,False
+30117254,dev,4,1,31,38,подходы,подход,NOUN,"Animacy=Inan,Case=Nom,Gender=Masc,Number=Plur",,,False
+30117254,dev,5,1,39,40,к,к,ADP,,,,False
+30117254,dev,6,1,41,48,решению,решение,NOUN,"Animacy=Inan,Case=Dat,Gender=Neut,Number=Sing",,,False
+30117254,dev,7,1,49,52,дел,дело,NOUN,"Animacy=Inan,Case=Gen,Gender=Neut,Number=Plur",,,False
+30117254,dev,8,1,52,53,.,.,PUNCT,,,,False
+30117254,dev,9,2,54,60,Раньше,раньше,ADV,,,,False
+30117254,dev,10,2,61,69,выводили,выводить,VERB,"Aspect=Imp,Mood=Ind,Number=Plur,Tense=Past,VerbForm=Fin",,,False
+30117254,dev,11,2,70,76,лошадь,лошадь,NOUN,"Animacy=Anim,Case=Acc,Gender=Fem,Number=Sing",,,False
+30117254,dev,12,2,77,78,в,в,ADP,,,,False
+30117254,dev,13,2,79,83,поле,поле,NOUN,"Animacy=Inan,Case=Acc,Gender=Neut,Number=Sing",,,False
+30117254,dev,14,2,83,84,",",",",PUNCT,,,,False
+30117254,dev,15,2,85,96,прилаживали,прилаживать,VERB,"Aspect=Imp,Mood=Ind,Number=Plur,Tense=Past,VerbForm=Fin",,,False
+30117254,dev,16,2,97,101,соху,соха,NOUN,"Animacy=Inan,Case=Acc,Gender=Fem,Number=Sing",,,False
+30117254,dev,17,2,101,102,",",",",PUNCT,,,,False
+30117254,dev,18,2,103,104,и,и,CCONJ,,,,False
+30117254,dev,19,2,105,111,отсюда,отсюда,ADV,,,,False
+30117254,dev,20,2,112,113,и,и,CCONJ,,,,False
+30117254,dev,21,2,114,116,до,до,ADP,,,,False
+30117254,dev,22,2,117,123,вечера,вечер,NOUN,"Animacy=Inan,Case=Gen,Gender=Masc,Number=Sing",,,False
+30117254,dev,23,2,124,133,проходили,проходить,VERB,"Aspect=Imp,Mood=Ind,Number=Plur,Tense=Past,VerbForm=Fin",,,False
+30117254,dev,24,2,134,141,борозду,борозда,NOUN,"Animacy=Inan,Case=Acc,Gender=Fem,Number=Sing",,,False
+30117254,dev,25,2,142,144,за,за,ADP,,,,False
+30117254,dev,26,2,145,153,бороздой,борозда,NOUN,"Animacy=Inan,Case=Ins,Gender=Fem,Number=Sing",,,False
+30117254,dev,27,2,153,154,.,.,PUNCT,,,,False
+30117254,dev,28,3,155,160,Потом,потом,ADV,,,,False
+30117254,dev,29,3,161,168,полегче,полегче,ADV,Degree=Cmp,ADJ,предикатив,False
+30117254,dev,30,3,169,174,стало,стать,VERB,"Aspect=Perf,Mood=Ind,Number=Sing,Tense=Past,VerbForm=Fin",,,False
+30117254,dev,31,3,174,175,",",",",PUNCT,,,,False
+30117254,dev,32,3,176,185,появились,появиться,VERB,"Aspect=Perf,Mood=Ind,Number=Plur,Tense=Past,VerbForm=Fin",,,False
+30117254,dev,33,3,186,193,паровые,паровой,ADJ,"Case=Nom,Number=Plur",,,False
+30117254,dev,34,3,194,202,трактора,трактор,NOUN,"Animacy=Inan,Case=Nom,Gender=Masc,Number=Plur","NOUN:Case=Gen,Number=Sing",просторечная форма им. п. мн. ч. омонимична род. п. ед. ч.,False
+30117254,dev,35,3,203,204,с,с,ADP,,,,False
+30117254,dev,36,3,205,218,многозубчатым,многозубчатый,ADJ,"Case=Ins,Gender=Masc,Number=Sing",,,False
+30117254,dev,37,3,219,225,плугом,плуг,NOUN,"Animacy=Inan,Case=Ins,Gender=Masc,Number=Sing",,,False
+30117254,dev,38,3,225,226,.,.,PUNCT,,,,False
+30117254,dev,39,4,227,235,Водитель,водитель,NOUN,"Animacy=Anim,Case=Nom,Gender=Masc,Number=Sing",,,False
+30117254,dev,40,4,236,242,сменил,сменить,VERB,"Aspect=Perf,Mood=Ind,Gender=Masc,Number=Sing,Tense=Past,VerbForm=Fin",,,False
+30117254,dev,41,4,243,254,крестьянина,крестьянин,NOUN,"Animacy=Anim,Case=Acc,Gender=Masc,Number=Sing",NOUN:Case=Gen,,False
+30117254,dev,42,4,254,255,",",",",PUNCT,,,,False
+30117254,dev,43,4,256,257,в,в,ADP,,,,False
+30117254,dev,44,4,258,261,его,его,DET,"Case=Loc,Gender=Neut,Number=Sing,Person=3",PRON:Case=Gen,притяжательное употребление,False
+30117254,dev,45,4,262,270,нелегкой,нелёгкий,ADJ,"Case=Loc,Gender=Fem,Number=Sing",,,False
+30117254,dev,46,4,271,277,работе,работа,NOUN,"Animacy=Inan,Case=Loc,Gender=Fem,Number=Sing",,,False
+30117254,dev,47,4,277,278,.,.,PUNCT,,,,False
+30117254,dev,48,5,279,285,Спустя,спустя,ADP,,VERB,производный предлог,False
+30117254,dev,49,5,286,293,немного,немного,ADV,,DET,,False
+30117254,dev,50,5,294,301,времени,время,NOUN,"Animacy=Inan,Case=Gen,Gender=Neut,Number=Sing",,,False
+30117254,dev,51,5,301,302,",",",",PUNCT,,,,False
+30117254,dev,52,5,303,310,паровые,паровой,ADJ,"Case=Nom,Number=Plur",,,False
+30117254,dev,53,5,311,319,трактора,трактор,NOUN,"Animacy=Inan,Case=Nom,Gender=Masc,Number=Plur",,,False
+30117254,dev,54,5,320,328,заменили,заменить,VERB,"Aspect=Perf,Mood=Ind,Number=Plur,Tense=Past,VerbForm=Fin",,,False
+30117254,dev,55,5,329,331,на,на,ADP,,,,False
+30117254,dev,56,5,332,340,трактора,трактор,NOUN,"Animacy=Inan,Case=Acc,Gender=Masc,Number=Plur",NOUN:Case=Nom,,False
+30117254,dev,57,5,341,342,с,с,ADP,,,,False
+30117254,dev,58,5,343,346,ДВС,ДВС,NOUN,"Animacy=Inan,Case=Ins,Gender=Masc",PROPN,неизменяемая аббревиатура,False
+30117254,dev,59,5,346,347,.,.,PUNCT,,,,False
+30117254,dev,60,6,348,356,Водителю,водитель,NOUN,"Animacy=Anim,Case=Dat,Gender=Masc,Number=Sing",,,False
+30117254,dev,61,6,357,362,стало,стать,VERB,"Aspect=Perf,Mood=Ind,Number=Sing,Tense=Past,VerbForm=Fin",,,False
+30117254,dev,62,6,363,368,легче,легко,ADV,Degree=Cmp,,,False
+30117254,dev,63,6,369,378,управлять,управлять,VERB,"Aspect=Imp,VerbForm=Inf",,,False
+30117254,dev,64,6,378,379,",",",",PUNCT,,,,False
+30117254,dev,65,6,380,383,КПД,КПД,NOUN,"Animacy=Inan,Case=Nom,Gender=Masc",PROPN,неизменяемая аббревиатура,False
+30117254,dev,66,6,384,387,его,его,PRON,"Case=Gen,Gender=Masc,Number=Sing,Person=3",DET,,False
+30117254,dev,67,6,388,394,возрос,возрасти,VERB,"Aspect=Perf,Mood=Ind,Gender=Masc,Number=Sing,Tense=Past,VerbForm=Fin",,,False
+30117254,dev,68,6,394,395,.,.,PUNCT,,,,False
+30117254,dev,69,7,396,402,Спустя,спустя,ADP,,VERB,,False
+30117254,dev,70,7,403,406,еще,ещё,ADV,,PART,,False
+30117254,dev,71,7,407,412,время,время,NOUN,"Animacy=Inan,Case=Acc,Gender=Neut,Number=Sing",,,False
+30117254,dev,72,7,412,413,",",",",PUNCT,,,,False
+30117254,dev,73,7,414,423,появились,появиться,VERB,"Aspect=Perf,Mood=Ind,Number=Plur,Tense=Past,VerbForm=Fin",,,False
+30117254,dev,74,7,424,430,первые,первый,ADJ,"Case=Nom,Number=Plur",,порядковое прилагательное,False
+30117254,dev,75,7,431,442,беспилотные,беспилотный,ADJ,"Case=Nom,Number=Plur",,,False
+30117254,dev,76,7,443,451,трактора,трактор,NOUN,"Animacy=Inan,Case=Nom,Gender=Masc,Number=Plur",,,False
+30117254,dev,77,7,452,463,управляемые,управляемый,VERB,"Aspect=Imp,Case=Nom,Number=Plur,Tense=Pres,VerbForm=Part,Voice=Pass",,,False
+30117254,dev,78,7,464,466,по,по,ADP,,,,False
+30117254,dev,79,7,467,470,GPS,GPS,PROPN,Case=Dat,X,несклоняемое латинское сокращение,False
+30117254,dev,80,7,470,471,.,.,PUNCT,,,,False
+30117254,dev,81,8,472,480,Оператор,оператор,NOUN,"Animacy=Anim,Case=Nom,Gender=Masc,Number=Sing",,,False
+30117254,dev,82,8,481,487,сменил,сменить,VERB,"Aspect=Perf,Mood=Ind,Gender=Masc,Number=Sing,Tense=Past,VerbForm=Fin",,,False
+30117254,dev,83,8,488,496,водителя,водитель,NOUN,"Animacy=Anim,Case=Acc,Gender=Masc,Number=Sing",NOUN:Case=Gen,,False
+30117254,dev,84,8,497,498,и,и,CCONJ,,,,False
+30117254,dev,85,8,499,503,стал,стать,VERB,"Aspect=Perf,Mood=Ind,Gender=Masc,Number=Sing,Tense=Past,VerbForm=Fin",,,False
+30117254,dev,86,8,504,515,отслеживать,отслеживать,VERB,"Aspect=Imp,VerbForm=Inf",,,False
+30117254,dev,87,8,516,522,работу,работа,NOUN,"Animacy=Inan,Case=Acc,Gender=Fem,Number=Sing",,,False
+30117254,dev,88,8,523,528,сразу,сразу,ADV,,,,False
+30117254,dev,89,8,529,539,нескольких,несколько,DET,"Case=Gen,Number=Plur",NUM,,False
+30117254,dev,90,8,540,545,таких,такой,DET,"Case=Gen,Number=Plur",,,False
+30117254,dev,91,8,546,555,тракторов,трактор,NOUN,"Animacy=Inan,Case=Gen,Gender=Masc,Number=Plur",,,False
+30117254,dev,92,8,555,556,.,.,PUNCT,,,,False
+30117254,dev,93,9,557,563,Прошло,пройти,VERB,"Aspect=Perf,Mood=Ind,Gender=Neut,Number=Sing,Tense=Past,VerbForm=Fin",,,False
+30117254,dev,94,9,564,573,чуть-чуть,чуть-чуть,ADV,,,,False
+30117254,dev,95,9,574,581,времени,время,NOUN,"Animacy=Inan,Case=Gen,Gender=Neut,Number=Sing",,,False
+30117254,dev,96,9,582,583,и,и,CCONJ,,,,False
+30117254,dev,97,9,584,586,ИИ,ИИ,NOUN,"Animacy=Inan,Case=Nom,Gender=Masc,Number=Sing",PROPN,,False
+30117254,dev,98,9,587,593,сменил,сменить,VERB,"Aspect=Perf,Mood=Ind,Gender=Masc,Number=Sing,Tense=Past,VerbForm=Fin",,,False
+30117254,dev,99,9,594,603,оператора,оператор,NOUN,"Animacy=Anim,Case=Acc,Gender=Masc,Number=Sing",NOUN:Case=Gen,,False
+30117254,dev,100,9,604,606,на,на,ADP,,,,False
+30117254,dev,101,9,607,612,посту,пост,NOUN,"Animacy=Inan,Case=Loc,Gender=Masc,Number=Sing",,,False
+30117254,dev,102,9,612,613,.,.,PUNCT,,,,False
+30117254,dev,103,10,614,620,Теперь,теперь,ADV,,,,False
+30117254,dev,104,10,621,625,есть,быть,VERB,"Aspect=Imp,Mood=Ind,Number=Sing,Person=3,Tense=Pres,VerbForm=Fin",,,False
+30117254,dev,105,10,626,633,ведущий,ведущий,ADJ,"Case=Nom,Gender=Masc,Number=Sing",VERB,адъективация причастия,False
+30117254,dev,106,10,634,641,трактор,трактор,NOUN,"Animacy=Inan,Case=Nom,Gender=Masc,Number=Sing",,,False
+30117254,dev,107,10,642,643,и,и,CCONJ,,,,False
+30117254,dev,108,10,644,651,ведомые,ведомый,ADJ,"Case=Nom,Number=Plur",VERB,адъективация причастия,False
+30117254,dev,109,10,652,660,трактора,трактор,NOUN,"Animacy=Inan,Case=Nom,Gender=Masc,Number=Plur",,,False
+30117254,dev,110,10,660,661,.,.,PUNCT,,,,False
+30117254,dev,111,11,662,667,Также,также,ADV,,CCONJ,,False
+30117254,dev,112,11,668,678,происходит,происходить,VERB,"Aspect=Imp,Mood=Ind,Number=Sing,Person=3,Tense=Pres,VerbForm=Fin",,,False
+30117254,dev,113,11,679,680,и,и,PART,,CCONJ,,False
+30117254,dev,114,11,681,682,в,в,ADP,,,,False
+30117254,dev,115,11,683,685,IT,IT,NOUN,"Animacy=Inan,Case=Loc",PROPN,несклоняемое латинское сокращение,False
+30117254,dev,116,11,685,686,",",",",PUNCT,,,,False
+30117254,dev,117,11,687,696,понимание,понимание,NOUN,"Animacy=Inan,Case=Nom,Gender=Neut,Number=Sing",,,False
+30117254,dev,118,11,697,705,процесса,процесс,NOUN,"Animacy=Inan,Case=Gen,Gender=Masc,Number=Sing",,,False
+30117254,dev,119,11,706,716,заменяется,заменяться,VERB,"Aspect=Imp,Mood=Ind,Number=Sing,Person=3,Tense=Pres,VerbForm=Fin",,,False
+30117254,dev,120,11,717,719,на,на,ADP,,,,False
+30117254,dev,121,11,720,732,отслеживание,отслеживание,NOUN,"Animacy=Inan,Case=Acc,Gender=Neut,Number=Sing",,,False
+30117254,dev,122,11,733,741,процесса,процесс,NOUN,"Animacy=Inan,Case=Gen,Gender=Masc,Number=Sing",,,False
+30117254,dev,123,11,741,742,.,.,PUNCT,,,,False
+30143972,dev,0,0,0,2,Ну,ну,PART,,INTJ,,False
+30143972,dev,1,0,2,3,",",",",PUNCT,,,,False
+30143972,dev,2,0,4,10,насчёт,насчёт,ADP,,,,False
+30143972,dev,3,0,11,16,знака,знак,NOUN,"Animacy=Inan,Case=Gen,Gender=Masc,Number=Sing",,,False
+30143972,dev,4,0,17,24,зодиака,зодиак,NOUN,"Animacy=Inan,Case=Gen,Gender=Masc,Number=Sing",,,False
+30143972,dev,5,0,25,26,-,-,PUNCT,,,,False
+30143972,dev,6,0,27,34,перебор,перебор,NOUN,"Animacy=Inan,Case=Nom,Gender=Masc,Number=Sing",PRED,предикативное употребление,False
+30143972,dev,7,0,34,35,",",",",PUNCT,,,,False
+30143972,dev,8,0,36,43,слишком,слишком,ADV,,,,False
+30143972,dev,9,0,44,51,большая,большой,ADJ,"Case=Nom,Gender=Fem,Number=Sing",,,False
+30143972,dev,10,0,52,68,неопределённость,неопределённость,NOUN,"Animacy=Inan,Case=Nom,Gender=Fem,Number=Sing",,,False
+30143972,dev,11,0,68,69,.,.,PUNCT,,,,False
+30143972,dev,12,1,70,77,Неужели,неужели,PART,,,,False
+30143972,dev,13,1,78,86,документ,документ,NOUN,"Animacy=Inan,Case=Nom,Gender=Masc,Number=Sing",,,False
+30143972,dev,14,1,87,89,об,о,ADP,,,,False
+30143972,dev,15,1,90,101,образовании,образование,NOUN,"Animacy=Inan,Case=Loc,Gender=Neut,Number=Sing",,,False
+30143972,dev,16,1,102,108,вообще,вообще,ADV,,,,False
+30143972,dev,17,1,109,111,ни,ни,PART,,,,False
+30143972,dev,18,1,112,113,о,о,ADP,,,,False
+30143972,dev,19,1,114,117,чём,что,PRON,"Animacy=Inan,Case=Loc",SCONJ,,False
+30143972,dev,20,1,118,120,не,не,PART,,,,False
+30143972,dev,21,1,121,128,говорит,говорить,VERB,"Aspect=Imp,Mood=Ind,Number=Sing,Person=3,Tense=Pres,VerbForm=Fin",,,False
+30143972,dev,22,1,128,129,?,?,PUNCT,,,,False
+30201328,dev,0,0,0,3,Для,для,ADP,,,,False
+30201328,dev,1,0,4,9,этого,это,DET,"Case=Gen,Gender=Neut,Number=Sing",PRON,,False
+30201328,dev,2,0,10,13,гит,гит,NOUN,"Animacy=Inan,Case=Nom,Gender=Masc,Number=Sing",,разговорное написание без заглавной,False
+30201328,dev,3,0,14,18,есть,быть,VERB,"Aspect=Imp,Mood=Ind,Number=Sing,Person=3,Tense=Pres,VerbForm=Fin",,,False
+30201328,dev,4,0,18,19,",",",",PUNCT,,,,False
+30201328,dev,5,0,20,25,рядом,рядом,ADV,,,,False
+30201328,dev,6,0,26,27,с,с,ADP,,,,False
+30201328,dev,7,0,28,33,кодом,код,NOUN,"Animacy=Inan,Case=Ins,Gender=Masc,Number=Sing",,,False
+30201328,dev,8,0,34,40,должна,должный,ADJ,"Case=Nom,Gender=Fem,Number=Sing,Variant=Short",,краткое прилагательное,False
+30201328,dev,9,0,41,47,лежать,лежать,VERB,"Aspect=Imp,VerbForm=Inf",,,False
+30201328,dev,10,0,48,60,документация,документация,NOUN,"Animacy=Inan,Case=Nom,Gender=Fem,Number=Sing",,,False
+30201328,dev,11,0,61,71,актуальных,актуальный,ADJ,"Case=Gen,Number=Plur",,,False
+30201328,dev,12,0,72,78,версий,версия,NOUN,"Animacy=Inan,Case=Gen,Gender=Fem,Number=Plur",,,False
+30201328,dev,13,0,78,79,.,.,PUNCT,,,,False
+30201328,dev,14,1,80,85,Людям,люди,NOUN,"Animacy=Anim,Case=Dat,Gender=Masc,Number=Plur",,,False
+30201328,dev,15,1,86,90,тоже,тоже,ADV,,PART,,False
+30201328,dev,16,1,91,99,непросто,непросто,ADV,,PRED,предикатив,False
+30201328,dev,17,1,100,106,искать,искать,VERB,"Aspect=Imp,VerbForm=Inf",,,False
+30201328,dev,18,1,107,115,подобные,подобный,ADJ,"Case=Acc,Number=Plur",,,False
+30201328,dev,19,1,116,120,баги,баг,NOUN,"Animacy=Inan,Case=Acc,Gender=Masc,Number=Plur",,,False
+30201328,dev,20,1,120,121,",",",",PUNCT,,,,False
+30201328,dev,21,1,122,126,логи,лог,NOUN,"Animacy=Inan,Case=Nom,Gender=Masc,Number=Plur",,,False
+30201328,dev,22,1,127,132,нужны,нужный,ADJ,"Case=Nom,Number=Plur,Variant=Short",,краткое прилагательное,False
+30201328,dev,23,1,133,134,и,и,CCONJ,,,,False
+30201328,dev,24,1,135,140,много,много,ADV,,NUM,,False
+30201328,dev,25,1,141,148,времени,время,NOUN,"Animacy=Inan,Case=Gen,Gender=Neut,Number=Sing",,,False
+30201328,dev,26,1,149,150,в,в,ADP,,,,False
+30201328,dev,27,1,151,154,них,они,PRON,"Case=Loc,Number=Plur,Person=3",,,False
+30201328,dev,28,1,155,166,разбираться,разбираться,VERB,"Aspect=Imp,VerbForm=Inf",,,False
+30201328,dev,29,1,166,167,.,.,PUNCT,,,,False
+30201628,dev,0,0,0,6,Статья,статья,NOUN,"Animacy=Inan,Case=Nom,Gender=Fem,Number=Sing",,,False
+30201628,dev,1,0,7,17,интересная,интересный,ADJ,"Case=Nom,Gender=Fem,Number=Sing",,,False
+30201628,dev,2,0,17,18,.,.,PUNCT,,,,False
+30201628,dev,3,1,19,25,Честно,честно,ADV,,,,False
+30201628,dev,4,1,26,29,про,про,ADP,,,,False
+30201628,dev,5,1,30,41,вайб-кодинг,вайб-кодинг,NOUN,"Animacy=Inan,Case=Acc,Gender=Masc,Number=Sing",,дефисное неологизм-заимствование,False
+30201628,dev,6,1,42,43,и,и,CCONJ,,,,False
+30201628,dev,7,1,44,50,косяки,косяк,NOUN,"Animacy=Inan,Case=Acc,Gender=Masc,Number=Plur",,,False
+30201628,dev,8,1,50,51,.,.,PUNCT,,,,False
+30201628,dev,9,2,52,58,Только,только,PART,,CCONJ,,False
+30201628,dev,10,2,59,64,видно,видно,ADV,,PRED,предикатив,False
+30201628,dev,11,2,64,65,",",",",PUNCT,,,,False
+30201628,dev,12,2,66,69,что,что,SCONJ,,,,False
+30201628,dev,13,2,70,72,её,она,PRON,"Case=Acc,Gender=Fem,Number=Sing,Person=3",,«её» = «статью»,False
+30201628,dev,14,2,73,77,тоже,тоже,ADV,,PART,,False
+30201628,dev,15,2,78,84,Claude,Claude,PROPN,"Animacy=Anim,Case=Nom",NOUN,"латинское имя, несклоняемое",False
+30201628,dev,16,2,85,90,писал,писать,VERB,"Aspect=Imp,Mood=Ind,Gender=Masc,Number=Sing,Tense=Past,VerbForm=Fin",,,False
+30201628,dev,17,2,91,93,xD,xD,X,,,смайл-эмотикон,False
+30201628,dev,18,2,94,95,В,в,ADP,,,,False
+30201628,dev,19,2,96,105,остальном,остальной,ADJ,"Case=Loc,Gender=Neut,Number=Sing",,,False
+30201628,dev,20,2,106,116,интересный,интересный,ADJ,"Case=Nom,Gender=Masc,Number=Sing",,,False
+30201628,dev,21,2,117,121,опыт,опыт,NOUN,"Animacy=Inan,Case=Nom,Gender=Masc,Number=Sing",,,False
+30201628,dev,22,2,121,122,.,.,PUNCT,,,,False
+30561492,holdout,0,0,0,1,А,а,CCONJ,,,,False
+30561492,holdout,1,0,2,8,дальше,дальше,ADV,,,,False
+30561492,holdout,2,0,9,17,вайбсекс,вайбсекс,NOUN,"Animacy=Inan,Case=Nom,Gender=Masc,Number=Sing",,окказионализм,False
+30561492,holdout,3,0,17,18,",",",",PUNCT,,,,False
+30561492,holdout,4,0,19,28,вайбспорт,вайбспорт,NOUN,"Animacy=Inan,Case=Nom,Gender=Masc,Number=Sing",,окказионализм,False
+30561492,holdout,5,0,28,29,",",",",PUNCT,,,,False
+30561492,holdout,6,0,30,39,вайбжизнь,вайбжизнь,NOUN,"Animacy=Inan,Case=Nom,Gender=Fem,Number=Sing",,окказионализм,False
+30561492,holdout,7,0,39,40,.,.,PUNCT,,,,False
+30562608,holdout,0,0,0,6,Вообще,вообще,ADV,,,,False
+30562608,holdout,1,0,7,9,не,не,PART,,,,False
+30562608,holdout,2,0,10,14,факт,факт,NOUN,"Animacy=Inan,Case=Nom,Gender=Masc,Number=Sing",,,False
+30562608,holdout,3,0,15,18,что,что,SCONJ,,,,False
+30562608,holdout,4,0,19,23,RUST,RUST,PROPN,"Animacy=Inan,Case=Nom",NOUN,"название языка, латиница",False
+30562608,holdout,5,0,23,24,.,.,PUNCT,,,,False
+30562608,holdout,6,1,25,28,Это,это,PRON,"Case=Nom,Gender=Neut,Number=Sing",DET,,False
+30562608,holdout,7,1,29,35,просто,просто,PART,,ADV,,False
+30562608,holdout,8,1,36,40,одна,один,NUM,"Case=Nom,Gender=Fem,Number=Sing",,,False
+30562608,holdout,9,1,41,43,из,из,ADP,,,,False
+30562608,holdout,10,1,44,49,опций,опция,NOUN,"Animacy=Inan,Case=Gen,Gender=Fem,Number=Plur",,,False
+30562608,holdout,11,1,49,50,",",",",PUNCT,,,,False
+30562608,holdout,12,1,51,58,которая,который,PRON,"Case=Nom,Gender=Fem,Number=Sing",,,False
+30562608,holdout,13,1,59,64,имеет,иметь,VERB,"Aspect=Imp,Mood=Ind,Number=Sing,Person=3,Tense=Pres,VerbForm=Fin",,,False
+30562608,holdout,14,1,65,72,адептов,адепт,NOUN,"Animacy=Anim,Case=Gen,Gender=Masc,Number=Plur",,,False
+30562608,holdout,15,1,72,73,),),PUNCT,,,,False
+30562608,holdout,16,1,74,75,Я,я,PRON,"Case=Nom,Number=Sing,Person=1",,,False
+30562608,holdout,17,1,76,80,вижу,видеть,VERB,"Aspect=Imp,Mood=Ind,Number=Sing,Person=1,Tense=Pres,VerbForm=Fin",,,False
+30562608,holdout,18,1,81,84,что,что,SCONJ,,,,False
+30562608,holdout,19,1,85,91,скорее,скоро,ADV,Degree=Cmp,,в составе «скорее всего»,False
+30562608,holdout,20,1,92,97,всего,всего,PART,,PRON,в составе «скорее всего»,False
+30562608,holdout,21,1,98,101,это,это,PRON,"Case=Nom,Gender=Neut,Number=Sing",DET,,False
+30562608,holdout,22,1,102,108,должен,должный,ADJ,"Case=Nom,Gender=Masc,Number=Sing,Variant=Short",,краткое прилагательное,False
+30562608,holdout,23,1,109,113,быть,быть,VERB,"Aspect=Imp,VerbForm=Inf",,связка,False
+30562608,holdout,24,1,114,127,компилируемый,компилируемый,VERB,"Aspect=Imp,Case=Nom,Gender=Masc,Number=Sing,Tense=Pres,VerbForm=Part,Voice=Pass",,,False
+30562608,holdout,25,1,128,132,язык,язык,NOUN,"Animacy=Inan,Case=Nom,Gender=Masc,Number=Sing",,,False
+30562608,holdout,26,1,133,149,программирования,программирование,NOUN,"Animacy=Inan,Case=Gen,Gender=Neut,Number=Sing",,,False
+30562608,holdout,27,1,150,151,с,с,ADP,,,,False
+30562608,holdout,28,1,152,158,четкой,чёткий,ADJ,"Case=Ins,Gender=Fem,Number=Sing",,,False
+30562608,holdout,29,1,159,169,типизацией,типизация,NOUN,"Animacy=Inan,Case=Ins,Gender=Fem,Number=Sing",,,False
+30562608,holdout,30,1,170,171,(,(,PUNCT,,,,False
+30562608,holdout,31,1,171,178,гораздо,гораздо,ADV,,,,False
+30562608,holdout,32,1,179,184,проще,просто,ADV,Degree=Cmp,ADJ,,False
+30562608,holdout,33,1,185,199,оптимизировать,оптимизировать,VERB,"Aspect=Imp,VerbForm=Inf",,,False
+30562608,holdout,34,1,200,203,под,под,ADP,,,,False
+30562608,holdout,35,1,204,214,конкретную,конкретный,ADJ,"Case=Acc,Gender=Fem,Number=Sing",,,False
+30562608,holdout,36,1,215,224,платформу,платформа,NOUN,"Animacy=Inan,Case=Acc,Gender=Fem,Number=Sing",,,False
+30562608,holdout,37,1,224,225,),),PUNCT,,,,False
+30562608,holdout,38,1,225,226,",",",",PUNCT,,,,False
+30562608,holdout,39,1,227,228,с,с,ADP,,,,False
+30562608,holdout,40,1,229,238,минимумом,минимум,NOUN,"Animacy=Inan,Case=Ins,Gender=Masc,Number=Sing",,,False
+30562608,holdout,41,1,239,247,языковых,языковой,ADJ,"Case=Gen,Number=Plur",,,False
+30562608,holdout,42,1,248,259,конструкций,конструкция,NOUN,"Animacy=Inan,Case=Gen,Gender=Fem,Number=Plur",,,False
+30562608,holdout,43,1,260,261,(,(,PUNCT,,,,False
+30562608,holdout,44,1,261,267,размер,размер,NOUN,"Animacy=Inan,Case=Nom,Gender=Masc,Number=Sing",,,False
+30562608,holdout,45,1,268,272,кода,код,NOUN,"Animacy=Inan,Case=Gen,Gender=Masc,Number=Sing",,,False
+30562608,holdout,46,1,273,274,и,и,CCONJ,,,,False
+30562608,holdout,47,1,275,278,его,его,DET,"Case=Nom,Gender=Masc,Number=Sing,Person=3",PRON:Case=Gen,,False
+30562608,holdout,48,1,279,289,читаемость,читаемость,NOUN,"Animacy=Inan,Case=Nom,Gender=Fem,Number=Sing",,,False
+30562608,holdout,49,1,290,292,не,не,PART,,,,False
+30562608,holdout,50,1,293,298,важна,важный,ADJ,"Case=Nom,Gender=Fem,Number=Sing,Variant=Short",,краткое прилагательное,False
+30562608,holdout,51,1,298,299,",",",",PUNCT,,,,False
+30562608,holdout,52,1,300,304,если,если,SCONJ,,,,False
+30562608,holdout,53,1,305,312,принять,принять,VERB,"Aspect=Perf,VerbForm=Inf",,,False
+30562608,holdout,54,1,313,316,что,что,SCONJ,,,,False
+30562608,holdout,55,1,317,320,код,код,NOUN,"Animacy=Inan,Case=Nom,Gender=Masc,Number=Sing",,,False
+30562608,holdout,56,1,321,331,написанный,написать,VERB,"Aspect=Perf,Case=Nom,Gender=Masc,Number=Sing,Tense=Past,VerbForm=Part,Voice=Pass",,,False
+30562608,holdout,57,1,332,334,ИИ,ИИ,NOUN,"Animacy=Inan,Case=Ins,Gender=Masc,Number=Sing",PROPN,омонимия им. и тв. падежа,False
+30562608,holdout,58,1,335,340,будет,быть,VERB,"Aspect=Imp,Mood=Ind,Number=Sing,Person=3,Tense=Fut,VerbForm=Fin",,связка,False
+30562608,holdout,59,1,341,342,в,в,ADP,,,,False
+30562608,holdout,60,1,343,353,дальнейшем,дальнейший,ADJ,"Case=Loc,Gender=Neut,Number=Sing",,,False
+30562608,holdout,61,1,354,368,поддерживаться,поддерживаться,VERB,"Aspect=Imp,VerbForm=Inf,Voice=Pass",,,False
+30562608,holdout,62,1,369,375,только,только,PART,,,,False
+30562608,holdout,63,1,376,378,ИИ,ИИ,NOUN,"Animacy=Inan,Case=Ins,Gender=Masc,Number=Sing",PROPN,,False
+30562608,holdout,64,1,379,380,и,и,CCONJ,,,,False
+30562608,holdout,65,1,381,383,ИИ,ИИ,NOUN,"Animacy=Inan,Case=Nom,Gender=Masc,Number=Sing",PROPN,,False
+30562608,holdout,66,1,384,386,не,не,PART,,,,False
+30562608,holdout,67,1,387,393,делает,делать,VERB,"Aspect=Imp,Mood=Ind,Number=Sing,Person=3,Tense=Pres,VerbForm=Fin",,,False
+30562608,holdout,68,1,394,400,ошибки,ошибка,NOUN,"Animacy=Inan,Case=Gen,Gender=Fem,Number=Sing","NOUN:Case=Acc,Number=Plur",родительный при отрицании конкурирует с винительным мн. ч.,False
+30562608,holdout,69,1,401,403,за,за,ADP,,,,False
+30562608,holdout,70,1,404,411,которые,который,PRON,"Case=Acc,Number=Plur",,,False
+30562608,holdout,71,1,412,414,мы,мы,PRON,"Case=Nom,Number=Plur,Person=1",,,False
+30562608,holdout,72,1,415,418,все,все,PRON,"Case=Nom,Number=Plur",DET,,False
+30562608,holdout,73,1,419,422,так,так,ADV,,,,False
+30562608,holdout,74,1,423,424,"""","""",PUNCT,,,,False
+30562608,holdout,75,1,424,429,любим,любить,VERB,"Aspect=Imp,Mood=Ind,Number=Plur,Person=1,Tense=Pres,VerbForm=Fin",,,False
+30562608,holdout,76,1,429,430,"""","""",PUNCT,,,,False
+30562608,holdout,77,1,431,432,С,С,PROPN,"Case=Acc,Gender=Masc,Number=Sing",,кириллическая «С» вместо латинской C,False
+30562608,holdout,78,1,432,433,),),PUNCT,,,,False
+30562608,holdout,79,1,433,434,),),PUNCT,,,,False
+30562608,holdout,80,1,434,435,),),PUNCT,,,,False
+30562608,holdout,81,1,435,436,),),PUNCT,,,,False
+30562608,holdout,82,1,436,437,),),PUNCT,,,,False
+30562608,holdout,83,1,437,438,.,.,PUNCT,,,,False
+30562608,holdout,84,2,439,445,Скорее,скоро,ADV,Degree=Cmp,,,False
+30562608,holdout,85,2,446,451,всего,всего,PART,,PRON,,False
+30562608,holdout,86,2,452,453,С,С,PROPN,"Case=Nom,Gender=Masc,Number=Sing",,,False
+30562608,holdout,87,2,454,462,подобное,подобный,ADJ,"Case=Nom,Gender=Neut,Number=Sing",,,False
+30562608,holdout,88,2,462,463,",",",",PUNCT,,,,False
+30562608,holdout,89,2,464,465,с,с,ADP,,,,False
+30562608,holdout,90,2,466,472,сильно,сильно,ADV,,,,False
+30562608,holdout,91,2,473,482,урезанным,урезанный,VERB,"Aspect=Perf,Case=Ins,Gender=Masc,Number=Sing,Tense=Past,VerbForm=Part,Voice=Pass",,,False
+30562608,holdout,92,2,483,494,синтаксисом,синтаксис,NOUN,"Animacy=Inan,Case=Ins,Gender=Masc,Number=Sing",,,False
+30562608,holdout,93,2,494,495,.,.,PUNCT,,,,False
+30563196,holdout,0,0,0,6,Извини,извинить,VERB,"Aspect=Perf,Mood=Imp,Number=Sing,Person=2,VerbForm=Fin",PART,вводное употребление,False
+30563196,holdout,1,0,6,7,.,.,PUNCT,,,,False
+30563196,holdout,2,1,8,9,(,(,PUNCT,,,,False
+30563196,holdout,3,1,9,10,с,с,X,,ADP,"подпись «(с)», не предлог",False
+30563196,holdout,4,1,10,11,),),PUNCT,,,,False
+30563196,holdout,5,1,12,14,ИИ,ИИ,NOUN,"Animacy=Inan,Case=Nom,Gender=Masc,Number=Sing",PROPN,подпись автора-ИИ,False
+30563196,holdout,6,1,14,15,.,.,PUNCT,,,,False
+30565282,holdout,0,0,0,10,Интересный,интересный,ADJ,"Case=Nom,Gender=Masc,Number=Sing",,,False
+30565282,holdout,1,0,11,17,подход,подход,NOUN,"Animacy=Inan,Case=Nom,Gender=Masc,Number=Sing",,,False
+30565282,holdout,2,0,17,18,.,.,PUNCT,,,,False
+30565282,holdout,3,1,19,20,А,а,CCONJ,,,,False
+30565282,holdout,4,1,21,24,как,как,ADV,,SCONJ,,False
+30565282,holdout,5,1,25,26,у,у,ADP,,,,False
+30565282,holdout,6,1,27,30,вас,вы,PRON,"Case=Gen,Number=Plur,Person=2",,,False
+30565282,holdout,7,1,31,39,решается,решаться,VERB,"Aspect=Imp,Mood=Ind,Number=Sing,Person=3,Tense=Pres,VerbForm=Fin",,,False
+30565282,holdout,8,1,40,48,ситуация,ситуация,NOUN,"Animacy=Inan,Case=Nom,Gender=Fem,Number=Sing",,,False
+30565282,holdout,9,1,48,49,",",",",PUNCT,,,,False
+30565282,holdout,10,1,50,55,когда,когда,SCONJ,,ADV,,False
+30565282,holdout,11,1,56,63,аудитор,аудитор,NOUN,"Animacy=Anim,Case=Nom,Gender=Masc,Number=Sing",,,False
+30565282,holdout,12,1,64,67,дал,дать,VERB,"Aspect=Perf,Mood=Ind,Gender=Masc,Number=Sing,Tense=Past,VerbForm=Fin",,,False
+30565282,holdout,13,1,68,72,PASS,PASS,NOUN,"Animacy=Inan,Case=Acc,Gender=Masc,Number=Sing",,латинское несклоняемое,False
+30565282,holdout,14,1,72,73,",",",",PUNCT,,,,False
+30565282,holdout,15,1,74,75,а,а,CCONJ,,,,False
+30565282,holdout,16,1,76,81,после,после,ADP,,,,False
+30565282,holdout,17,1,82,87,этого,это,PRON,"Case=Gen,Gender=Neut,Number=Sing",DET,,False
+30565282,holdout,18,1,88,91,код,код,NOUN,"Animacy=Inan,Case=Nom,Gender=Masc,Number=Sing",,,False
+30565282,holdout,19,1,92,93,в,в,ADP,,,,False
+30565282,holdout,20,1,94,99,ветке,ветка,NOUN,"Animacy=Inan,Case=Loc,Gender=Fem,Number=Sing",,,False
+30565282,holdout,21,1,100,103,ещё,ещё,ADV,,,,False
+30565282,holdout,22,1,104,113,изменился,измениться,VERB,"Aspect=Perf,Mood=Ind,Gender=Masc,Number=Sing,Tense=Past,VerbForm=Fin",,,False
+30565282,holdout,23,1,113,114,?,?,PUNCT,,,,False
+30565282,holdout,24,2,115,123,Проверка,проверка,NOUN,"Animacy=Inan,Case=Nom,Gender=Fem,Number=Sing",,,False
+30565282,holdout,25,2,124,130,как-то,как-то,ADV,,,,False
+30565282,holdout,26,2,131,140,привязана,привязать,VERB,"Aspect=Perf,Case=Nom,Gender=Fem,Number=Sing,Tense=Past,VerbForm=Part,Voice=Pass",,краткое страдательное причастие,False
+30565282,holdout,27,2,141,142,к,к,ADP,,,,False
+30565282,holdout,28,2,143,153,конкретной,конкретный,ADJ,"Case=Dat,Gender=Fem,Number=Sing",,,False
+30565282,holdout,29,2,154,161,ревизии,ревизия,NOUN,"Animacy=Inan,Case=Dat,Gender=Fem,Number=Sing",,,False
+30565282,holdout,30,2,161,162,/,/,PUNCT,,,,False
+30565282,holdout,31,2,162,168,commit,commit,X,,NOUN,иноязычное вкрапление без адаптации,False
+30565282,holdout,32,2,169,172,SHA,SHA,PROPN,"Animacy=Inan,Case=Nom",,латинское сокращение,False
+30565282,holdout,33,2,173,176,или,или,CCONJ,,,,False
+30565282,holdout,34,2,177,181,цикл,цикл,NOUN,"Animacy=Inan,Case=Nom,Gender=Masc,Number=Sing",,,False
+30565282,holdout,35,2,182,188,просто,просто,ADV,,PART,,False
+30565282,holdout,36,2,189,200,запускается,запускаться,VERB,"Aspect=Imp,Mood=Ind,Number=Sing,Person=3,Tense=Pres,VerbForm=Fin",,,False
+30565282,holdout,37,2,201,207,заново,заново,ADV,,,,False
+30565282,holdout,38,2,207,208,?,?,PUNCT,,,,False
+syn01,synthetic,0,0,0,10,Вайбкодеры,вайбкодер,NOUN,"Animacy=Anim,Case=Nom,Gender=Masc,Number=Plur",,"кандидат в неологизмы, словарной нормы нет",True
+syn01,synthetic,1,0,11,22,закоммитили,закоммитить,VERB,"Aspect=Perf,Mood=Ind,Number=Plur,Tense=Past,VerbForm=Fin",,профессиональный жаргонизм,True
+syn01,synthetic,2,0,23,28,фиксы,фикс,NOUN,"Animacy=Inan,Case=Acc,Gender=Masc,Number=Plur",,жаргонизм,True
+syn01,synthetic,3,0,28,29,.,.,PUNCT,,,,True
+syn02,synthetic,0,0,0,5,Агент,агент,NOUN,"Animacy=Anim,Case=Nom,Gender=Masc,Number=Sing",,,True
+syn02,synthetic,1,0,6,17,завайбкодил,завайбкодить,VERB,"Aspect=Perf,Mood=Ind,Gender=Masc,Number=Sing,Tense=Past,VerbForm=Fin",,"окказионализм, словообразовательно правильный",True
+syn02,synthetic,2,0,18,26,прототип,прототип,NOUN,"Animacy=Inan,Case=Acc,Gender=Masc,Number=Sing",,,True
+syn02,synthetic,3,0,26,27,.,.,PUNCT,,,,True
+syn03,synthetic,0,0,0,11,Оркестратор,оркестратор,NOUN,"Animacy=Anim,Case=Nom,Gender=Masc,Number=Sing",,,True
+syn03,synthetic,1,0,12,19,спавнит,спавнить,VERB,"Aspect=Imp,Mood=Ind,Number=Sing,Person=3,Tense=Pres,VerbForm=Fin",,сленговый заимствованный глагол,True
+syn03,synthetic,2,0,20,30,сабагентов,сабагент,NOUN,"Animacy=Anim,Case=Acc,Gender=Masc,Number=Plur",NOUN:Case=Gen,Gen/Acc омонимия у одушевлённых,True
+syn03,synthetic,3,0,30,31,.,.,PUNCT,,,,True
+syn04,synthetic,0,0,0,3,Это,это,PRON,"Case=Nom,Gender=Neut,Number=Sing",DET,,True
+syn04,synthetic,1,0,4,12,какой-то,какой-то,DET,"Case=Nom,Gender=Masc,Number=Sing",,,True
+syn04,synthetic,2,0,13,20,JS-слоп,JS-слоп,NOUN,"Animacy=Inan,Case=Nom,Gender=Masc,Number=Sing",,латиница + кириллица в одном дефисном токене,True
+syn04,synthetic,3,0,20,21,.,.,PUNCT,,,,True
+syn05,synthetic,0,0,0,9,Настройки,настройка,NOUN,"Animacy=Inan,Case=Nom,Gender=Fem,Number=Plur","NOUN:Case=Gen,Number=Sing",«настройки» = им. мн. при сказуемом «слетели»,True
+syn05,synthetic,1,0,10,16,модели,модель,NOUN,"Animacy=Inan,Case=Gen,Gender=Fem,Number=Sing","NOUN:Case=Nom,Number=Plur",,True
+syn05,synthetic,2,0,17,24,слетели,слететь,VERB,"Aspect=Perf,Mood=Ind,Number=Plur,Tense=Past,VerbForm=Fin",,,True
+syn05,synthetic,3,0,24,25,.,.,PUNCT,,,,True
+syn06,synthetic,0,0,0,2,Мы,мы,PRON,"Case=Nom,Number=Plur,Person=1",,,True
+syn06,synthetic,1,0,3,11,сравнили,сравнить,VERB,"Aspect=Perf,Mood=Ind,Number=Plur,Tense=Past,VerbForm=Fin",,,True
+syn06,synthetic,2,0,12,18,модели,модель,NOUN,"Animacy=Inan,Case=Acc,Gender=Fem,Number=Plur","NOUN:Case=Gen,Number=Sing",вин. мн. при переходном глаголе,True
+syn06,synthetic,3,0,18,19,.,.,PUNCT,,,,True
+syn07,synthetic,0,0,0,5,Агент,агент,NOUN,"Animacy=Anim,Case=Nom,Gender=Masc,Number=Sing",,,True
+syn07,synthetic,1,0,6,12,собрал,собрать,VERB,"Aspect=Perf,Mood=Ind,Gender=Masc,Number=Sing,Tense=Past,VerbForm=Fin",,,True
+syn07,synthetic,2,0,13,19,данные,данные,NOUN,"Animacy=Inan,Case=Acc,Gender=Neut,Number=Plur",,pluralia tantum,True
+syn07,synthetic,3,0,19,20,.,.,PUNCT,,,,True
+syn08,synthetic,0,0,0,6,Данные,данный,VERB,"Animacy=Inan,Aspect=Perf,Case=Nom,Number=Plur,Tense=Past,VerbForm=Part,Voice=Pass",ADJ,причастие «данные (кем-то)»,True
+syn08,synthetic,1,0,7,13,агенту,агент,NOUN,"Animacy=Anim,Case=Dat,Gender=Masc,Number=Sing",,,True
+syn08,synthetic,2,0,14,24,инструкции,инструкция,NOUN,"Animacy=Inan,Case=Nom,Gender=Fem,Number=Plur",,,True
+syn08,synthetic,3,0,25,33,устарели,устареть,VERB,"Aspect=Perf,Mood=Ind,Number=Plur,Tense=Past,VerbForm=Fin",,,True
+syn08,synthetic,4,0,33,34,.,.,PUNCT,,,,True
+syn09,synthetic,0,0,0,1,У,у,ADP,Case=Gen,,,True
+syn09,synthetic,1,0,2,8,агента,агент,NOUN,"Animacy=Anim,Case=Gen,Gender=Masc,Number=Sing",,,True
+syn09,synthetic,2,0,9,15,другой,другой,ADJ,"Case=Nom,Degree=Pos,Gender=Masc,Number=Sing",,,True
+syn09,synthetic,3,0,16,20,ключ,ключ,NOUN,"Animacy=Inan,Case=Nom,Gender=Masc,Number=Sing",,значение «credential»,True
+syn09,synthetic,4,0,21,24,API,API,X,,NOUN,"латинское несклоняемое, приложение к «ключ»",True
+syn09,synthetic,5,0,24,25,.,.,PUNCT,,,,True
+syn10,synthetic,0,0,0,1,В,в,ADP,Case=Loc,,,True
+syn10,synthetic,1,0,2,6,лесу,лес,NOUN,"Animacy=Inan,Case=Loc,Gender=Masc,Number=Sing",,,True
+syn10,synthetic,2,0,7,11,бьёт,бить,VERB,"Aspect=Imp,Mood=Ind,Number=Sing,Person=3,Tense=Pres,VerbForm=Fin",,,True
+syn10,synthetic,3,0,12,16,ключ,ключ,NOUN,"Animacy=Inan,Case=Nom,Gender=Masc,Number=Sing",,значение «родник»,True
+syn10,synthetic,4,0,16,17,.,.,PUNCT,,,,True
+syn11,synthetic,0,0,0,3,Код,код,NOUN,"Animacy=Inan,Case=Nom,Gender=Masc,Number=Sing",,,True
+syn11,synthetic,1,0,4,9,лежит,лежать,VERB,"Aspect=Imp,Mood=Ind,Number=Sing,Person=3,Tense=Pres,VerbForm=Fin",,,True
+syn11,synthetic,2,0,10,11,в,в,ADP,Case=Loc,,,True
+syn11,synthetic,3,0,12,16,репе,репа,NOUN,"Animacy=Inan,Case=Loc,Gender=Fem,Number=Sing",,"сленговое «репозиторий», словарная лемма «репа»",True
+syn11,synthetic,4,0,16,17,.,.,PUNCT,,,,True
+syn12,synthetic,0,0,0,1,В,в,ADP,Case=Loc,,,True
+syn12,synthetic,1,0,2,6,репе,репа,NOUN,"Animacy=Inan,Case=Loc,Gender=Fem,Number=Sing",,,True
+syn12,synthetic,2,0,7,12,много,много,ADV,,NUM,,True
+syn12,synthetic,3,0,13,22,витаминов,витамин,NOUN,"Animacy=Inan,Case=Gen,Gender=Masc,Number=Plur",,,True
+syn12,synthetic,4,0,22,23,.,.,PUNCT,,,,True
+syn13,synthetic,0,0,0,4,Файл,файл,NOUN,"Animacy=Inan,Case=Nom,Gender=Masc,Number=Sing",,,True
+syn13,synthetic,1,0,5,10,лежит,лежать,VERB,"Aspect=Imp,Mood=Ind,Number=Sing,Person=3,Tense=Pres,VerbForm=Fin",,,True
+syn13,synthetic,2,0,11,12,в,в,ADP,Case=Loc,,,True
+syn13,synthetic,3,0,13,33,~/repo/api-keys.yaml,~/repo/api-keys.yaml,X,,,путь одним токеном: не словоформа,True
+syn13,synthetic,4,0,33,34,",",",",PUNCT,,,,True
+syn13,synthetic,5,0,35,42,проверь,проверить,VERB,"Aspect=Perf,Mood=Imp,Number=Sing,Person=2,VerbForm=Fin",,,True
+syn13,synthetic,6,0,43,74,https://habr.com/ru/articles/1/,https://habr.com/ru/articles/1/,X,,,URL одним токеном,True
+syn14,synthetic,0,0,0,1,—,—,PUNCT,,,,True
+syn14,synthetic,1,0,2,4,Он,он,PRON,"Case=Nom,Gender=Masc,Number=Sing,Person=3",,,True
+syn14,synthetic,2,0,5,12,починил,починить,VERB,"Aspect=Perf,Mood=Ind,Gender=Masc,Number=Sing,Tense=Past,VerbForm=Fin",,,True
+syn14,synthetic,3,0,12,13,?,?,PUNCT,,,,True
+syn14,synthetic,4,0,14,15,—,—,PUNCT,,,,True
+syn14,synthetic,5,0,16,23,Починил,починить,VERB,"Aspect=Perf,Mood=Ind,Gender=Masc,Number=Sing,Tense=Past,VerbForm=Fin",,эллипсис подлежащего,True
+syn14,synthetic,6,0,23,24,.,.,PUNCT,,,,True
+syn14,synthetic,7,0,25,26,—,—,PUNCT,,,,True
+syn14,synthetic,8,0,27,28,А,а,CCONJ,,,,True
+syn14,synthetic,9,0,29,34,тесты,тест,NOUN,"Animacy=Inan,Case=Nom,Gender=Masc,Number=Plur",,эллипсис предиката «[починил ли он] тесты»,True
+syn14,synthetic,10,0,34,35,?,?,PUNCT,,,,True
+syn14,synthetic,11,0,36,37,—,—,PUNCT,,,,True
+syn14,synthetic,12,0,38,42,Тоже,тоже,ADV,,PART,эллипсис «тоже [починил]»,True
+syn14,synthetic,13,0,42,43,.,.,PUNCT,,,,True
+syn15,synthetic,0,0,0,5,Агент,агент,NOUN,"Animacy=Anim,Case=Nom,Gender=Masc,Number=Sing",,,True
+syn15,synthetic,1,0,6,14,поправил,поправить,VERB,"Aspect=Perf,Mood=Ind,Gender=Masc,Number=Sing,Tense=Past,VerbForm=Fin",,,True
+syn15,synthetic,2,0,15,21,конфиг,конфиг,NOUN,"Animacy=Inan,Case=Acc,Gender=Masc,Number=Sing",,,True
+syn15,synthetic,3,0,21,22,",",",",PUNCT,,,,True
+syn15,synthetic,4,0,23,25,но,но,CCONJ,,,,True
+syn15,synthetic,5,0,26,28,он,он,PRON,"Case=Nom,Gender=Masc,Number=Sing,Person=3",,"«он» = конфиг, не агент",True
+syn15,synthetic,6,0,29,32,всё,всё,PART,,ADV,в составе «всё равно»,True
+syn15,synthetic,7,0,33,38,равно,равно,PART,,ADV,в составе «всё равно»,True
+syn15,synthetic,8,0,39,44,падал,падать,VERB,"Aspect=Imp,Mood=Ind,Gender=Masc,Number=Sing,Tense=Past,VerbForm=Fin",,,True
+syn15,synthetic,9,0,44,45,:,:,PUNCT,,,,True
+syn15,synthetic,10,0,46,52,видимо,видимо,ADV,,,,True
+syn15,synthetic,11,0,52,53,",",",",PUNCT,,,,True
+syn15,synthetic,12,0,54,56,он,он,PRON,"Case=Nom,Gender=Masc,Number=Sing,Person=3",,,True
+syn15,synthetic,13,0,57,62,читал,читать,VERB,"Aspect=Imp,Mood=Ind,Gender=Masc,Number=Sing,Tense=Past,VerbForm=Fin",,,True
+syn15,synthetic,14,0,63,69,старый,старый,ADJ,"Case=Acc,Degree=Pos,Gender=Masc,Number=Sing",,эллипсис «старый [конфиг]»,True
+syn15,synthetic,15,0,69,70,.,.,PUNCT,,,,True

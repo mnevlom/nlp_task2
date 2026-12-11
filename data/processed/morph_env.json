@@ -1,0 +1,18 @@
+{
+  "python": "3.14.7",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "pymorphy3": "2.0.6",
+  "pymorphy3-dicts-ru": "2.4.417150.4580142",
+  "pymorphy2": "0.9.1",
+  "pymorphy2-dicts-ru": "2.4.417127.4579844",
+  "razdel": "0.5.0",
+  "natasha": "1.6.0",
+  "yargy": "0.16.0",
+  "navec": "0.10.0",
+  "slovnet": "0.6.0",
+  "requests": "2.34.2",
+  "beautifulsoup4": "4.15.0",
+  "lxml": "6.2.1",
+  "pandas": "3.1.2",
+  "numpy": "2.5.5"
+}

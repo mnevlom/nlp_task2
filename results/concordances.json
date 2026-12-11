@@ -1,0 +1,520 @@
+{
+  "агент": [
+    {
+      "comment_id": "30234522",
+      "article_id": "avito_1060190",
+      "surface": "агенты",
+      "context": "Сухой остаток: агенты работают, но без методологии — просто быстрее доставляют ба",
+      "source_url": "https://habr.com/ru/articles/avito_1060190/#comment_30234522"
+    },
+    {
+      "comment_id": "30235128",
+      "article_id": "avito_1060190",
+      "surface": "агент",
+      "context": "ве команды, поэтому есть шаг, когда после завершения работы агент вносит правки в спецификацию, поэтому расхождения минимальн",
+      "source_url": "https://habr.com/ru/articles/avito_1060190/#comment_30235128"
+    },
+    {
+      "comment_id": "30240624",
+      "article_id": "avito_1060190",
+      "surface": "агент",
+      "context": "ии. Осталось решить как спекой управлять. Было замечено что агент обожает комментарии и лить воду. Буквально через три итерац",
+      "source_url": "https://habr.com/ru/articles/avito_1060190/#comment_30240624"
+    },
+    {
+      "comment_id": "30240624",
+      "article_id": "avito_1060190",
+      "surface": "агент",
+      "context": "ечащими. С тасками так тоже случается, но люди это ловят, а агент угодить старается. Я предложил structured event storming в ",
+      "source_url": "https://habr.com/ru/articles/avito_1060190/#comment_30240624"
+    },
+    {
+      "comment_id": "30201798",
+      "article_id": "vibe_1057200",
+      "surface": "агентские",
+      "context": " и что не должен делать, как он должен это делать (те самые агентские инструкции, которые в курсоре через правила задаются, а в к",
+      "source_url": "https://habr.com/ru/articles/vibe_1057200/#comment_30201798"
+    },
+    {
+      "comment_id": "30201798",
+      "article_id": "vibe_1057200",
+      "surface": "агентском",
+      "context": "ировать в задаче по результату выполнения.  К слову, опус в агентском режиме у меня без этого выжрал весь api лимит за пару запро",
+      "source_url": "https://habr.com/ru/articles/vibe_1057200/#comment_30201798"
+    },
+    {
+      "comment_id": "30207056",
+      "article_id": "vibe_1057200",
+      "surface": "агентам",
+      "context": "здо легче делать проекты по уму, с архитектурой + создавать агентам модную нынче harness, а не просто промты писать. Но и вайбк",
+      "source_url": "https://habr.com/ru/articles/vibe_1057200/#comment_30207056"
+    },
+    {
+      "comment_id": "30204274",
+      "article_id": "vibe_1057200",
+      "surface": "агентов",
+      "context": ") Но я пока осторожно такие штуки добавляю. Последний набор агентов от Вани Замесина использовала для маркет ресеч. Но у Вани я",
+      "source_url": "https://habr.com/ru/articles/vibe_1057200/#comment_30204274"
+    },
+    {
+      "comment_id": "30561966",
+      "article_id": "vibe_1098676",
+      "surface": "агента",
+      "context": "Все уже ограничивается только наличием агента тушки, которая сможет с унитазом в руках по лестнице зайти ",
+      "source_url": "https://habr.com/ru/articles/vibe_1098676/#comment_30561966"
+    }
+  ],
+  "язык": [
+    {
+      "comment_id": "30234688",
+      "article_id": "avito_1060190",
+      "surface": "языком",
+      "context": "ильно ли понял, что бизнес домен вы описываете естественным языком в маркдаун? Если так, какая степень дрифта спеки считается ",
+      "source_url": "https://habr.com/ru/articles/avito_1060190/#comment_30234688"
+    },
+    {
+      "comment_id": "30235128",
+      "article_id": "avito_1060190",
+      "surface": "языке",
+      "context": " продакт-менеджеры описывают эпики и задачи на естественном языке в удобном виде, как правило, это jira + confluence. Проводи",
+      "source_url": "https://habr.com/ru/articles/avito_1060190/#comment_30235128"
+    },
+    {
+      "comment_id": "30235158",
+      "article_id": "avito_1060190",
+      "surface": "языка",
+      "context": "то эффект недетерминированного преобразования естественного языка в машинный, когда одно и то же утверждение приводит к синак",
+      "source_url": "https://habr.com/ru/articles/avito_1060190/#comment_30235158"
+    },
+    {
+      "comment_id": "30562390",
+      "article_id": "vibe_1098676",
+      "surface": "языков",
+      "context": "Мне кажется обилие архитектур, языков программирования и прочего это жуткий легаси. Сделано, что ",
+      "source_url": "https://habr.com/ru/articles/vibe_1098676/#comment_30562390"
+    },
+    {
+      "comment_id": "30562390",
+      "article_id": "vibe_1098676",
+      "surface": "язык",
+      "context": "фективного ии кодинга надо создавать новый процессор, новый язык программирования и новые интерфейсы, которые должны быть уд",
+      "source_url": "https://habr.com/ru/articles/vibe_1098676/#comment_30562390"
+    },
+    {
+      "comment_id": "30562542",
+      "article_id": "vibe_1098676",
+      "surface": "язык",
+      "context": "Новое железо уже давно есть, новый интерфейс - md или html, язык - я так понимаю все будут переходить на rust. Так что всё у",
+      "source_url": "https://habr.com/ru/articles/vibe_1098676/#comment_30562542"
+    },
+    {
+      "comment_id": "30562608",
+      "article_id": "vibe_1098676",
+      "surface": "язык",
+      "context": "птов) Я вижу что скорее всего это должен быть компилируемый язык программирования с четкой типизацией (гораздо проще оптимиз",
+      "source_url": "https://habr.com/ru/articles/vibe_1098676/#comment_30562608"
+    },
+    {
+      "comment_id": "30562608",
+      "article_id": "vibe_1098676",
+      "surface": "языковых",
+      "context": "проще оптимизировать под конкретную платформу), с минимумом языковых конструкций (размер кода и его читаемость не важна, если пр",
+      "source_url": "https://habr.com/ru/articles/vibe_1098676/#comment_30562608"
+    },
+    {
+      "comment_id": "30563014",
+      "article_id": "vibe_1098676",
+      "surface": "языки",
+      "context": "ся общее впечатление от работы с ллм что им больше подходят языки в которых меньше всего возможностей выстрелить себе в ногу.",
+      "source_url": "https://habr.com/ru/articles/vibe_1098676/#comment_30563014"
+    }
+  ],
+  "реп": [
+    {
+      "comment_id": "30235128",
+      "article_id": "avito_1060190",
+      "surface": "репозитории",
+      "context": "потом генерирует структурированный spec.md, который лежит в репозитории с кодом. Во время реализации могут появиться расхождения от",
+      "source_url": "https://habr.com/ru/articles/avito_1060190/#comment_30235128"
+    },
+    {
+      "comment_id": "30114750",
+      "article_id": "vibe_1047830",
+      "surface": "репу",
+      "context": "же молоток. Без знаний будет неэффективен.  Сделайте мелкую репу в Гите, дате тестовое. Посмотрите как там кандидат поменяет",
+      "source_url": "https://habr.com/ru/articles/vibe_1047830/#comment_30114750"
+    },
+    {
+      "comment_id": "30562060",
+      "article_id": "vibe_1098676",
+      "surface": "репо",
+      "context": "м лог рассуждения скила. При желании его можно найти в моем репо в бранче publish. Если не найдете, могу скинуть в личку.",
+      "source_url": "https://habr.com/ru/articles/vibe_1098676/#comment_30562060"
+    }
+  ],
+  "джун": [
+    {
+      "comment_id": "30114746",
+      "article_id": "vibe_1047830",
+      "surface": "джунов",
+      "context": "лово. Каждый третий на собеседовании на вакансии стажеров и джунов отвечает на вопросы нейрослопом. Я уже даже подобрал любимы",
+      "source_url": "https://habr.com/ru/articles/vibe_1047830/#comment_30114746"
+    },
+    {
+      "comment_id": "30114750",
+      "article_id": "vibe_1047830",
+      "surface": "джунов",
+      "context": "оменяет 1 строку.  Ощущение что вы \"набираете по объявлению джунов\" и потом сетуете что там джуны  И простите меня. Я, как сен",
+      "source_url": "https://habr.com/ru/articles/vibe_1047830/#comment_30114750"
+    },
+    {
+      "comment_id": "30114750",
+      "article_id": "vibe_1047830",
+      "surface": "джуны",
+      "context": "вы \"набираете по объявлению джунов\" и потом сетуете что там джуны  И простите меня. Я, как сеньор, при поиске работы не смотр",
+      "source_url": "https://habr.com/ru/articles/vibe_1047830/#comment_30114750"
+    },
+    {
+      "comment_id": "30114756",
+      "article_id": "vibe_1047830",
+      "surface": "Джун",
+      "context": "Джун должен уметь разворачивать типовой софт по инструкции. Джун",
+      "source_url": "https://habr.com/ru/articles/vibe_1047830/#comment_30114756"
+    },
+    {
+      "comment_id": "30114756",
+      "article_id": "vibe_1047830",
+      "surface": "Джун",
+      "context": "Джун должен уметь разворачивать типовой софт по инструкции. Джун должен уметь пользоваться гитом в рамках сделать ветку и сд",
+      "source_url": "https://habr.com/ru/articles/vibe_1047830/#comment_30114756"
+    },
+    {
+      "comment_id": "30114756",
+      "article_id": "vibe_1047830",
+      "surface": "Джун",
+      "context": "ься гитом в рамках сделать ветку и сделать PR куда сказали. Джун должен уметь писать и понимать код и отличать нужные правки",
+      "source_url": "https://habr.com/ru/articles/vibe_1047830/#comment_30114756"
+    },
+    {
+      "comment_id": "30116160",
+      "article_id": "vibe_1047830",
+      "surface": "джун",
+      "context": "озникает вопрос - а что он читал то.  Писать и понимать код джун будет на уровне джуна.  Но это всё мы описываем прям идеаль",
+      "source_url": "https://habr.com/ru/articles/vibe_1047830/#comment_30116160"
+    },
+    {
+      "comment_id": "30116160",
+      "article_id": "vibe_1047830",
+      "surface": "джуна",
+      "context": "то он читал то.  Писать и понимать код джун будет на уровне джуна.  Но это всё мы описываем прям идеально правильного джуна. ",
+      "source_url": "https://habr.com/ru/articles/vibe_1047830/#comment_30116160"
+    },
+    {
+      "comment_id": "30116160",
+      "article_id": "vibe_1047830",
+      "surface": "джуна",
+      "context": "е джуна.  Но это всё мы описываем прям идеально правильного джуна. А сейчас любой \"Уася\" вооружившись клодом или кодексом уже",
+      "source_url": "https://habr.com/ru/articles/vibe_1047830/#comment_30116160"
+    },
+    {
+      "comment_id": "30116160",
+      "article_id": "vibe_1047830",
+      "surface": "джуном",
+      "context": "любой \"Уася\" вооружившись клодом или кодексом уже мнит себя джуном, а то и мидлом..",
+      "source_url": "https://habr.com/ru/articles/vibe_1047830/#comment_30116160"
+    },
+    {
+      "comment_id": "30116690",
+      "article_id": "vibe_1047830",
+      "surface": "Джуна",
+      "context": "Автору: а кого вы ищите то? Джуна, которого в любом случае придется учить, или состоявшегося ",
+      "source_url": "https://habr.com/ru/articles/vibe_1047830/#comment_30116690"
+    }
+  ],
+  "хайп": [
+    {
+      "comment_id": "30127766",
+      "article_id": "vibe_1047830",
+      "surface": "хайпа",
+      "context": "ммистами. Возможно, они лишь собирались запрыгнуть на волну хайпа вокруг профессии в духе: \"Сидеть под пальмой, работать 2 ча",
+      "source_url": "https://habr.com/ru/articles/vibe_1047830/#comment_30127766"
+    },
+    {
+      "comment_id": "30116900",
+      "article_id": "vibe_1047830",
+      "surface": "хайпом",
+      "context": "вас стричь, вы мне не нравитесь... А молодежь все больше за хайпом гонится, а нынче LLM на хайпе, потому и имеем что имеем. Др",
+      "source_url": "https://habr.com/ru/articles/vibe_1047830/#comment_30116900"
+    },
+    {
+      "comment_id": "30116900",
+      "article_id": "vibe_1047830",
+      "surface": "хайпе",
+      "context": "... А молодежь все больше за хайпом гонится, а нынче LLM на хайпе, потому и имеем что имеем. Другой вопрос что и некоторые ра",
+      "source_url": "https://habr.com/ru/articles/vibe_1047830/#comment_30116900"
+    }
+  ],
+  "ветк": [
+    {
+      "comment_id": "30114756",
+      "article_id": "vibe_1047830",
+      "surface": "ветку",
+      "context": "кции. Джун должен уметь пользоваться гитом в рамках сделать ветку и сделать PR куда сказали. Джун должен уметь писать и поним",
+      "source_url": "https://habr.com/ru/articles/vibe_1047830/#comment_30114756"
+    },
+    {
+      "comment_id": "30565282",
+      "article_id": "vibe_1098676",
+      "surface": "ветке",
+      "context": "ается ситуация, когда аудитор дал PASS, а после этого код в ветке ещё изменился? Проверка как-то привязана к конкретной ревиз",
+      "source_url": "https://habr.com/ru/articles/vibe_1098676/#comment_30565282"
+    },
+    {
+      "comment_id": "30565306",
+      "article_id": "vibe_1098676",
+      "surface": "ветке",
+      "context": "A?  Те если аудитор проверил commit A и дал PASS, а потом в ветке появился commit B, старый PASS автоматически становится нед",
+      "source_url": "https://habr.com/ru/articles/vibe_1098676/#comment_30565306"
+    }
+  ],
+  "вайб": [
+    {
+      "comment_id": "30115194",
+      "article_id": "vibe_1047830",
+      "surface": "вайб-кодинге",
+      "context": ", 4M+ пользователей в год. Один разработчик.  Проблема не в вайб-кодинге как таковом. Проблема в том, что люди путают «умение пользо",
+      "source_url": "https://habr.com/ru/articles/vibe_1047830/#comment_30115194"
+    },
+    {
+      "comment_id": "30115194",
+      "article_id": "vibe_1047830",
+      "surface": "Вайб-кодер",
+      "context": "ный, я могу объяснить почему и дать точную обратную связь.  Вайб-кодер в такой ситуации просто нажмёт «regenerate» пять раз и выбе",
+      "source_url": "https://habr.com/ru/articles/vibe_1047830/#comment_30115194"
+    },
+    {
+      "comment_id": "30201798",
+      "article_id": "vibe_1057200",
+      "surface": "вайб",
+      "context": "лизится к концу.  Другое дело, что получается тут не совсем вайб, мы вместо пары кожаных разрабов и авто/юнит тестера исполь",
+      "source_url": "https://habr.com/ru/articles/vibe_1057200/#comment_30201798"
+    },
+    {
+      "comment_id": "30207056",
+      "article_id": "vibe_1057200",
+      "surface": "вайбкодерам",
+      "context": "ентам модную нынче harness, а не просто промты писать. Но и вайбкодерам есть где разгуляться)",
+      "source_url": "https://habr.com/ru/articles/vibe_1057200/#comment_30207056"
+    },
+    {
+      "comment_id": "30201628",
+      "article_id": "vibe_1057200",
+      "surface": "вайб-кодинг",
+      "context": "Статья интересная. Честно про вайб-кодинг и косяки. Только видно, что её тоже Claude писал xD В остал",
+      "source_url": "https://habr.com/ru/articles/vibe_1057200/#comment_30201628"
+    },
+    {
+      "comment_id": "30561492",
+      "article_id": "vibe_1098676",
+      "surface": "вайбсекс",
+      "context": "А дальше вайбсекс, вайбспорт, вайбжизнь.",
+      "source_url": "https://habr.com/ru/articles/vibe_1098676/#comment_30561492"
+    },
+    {
+      "comment_id": "30561492",
+      "article_id": "vibe_1098676",
+      "surface": "вайбспорт",
+      "context": "А дальше вайбсекс, вайбспорт, вайбжизнь.",
+      "source_url": "https://habr.com/ru/articles/vibe_1098676/#comment_30561492"
+    },
+    {
+      "comment_id": "30561492",
+      "article_id": "vibe_1098676",
+      "surface": "вайбжизнь",
+      "context": "А дальше вайбсекс, вайбспорт, вайбжизнь.",
+      "source_url": "https://habr.com/ru/articles/vibe_1098676/#comment_30561492"
+    },
+    {
+      "comment_id": "30562446",
+      "article_id": "vibe_1098676",
+      "surface": "вайбкодеров",
+      "context": "очно сделал сам быстрее.  Уже сейчас абсолютное большинство вайбкодеров в принципе не знает, что \"под капотом\". Им надо свою задачу",
+      "source_url": "https://habr.com/ru/articles/vibe_1098676/#comment_30562446"
+    }
+  ],
+  "промпт": [
+    {
+      "comment_id": "30201798",
+      "article_id": "vibe_1057200",
+      "surface": "промпты",
+      "context": "клода, или Клод кода, или подхода ориентироваться просто на промпты в целом, пусть даже и детализированные, но по моему текущем",
+      "source_url": "https://habr.com/ru/articles/vibe_1057200/#comment_30201798"
+    },
+    {
+      "comment_id": "30201660",
+      "article_id": "vibe_1057200",
+      "surface": "промпты",
+      "context": "Можно ли это компенсировать через готовые промпты с курсов?  Не знаю насчет промптов с курсов, но хороший CLA",
+      "source_url": "https://habr.com/ru/articles/vibe_1057200/#comment_30201660"
+    },
+    {
+      "comment_id": "30201660",
+      "article_id": "vibe_1057200",
+      "surface": "промптов",
+      "context": "пенсировать через готовые промпты с курсов?  Не знаю насчет промптов с курсов, но хороший CLAUDE.md компенсирует большинство глю",
+      "source_url": "https://habr.com/ru/articles/vibe_1057200/#comment_30201660"
+    },
+    {
+      "comment_id": "30562272",
+      "article_id": "vibe_1098676",
+      "surface": "промпты",
+      "context": "любом случае будут с человека. Да, будут, с того, кто писал промпты и проверял результат. Поэтому разработчик будущего обязан п",
+      "source_url": "https://habr.com/ru/articles/vibe_1098676/#comment_30562272"
+    }
+  ],
+  "модел": [
+    {
+      "comment_id": "30201798",
+      "article_id": "vibe_1057200",
+      "surface": "модели",
+      "context": "того же курсора в обычном авторежиме, без автора конкретной модели, когда у него есть строго очерченные рамки того, что он дол",
+      "source_url": "https://habr.com/ru/articles/vibe_1057200/#comment_30201798"
+    },
+    {
+      "comment_id": "30562272",
+      "article_id": "vibe_1098676",
+      "surface": "моделей",
+      "context": "ой дискуссии. И те, кто строит сложные связки из нескольких моделей, и те, кто ругает их за глупость и неоптимальные пути. Мы с",
+      "source_url": "https://habr.com/ru/articles/vibe_1098676/#comment_30562272"
+    },
+    {
+      "comment_id": "30562272",
+      "article_id": "vibe_1098676",
+      "surface": "модели",
+      "context": "и, почему все упёрлись в платные подписки? Сейчас локальные модели развиваются с такой скоростью, что часто выдают результаты ",
+      "source_url": "https://habr.com/ru/articles/vibe_1098676/#comment_30562272"
+    },
+    {
+      "comment_id": "30562272",
+      "article_id": "vibe_1098676",
+      "surface": "моделей",
+      "context": "йшем можно будет запросто использовать их, вместо серверных моделей.  Насчёт юридичемкой части согласен с тем, кто сказал, что ",
+      "source_url": "https://habr.com/ru/articles/vibe_1098676/#comment_30562272"
+    },
+    {
+      "comment_id": "30562798",
+      "article_id": "vibe_1098676",
+      "surface": "моделью",
+      "context": "иски?  Не все. Использую deepseek-harness с одной локальную моделью и LoRA адаптерами под проекты. Работает на уровне текущих ф",
+      "source_url": "https://habr.com/ru/articles/vibe_1098676/#comment_30562798"
+    },
+    {
+      "comment_id": "30562798",
+      "article_id": "vibe_1098676",
+      "surface": "моделей",
+      "context": " адаптерами под проекты. Работает на уровне текущих фронтир моделей, некоторых обходит. Пока чуть хуже опуса 5, но тут просто н",
+      "source_url": "https://habr.com/ru/articles/vibe_1098676/#comment_30562798"
+    },
+    {
+      "comment_id": "30562798",
+      "article_id": "vibe_1098676",
+      "surface": "модели",
+      "context": "д еще ждет свой пик популярности, когда за текущие облачные модели взвинтят неприличный ценник в подписке, чтобы перестать раб",
+      "source_url": "https://habr.com/ru/articles/vibe_1098676/#comment_30562798"
+    },
+    {
+      "comment_id": "30565266",
+      "article_id": "vibe_1098676",
+      "surface": "модели",
+      "context": "Не очень понял вопрос. Разные модели занимаются планированием, реализацией и приемкой. Они не бу",
+      "source_url": "https://habr.com/ru/articles/vibe_1098676/#comment_30565266"
+    },
+    {
+      "comment_id": "30565378",
+      "article_id": "vibe_1098676",
+      "surface": "модели",
+      "context": "криво спросил. Извиняюсь, за неточность. Дело не в том, что модели договариваются, а в том, откуда Аудитор берёт, что именно п",
+      "source_url": "https://habr.com/ru/articles/vibe_1098676/#comment_30565378"
+    }
+  ],
+  "токен": [
+    {
+      "comment_id": "30201798",
+      "article_id": "vibe_1057200",
+      "surface": "токенов",
+      "context": "ня без этого выжрал весь api лимит за пару запросов, 60 млн токенов улетели со свистом, и это мы только инфраструктуру разверну",
+      "source_url": "https://habr.com/ru/articles/vibe_1057200/#comment_30201798"
+    },
+    {
+      "comment_id": "30207056",
+      "article_id": "vibe_1057200",
+      "surface": "токены",
+      "context": "орят (сама не проверяла), что курсор неэффективно расходует токены с тем же opus. То есть vs code + плагин claude code выходит",
+      "source_url": "https://habr.com/ru/articles/vibe_1057200/#comment_30207056"
+    },
+    {
+      "comment_id": "30204274",
+      "article_id": "vibe_1057200",
+      "surface": "токены",
+      "context": "ий входят в базу, а иные - избыточны, тк будут зря проедать токены, а ценности проекту не дадут. Может, сопротивляется, конечн",
+      "source_url": "https://habr.com/ru/articles/vibe_1057200/#comment_30204274"
+    },
+    {
+      "comment_id": "30562798",
+      "article_id": "vibe_1098676",
+      "surface": "токены",
+      "context": " тут просто нужно дождаться релиза архитектуры Qwen 4.  Все токены бесплатны. Из минусов, для такого подхода нужно от 48Gb VRA",
+      "source_url": "https://habr.com/ru/articles/vibe_1098676/#comment_30562798"
+    }
+  ],
+  "слоп": [
+    {
+      "comment_id": "30201360",
+      "article_id": "vibe_1057200",
+      "surface": "слоп",
+      "context": "Удивительно правильная статья. Я не про текст там слоп виден, в про идеи и промт. Идеи правильные и подмечены важн",
+      "source_url": "https://habr.com/ru/articles/vibe_1057200/#comment_30201360"
+    }
+  ],
+  "данны": [
+    {
+      "comment_id": "30204054",
+      "article_id": "vibe_1057200",
+      "surface": "данных",
+      "context": " бы в кабинете банка сделать опцию вебхуков - отправка json данных платежей на указанный пользователем url",
+      "source_url": "https://habr.com/ru/articles/vibe_1057200/#comment_30204054"
+    },
+    {
+      "comment_id": "30207780",
+      "article_id": "vibe_1057200",
+      "surface": "данные",
+      "context": " рамках какого-то стандарта безопасности не должны выдавать данные из своих приложений.",
+      "source_url": "https://habr.com/ru/articles/vibe_1057200/#comment_30207780"
+    },
+    {
+      "comment_id": "30204084",
+      "article_id": "vibe_1057200",
+      "surface": "данные",
+      "context": "ер, заходишь по очереди в каждый свой банк и актуализируешь данные в своей таблице",
+      "source_url": "https://habr.com/ru/articles/vibe_1057200/#comment_30204084"
+    }
+  ],
+  "фикс": [
+    {
+      "comment_id": "30565378",
+      "article_id": "vibe_1098676",
+      "surface": "фиксировать",
+      "context": "ритерий не выполнили, его сняли.  У себя я поэтому стараюсь фиксировать критерий до старта: нет критерия, задача не поставлена.",
+      "source_url": "https://habr.com/ru/articles/vibe_1098676/#comment_30565378"
+    }
+  ],
+  "оркестр": [
+    {
+      "comment_id": "30565290",
+      "article_id": "vibe_1098676",
+      "surface": "оркестрацией",
+      "context": "твечает. У меня есть скил для коллекции, который занимается оркестрацией нескольких задач и согласованного применения изменений. У н",
+      "source_url": "https://habr.com/ru/articles/vibe_1098676/#comment_30565290"
+    }
+  ]
+}

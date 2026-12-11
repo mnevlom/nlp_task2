@@ -1,0 +1,29 @@
+{
+  "articles": 4,
+  "comments": 99,
+  "threads": 29,
+  "tokens_total": 5535,
+  "words_total": 4450,
+  "punct_tokens": 1048,
+  "url_tokens": 0,
+  "emoji_tokens": 2,
+  "mixed_tokens": 6,
+  "latin_tokens": 113,
+  "num_tokens": 28,
+  "other_tokens": 7,
+  "mean_words_per_comment": 44.95,
+  "median_words_per_comment": 32,
+  "max_words_per_comment": 285,
+  "date_min": "2026-06-15T18:45:33.000Z",
+  "date_max": "2026-10-25T12:37:21.000Z",
+  "comments_with_quote": 11,
+  "missing_metadata": 0,
+  "excluded_comments": 48,
+  "excluded_threads": 31,
+  "selection_counts": {
+    "avito_1060190": 14,
+    "vibe_1047830": 29,
+    "vibe_1098676": 30,
+    "vibe_1057200": 26
+  }
+}

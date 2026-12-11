@@ -1,0 +1,94 @@
+{
+  "seed": 42,
+  "algorithm": "sorted(comment_id, key=int) -> random.Random(42).sample(ids, 12); split dev/holdout by whole threads, smallest threads first",
+  "sample": [
+    {
+      "comment_id": "30114946",
+      "thread_id": "30114946",
+      "article_id": "vibe_1047830",
+      "split": "dev"
+    },
+    {
+      "comment_id": "30116690",
+      "thread_id": "30116690",
+      "article_id": "vibe_1047830",
+      "split": "holdout"
+    },
+    {
+      "comment_id": "30116900",
+      "thread_id": "30116690",
+      "article_id": "vibe_1047830",
+      "split": "holdout"
+    },
+    {
+      "comment_id": "30116904",
+      "thread_id": "30116904",
+      "article_id": "vibe_1047830",
+      "split": "dev"
+    },
+    {
+      "comment_id": "30117254",
+      "thread_id": "30116556",
+      "article_id": "vibe_1047830",
+      "split": "dev"
+    },
+    {
+      "comment_id": "30143972",
+      "thread_id": "30117974",
+      "article_id": "vibe_1047830",
+      "split": "dev"
+    },
+    {
+      "comment_id": "30201328",
+      "thread_id": "30201004",
+      "article_id": "vibe_1057200",
+      "split": "dev"
+    },
+    {
+      "comment_id": "30201628",
+      "thread_id": "30201628",
+      "article_id": "vibe_1057200",
+      "split": "dev"
+    },
+    {
+      "comment_id": "30561492",
+      "thread_id": "30561492",
+      "article_id": "vibe_1098676",
+      "split": "holdout"
+    },
+    {
+      "comment_id": "30562608",
+      "thread_id": "30562390",
+      "article_id": "vibe_1098676",
+      "split": "holdout"
+    },
+    {
+      "comment_id": "30563196",
+      "thread_id": "30561492",
+      "article_id": "vibe_1098676",
+      "split": "holdout"
+    },
+    {
+      "comment_id": "30565282",
+      "thread_id": "30565282",
+      "article_id": "vibe_1098676",
+      "split": "holdout"
+    }
+  ],
+  "dev": [
+    30114946,
+    30116904,
+    30117254,
+    30143972,
+    30201328,
+    30201628
+  ],
+  "holdout": [
+    30116690,
+    30116900,
+    30561492,
+    30562608,
+    30563196,
+    30565282
+  ]
+}
