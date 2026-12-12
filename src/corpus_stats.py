@@ -16,13 +16,53 @@ from pathlib import Path
 
 if __package__ in (None, ""):
     sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
-    from src.common import (PROCESSED, RAW, RESULTS, ensure_dirs, read_jsonl)
+    from src.common import (DATA, GOLD, PROCESSED, RAW, RESULTS, ensure_dirs,
+                            read_jsonl)
     from src.tokenizer import tokenize_razdel
 else:
-    from .common import (PROCESSED, RAW, RESULTS, ensure_dirs, read_jsonl)
+    from .common import (DATA, GOLD, PROCESSED, RAW, RESULTS, ensure_dirs,
+                         read_jsonl)
     from .tokenizer import tokenize_razdel
 
 WORD_KINDS = {"word_cyr", "word_lat", "word_mixed"}
+
+
+
+def write_index(corpus, tokens, callback=None) -> None:
+    """Публичный индекс корпуса: ID, ссылки, длины, dev/holdout — без текстов."""
+    gold_docs = set()
+    gold_path = GOLD / "gold_tokens.csv"
+    if gold_path.exists():
+        with open(gold_path, encoding="utf-8-sig") as fh:
+            gold_docs = {r["doc_id"] for r in csv.DictReader(fh)}
+    split = {}
+    man = GOLD / "split_manifest.json"
+    if man.exists():
+        import json as _json
+        split = {str(x["comment_id"]): x["split"]
+                 for x in _json.loads(man.read_text(encoding="utf-8"))["sample"]}
+    rows = []
+    for c in sorted(corpus, key=lambda x: (x["article_id"], int(x["comment_id"]))):
+        t = tokens[c["comment_id"]]["t1"]
+        rows.append({
+            "article_id": c["article_id"], "article_url": c["article_url"],
+            "comment_id": c["comment_id"],
+            "parent_id": c["parent_id"] or "", "thread_id": c["thread_id"],
+            "depth": c["depth"], "published_at": c["published_at"],
+            "source_url": c["source_url"], "author_alias": c["author_alias"],
+            "chars": len(c["raw_text"]),
+            "words": sum(1 for x in t if x["kind"].startswith("word")),
+            "tokens": len(t),
+            "has_quote": int(c["has_quote"]),
+            "text_status": c.get("text_status", "ok"),
+            "in_gold_sample": int(c["comment_id"] in gold_docs),
+            "split": split.get(c["comment_id"], "main"),
+        })
+    with open(DATA / "corpus_index.csv", "w", encoding="utf-8-sig", newline="") as fh:
+        w = csv.DictWriter(fh, fieldnames=list(rows[0].keys()))
+        w.writeheader()
+        w.writerows(rows)
+    print("corpus_index.csv:", len(rows), "строк")
 
 
 def main() -> None:
@@ -102,6 +142,7 @@ def main() -> None:
     (RESULTS / "corpus_stats.json").write_text(
         json.dumps(global_stats, ensure_ascii=False, indent=2), encoding="utf-8")
     print(json.dumps(global_stats, ensure_ascii=False, indent=2))
+    write_index(corpus, tokens)
 
     # --- контексты для анализа явлений --------------------------------
     targets = ["ключ", "реп", "язык", "ветк", "слоп", "вайб", "агент", "оркестр",

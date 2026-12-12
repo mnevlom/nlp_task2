@@ -31,6 +31,23 @@ def load_config() -> dict:
         return yaml.safe_load(fh)
 
 
+
+def comment_url(article_url: str, comment_id: str) -> str:
+    """Канонический URL комментария: исходный путь статьи + якорь.
+
+    Сохраняет /ru/companies/<company>/articles/<id>/, снимает суффикс
+    /comments/ и добавляет #comment_<id>.
+    """
+    base = (article_url or "").strip()
+    if base.endswith("/comments/"):
+        base = base[: -len("/comments/")]
+    elif base.endswith("/comments"):
+        base = base[: -len("/comments")]
+    if base.endswith("/"):
+        base = base[:-1]
+    return f"{base}/#comment_{comment_id}"
+
+
 def read_jsonl(path: Path) -> list[dict]:
     rows = []
     with open(path, encoding="utf-8") as fh:

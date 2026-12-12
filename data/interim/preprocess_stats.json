@@ -1,6 +1,13 @@
 {
   "comments": 99,
-  "changed_by_v1": 11,
-  "sentences": 344,
-  "no_sentences": 0
+  "synthetic": 15,
+  "with_quote": 11,
+  "with_code_block": 0,
+  "with_inline_code": 0,
+  "with_media": 1,
+  "spoiler_chars": 510,
+  "sentences": 345,
+  "lower_after_dot": 10,
+  "docs_without_sentences": 1,
+  "author_shorter_than_full": 11
 }

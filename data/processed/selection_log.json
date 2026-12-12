@@ -1,5 +1,7 @@
 {
+  "mode": "frozen",
   "seed": 42,
+  "frozen_source": "data/processed/selection_frozen.json",
   "selected_articles": [
     "avito_1060190",
     "vibe_1047830",
@@ -22,8 +24,16 @@
       "reason": "no_cyrillic (latin_letters=2)"
     },
     {
+      "comment_id": "30564638",
+      "reason": "empty_or_deleted_body"
+    },
+    {
       "comment_id": "30574934",
       "reason": "mostly_latin (cyr=12, lat=22)"
+    },
+    {
+      "comment_id": "30563788",
+      "reason": "empty_or_deleted_body"
     },
     {
       "comment_id": "30101590",
@@ -295,7 +305,7 @@
     {
       "thread_id": "30560760",
       "article_id": "vibe_1098676",
-      "reason": "too_large_thread(37)"
+      "reason": "too_large_thread(36)"
     },
     {
       "thread_id": "30561424",
@@ -408,5 +418,8 @@
     "vibe_1098676": 30,
     "vibe_1057200": 26
   },
-  "total": 99
+  "total": 99,
+  "expected_total": 99,
+  "status": "ok",
+  "dropped_threads": []
 }

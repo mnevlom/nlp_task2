@@ -1,0 +1,412 @@
+{
+  "seed": 42,
+  "selected_articles": [
+    "avito_1060190",
+    "vibe_1047830",
+    "vibe_1098676",
+    "vibe_1057200"
+  ],
+  "article_evidence": {
+    "avito_1060190": "отраслевая статья компании + обсуждение процесса",
+    "vibe_1047830": "дискуссионный пост-провокация, много длинных веток",
+    "vibe_1098676": "прогностическая статья, обсуждение практики",
+    "vibe_1057200": "личный опыт, ветки короче"
+  },
+  "excluded_comments": [
+    {
+      "comment_id": "30115986",
+      "reason": "empty_or_deleted_body"
+    },
+    {
+      "comment_id": "30562868",
+      "reason": "no_cyrillic (latin_letters=2)"
+    },
+    {
+      "comment_id": "30574934",
+      "reason": "mostly_latin (cyr=12, lat=22)"
+    },
+    {
+      "comment_id": "30101590",
+      "reason": "article_not_selected"
+    },
+    {
+      "comment_id": "30101658",
+      "reason": "article_not_selected"
+    },
+    {
+      "comment_id": "30103008",
+      "reason": "article_not_selected"
+    },
+    {
+      "comment_id": "30103676",
+      "reason": "article_not_selected"
+    },
+    {
+      "comment_id": "30104538",
+      "reason": "article_not_selected"
+    },
+    {
+      "comment_id": "30104046",
+      "reason": "article_not_selected"
+    },
+    {
+      "comment_id": "30104228",
+      "reason": "article_not_selected"
+    },
+    {
+      "comment_id": "30101642",
+      "reason": "article_not_selected"
+    },
+    {
+      "comment_id": "30101662",
+      "reason": "article_not_selected"
+    },
+    {
+      "comment_id": "30103230",
+      "reason": "article_not_selected"
+    },
+    {
+      "comment_id": "30117912",
+      "reason": "article_not_selected"
+    },
+    {
+      "comment_id": "30103472",
+      "reason": "article_not_selected"
+    },
+    {
+      "comment_id": "30103688",
+      "reason": "article_not_selected"
+    },
+    {
+      "comment_id": "30103986",
+      "reason": "article_not_selected"
+    },
+    {
+      "comment_id": "30104350",
+      "reason": "article_not_selected"
+    },
+    {
+      "comment_id": "30103636",
+      "reason": "article_not_selected"
+    },
+    {
+      "comment_id": "30103692",
+      "reason": "article_not_selected"
+    },
+    {
+      "comment_id": "30107414",
+      "reason": "article_not_selected"
+    },
+    {
+      "comment_id": "30107790",
+      "reason": "article_not_selected"
+    },
+    {
+      "comment_id": "30104008",
+      "reason": "article_not_selected"
+    },
+    {
+      "comment_id": "30105300",
+      "reason": "article_not_selected"
+    },
+    {
+      "comment_id": "30110202",
+      "reason": "article_not_selected"
+    },
+    {
+      "comment_id": "30110854",
+      "reason": "article_not_selected"
+    },
+    {
+      "comment_id": "30117854",
+      "reason": "article_not_selected"
+    },
+    {
+      "comment_id": "30119908",
+      "reason": "article_not_selected"
+    },
+    {
+      "comment_id": "30311040",
+      "reason": "article_not_selected"
+    },
+    {
+      "comment_id": "30311050",
+      "reason": "article_not_selected"
+    },
+    {
+      "comment_id": "30637390",
+      "reason": "article_not_selected"
+    },
+    {
+      "comment_id": "30637498",
+      "reason": "article_not_selected"
+    },
+    {
+      "comment_id": "30642250",
+      "reason": "article_not_selected"
+    },
+    {
+      "comment_id": "30644320",
+      "reason": "article_not_selected"
+    },
+    {
+      "comment_id": "30637822",
+      "reason": "article_not_selected"
+    },
+    {
+      "comment_id": "30637948",
+      "reason": "article_not_selected"
+    },
+    {
+      "comment_id": "30638236",
+      "reason": "article_not_selected"
+    },
+    {
+      "comment_id": "30639208",
+      "reason": "article_not_selected"
+    },
+    {
+      "comment_id": "30640014",
+      "reason": "article_not_selected"
+    },
+    {
+      "comment_id": "30637848",
+      "reason": "article_not_selected"
+    },
+    {
+      "comment_id": "30638462",
+      "reason": "article_not_selected"
+    },
+    {
+      "comment_id": "30638578",
+      "reason": "article_not_selected"
+    },
+    {
+      "comment_id": "30638978",
+      "reason": "article_not_selected"
+    },
+    {
+      "comment_id": "30639248",
+      "reason": "article_not_selected"
+    },
+    {
+      "comment_id": "30639956",
+      "reason": "article_not_selected"
+    },
+    {
+      "comment_id": "30643384",
+      "reason": "article_not_selected"
+    },
+    {
+      "comment_id": "30640444",
+      "reason": "article_not_selected"
+    },
+    {
+      "comment_id": "30642392",
+      "reason": "article_not_selected"
+    }
+  ],
+  "excluded_threads": [
+    {
+      "thread_id": "30114358",
+      "article_id": "vibe_1047830",
+      "reason": "too_large_thread(29)"
+    },
+    {
+      "thread_id": "30114362",
+      "article_id": "vibe_1047830",
+      "reason": "too_large_thread(17)"
+    },
+    {
+      "thread_id": "30114600",
+      "article_id": "vibe_1047830",
+      "reason": "single_message_thread"
+    },
+    {
+      "thread_id": "30114632",
+      "article_id": "vibe_1047830",
+      "reason": "single_message_thread"
+    },
+    {
+      "thread_id": "30114652",
+      "article_id": "vibe_1047830",
+      "reason": "single_message_thread"
+    },
+    {
+      "thread_id": "30114702",
+      "article_id": "vibe_1047830",
+      "reason": "single_message_thread"
+    },
+    {
+      "thread_id": "30114818",
+      "article_id": "vibe_1047830",
+      "reason": "single_message_thread"
+    },
+    {
+      "thread_id": "30115372",
+      "article_id": "vibe_1047830",
+      "reason": "single_message_thread"
+    },
+    {
+      "thread_id": "30116024",
+      "article_id": "vibe_1047830",
+      "reason": "single_message_thread"
+    },
+    {
+      "thread_id": "30116302",
+      "article_id": "vibe_1047830",
+      "reason": "single_message_thread"
+    },
+    {
+      "thread_id": "30117498",
+      "article_id": "vibe_1047830",
+      "reason": "single_message_thread"
+    },
+    {
+      "thread_id": "30118298",
+      "article_id": "vibe_1047830",
+      "reason": "single_message_thread"
+    },
+    {
+      "thread_id": "30119070",
+      "article_id": "vibe_1047830",
+      "reason": "single_message_thread"
+    },
+    {
+      "thread_id": "30119400",
+      "article_id": "vibe_1047830",
+      "reason": "single_message_thread"
+    },
+    {
+      "thread_id": "30126116",
+      "article_id": "vibe_1047830",
+      "reason": "single_message_thread"
+    },
+    {
+      "thread_id": "30132242",
+      "article_id": "vibe_1047830",
+      "reason": "single_message_thread"
+    },
+    {
+      "thread_id": "30150328",
+      "article_id": "vibe_1047830",
+      "reason": "single_message_thread"
+    },
+    {
+      "thread_id": "30560760",
+      "article_id": "vibe_1098676",
+      "reason": "too_large_thread(37)"
+    },
+    {
+      "thread_id": "30561424",
+      "article_id": "vibe_1098676",
+      "reason": "single_message_thread"
+    },
+    {
+      "thread_id": "30561956",
+      "article_id": "vibe_1098676",
+      "reason": "too_large_thread(14)"
+    },
+    {
+      "thread_id": "30562044",
+      "article_id": "vibe_1098676",
+      "reason": "single_message_thread"
+    },
+    {
+      "thread_id": "30562056",
+      "article_id": "vibe_1098676",
+      "reason": "too_large_thread(13)"
+    },
+    {
+      "thread_id": "30562182",
+      "article_id": "vibe_1098676",
+      "reason": "single_message_thread"
+    },
+    {
+      "thread_id": "30562336",
+      "article_id": "vibe_1098676",
+      "reason": "single_message_thread"
+    },
+    {
+      "thread_id": "30562376",
+      "article_id": "vibe_1098676",
+      "reason": "single_message_thread"
+    },
+    {
+      "thread_id": "30563082",
+      "article_id": "vibe_1098676",
+      "reason": "single_message_thread"
+    },
+    {
+      "thread_id": "30563146",
+      "article_id": "vibe_1098676",
+      "reason": "single_message_thread"
+    },
+    {
+      "thread_id": "30563442",
+      "article_id": "vibe_1098676",
+      "reason": "single_message_thread"
+    },
+    {
+      "thread_id": "30563924",
+      "article_id": "vibe_1098676",
+      "reason": "single_message_thread"
+    },
+    {
+      "thread_id": "30200892",
+      "article_id": "vibe_1057200",
+      "reason": "single_message_thread"
+    },
+    {
+      "thread_id": "30216060",
+      "article_id": "vibe_1057200",
+      "reason": "single_message_thread"
+    }
+  ],
+  "chosen_threads": {
+    "avito_1060190": [
+      "30234688",
+      "30234522",
+      "30236874",
+      "30232708"
+    ],
+    "vibe_1047830": [
+      "30116904",
+      "30116690",
+      "30114946",
+      "30117974",
+      "30117956",
+      "30114750",
+      "30114746",
+      "30115194",
+      "30116556"
+    ],
+    "vibe_1098676": [
+      "30562272",
+      "30565282",
+      "30561958",
+      "30565262",
+      "30561492",
+      "30562446",
+      "30563160",
+      "30562390"
+    ],
+    "vibe_1057200": [
+      "30201660",
+      "30204084",
+      "30204054",
+      "30201628",
+      "30201360",
+      "30200814",
+      "30201364",
+      "30201004"
+    ]
+  },
+  "counts_per_article": {
+    "avito_1060190": 14,
+    "vibe_1047830": 29,
+    "vibe_1098676": 30,
+    "vibe_1057200": 26
+  },
+  "total": 99
+}

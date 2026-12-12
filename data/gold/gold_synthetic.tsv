@@ -43,14 +43,14 @@ JS-слоп|JS-слоп|NOUN|Animacy=Inan,Case=Nom,Gender=Masc,Number=Sing||ла
 устарели|устареть|VERB|Aspect=Perf,Mood=Ind,Number=Plur,Tense=Past,VerbForm=Fin|
 .|.|PUNCT||
 ###syn09|У агента другой ключ API.
-У|у|ADP|Case=Gen|
+У|у|ADP||
 агента|агент|NOUN|Animacy=Anim,Case=Gen,Gender=Masc,Number=Sing|
 другой|другой|ADJ|Case=Nom,Degree=Pos,Gender=Masc,Number=Sing|
 ключ|ключ|NOUN|Animacy=Inan,Case=Nom,Gender=Masc,Number=Sing||значение «credential»
 API|API|X||NOUN|латинское несклоняемое, приложение к «ключ»
 .|.|PUNCT||
 ###syn10|В лесу бьёт ключ.
-В|в|ADP|Case=Loc|
+В|в|ADP||
 лесу|лес|NOUN|Animacy=Inan,Case=Loc,Gender=Masc,Number=Sing|
 бьёт|бить|VERB|Aspect=Imp,Mood=Ind,Number=Sing,Person=3,Tense=Pres,VerbForm=Fin|
 ключ|ключ|NOUN|Animacy=Inan,Case=Nom,Gender=Masc,Number=Sing||значение «родник»
@@ -58,11 +58,11 @@ API|API|X||NOUN|латинское несклоняемое, приложени�
 ###syn11|Код лежит в репе.
 Код|код|NOUN|Animacy=Inan,Case=Nom,Gender=Masc,Number=Sing|
 лежит|лежать|VERB|Aspect=Imp,Mood=Ind,Number=Sing,Person=3,Tense=Pres,VerbForm=Fin|
-в|в|ADP|Case=Loc|
+в|в|ADP||
 репе|репа|NOUN|Animacy=Inan,Case=Loc,Gender=Fem,Number=Sing||сленговое «репозиторий», словарная лемма «репа»
 .|.|PUNCT||
 ###syn12|В репе много витаминов.
-В|в|ADP|Case=Loc|
+В|в|ADP||
 репе|репа|NOUN|Animacy=Inan,Case=Loc,Gender=Fem,Number=Sing|
 много|много|ADV||NUM|
 витаминов|витамин|NOUN|Animacy=Inan,Case=Gen,Gender=Masc,Number=Plur|
@@ -70,7 +70,7 @@ API|API|X||NOUN|латинское несклоняемое, приложени�
 ###syn13|Файл лежит в ~/repo/api-keys.yaml, проверь https://habr.com/ru/articles/1/
 Файл|файл|NOUN|Animacy=Inan,Case=Nom,Gender=Masc,Number=Sing|
 лежит|лежать|VERB|Aspect=Imp,Mood=Ind,Number=Sing,Person=3,Tense=Pres,VerbForm=Fin|
-в|в|ADP|Case=Loc|
+в|в|ADP||
 ~/repo/api-keys.yaml|~/repo/api-keys.yaml|X|||путь одним токеном: не словоформа
 ,|,|PUNCT||
 проверь|проверить|VERB|Aspect=Perf,Mood=Imp,Number=Sing,Person=2,VerbForm=Fin|

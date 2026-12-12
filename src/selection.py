@@ -115,6 +115,74 @@ def main() -> None:
                                          "reason": "incomplete_thread"})
                 del th[tid]
 
+    # ---- замороженный состав корпуса -----------------------------------
+    # Состав 99 комментариев зафиксирован до исправлений (selection_frozen.json).
+    # Пересборка текста не должна менять выборку, поэтому при наличии файла
+    # берём те же ветки, а не пересчитываем круговой обход заново.
+    frozen_path = PROCESSED / "selection_frozen.json"
+    if frozen_path.exists():
+        frozen = json.loads(frozen_path.read_text(encoding="utf-8"))
+        chosen = {aid: list(tids) for aid, tids in frozen["chosen_threads"].items()}
+        threads_all: dict[str, dict[str, list[dict]]] = defaultdict(lambda: defaultdict(list))
+        for r in rows:
+            threads_all[r["article_id"]][r["thread_id"]].append(r)
+        counts = Counter()
+        selected_ids = set()
+        dropped = []
+        for aid, tids in chosen.items():
+            pool = threads_all.get(aid, {})
+            for tid in tids:
+                if tid not in pool:
+                    dropped.append({"article_id": aid, "thread_id": tid,
+                                    "reason": "thread_missing_after_reparse"})
+                    continue
+                for m in pool[tid]:
+                    selected_ids.add(m["comment_id"])
+                counts[aid] += len(pool[tid])
+        # membership в замороженном составе приоритетнее фильтров: комментарий,
+        # состоявший только из чужой цитаты, остаётся в корпусе с пустым
+        # авторским текстом и явной пометкой (иначе меняется состав выборки).
+        all_by_id = {r["comment_id"]: r for r in rows}
+        corpus = []
+        for cid in selected_ids:
+            rec = all_by_id[cid]
+            if not rec["raw_text"].strip():
+                rec["text_status"] = "empty_author_text_after_quote_strip"
+            corpus.append(rec)
+        corpus.sort(key=lambda r: (r["article_id"], int(r["thread_id"]),
+                                   int(r["comment_id"])))
+        for r in corpus:
+            r["subset"] = "main"
+            r["selection_reason"] = (f"frozen thread {r['thread_id']} "
+                                     f"(seed={seed}, состав зафиксирован до ревизии)")
+            r["author_login"] = None
+        write_jsonl(PROCESSED / "corpus.jsonl", corpus)
+        expected = frozen["total"]
+        status = "ok" if len(corpus) == expected else "COUNT_CHANGED"
+        (PROCESSED / "selection_log.json").write_text(json.dumps({
+            "mode": "frozen",
+            "seed": seed,
+            "frozen_source": "data/processed/selection_frozen.json",
+            "selected_articles": SELECTED,
+            "article_evidence": EVIDENCE_TYPE,
+            "excluded_comments": log,
+            "excluded_threads": excluded_threads,
+            "chosen_threads": chosen,
+            "counts_per_article": dict(counts),
+            "total": len(corpus),
+            "expected_total": expected,
+            "status": status,
+            "dropped_threads": dropped,
+        }, ensure_ascii=False, indent=2), encoding="utf-8")
+        print(f"корпус (frozen): {len(corpus)} из {expected} [{status}]")
+        print(dict(counts))
+        if dropped:
+            print("потеряно веток:", dropped)
+        if len(corpus) != expected:
+            raise SystemExit("Состав корпуса изменился после пересборки текста — "
+                             "нужно разобраться до расчёта метрик")
+        return
+
     rng = random.Random(seed)
     order: dict[str, list[str]] = {}
     for aid in SELECTED:

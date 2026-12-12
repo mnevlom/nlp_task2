@@ -19,14 +19,17 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 import requests
-from bs4 import BeautifulSoup, NavigableString, Tag
+from bs4 import BeautifulSoup, Tag
 
 if __package__ in (None, ""):
     sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
-    from src.common import (RAW, ROOT, ensure_dirs, load_config, sha256_text,
-                            write_jsonl)
+    from src.common import (RAW, ROOT, comment_url, ensure_dirs, load_config,
+                            sha256_text, write_jsonl)
+    from src.html_text import extract
 else:
-    from .common import RAW, ROOT, ensure_dirs, load_config, sha256_text, write_jsonl
+    from .common import (RAW, ROOT, comment_url, ensure_dirs, load_config,
+                         sha256_text, write_jsonl)
+    from .html_text import extract
 
 WS = re.compile(r"[ \t\u00a0]+")
 NL = re.compile(r"\n{3,}")
@@ -59,6 +62,10 @@ class Collector:
         if cache.exists():
             text = cache.read_text(encoding="utf-8", errors="replace")
             status = "cached"
+        elif getattr(self, "offline", False):
+            raise RuntimeError(
+                f"офлайн-режим: нет {cache}; правила доступа неизвестны, "
+                f"сбор остановлен")
         else:
             self._sleep()
             resp = self.session.get(url, timeout=self.net["timeout_sec"])
@@ -84,6 +91,10 @@ class Collector:
 
     def fetch(self, url: str, article_id: str) -> str:
         cache = RAW / "html" / f"{article_id}.html"
+        if getattr(self, "offline", False) and not cache.exists():
+            raise RuntimeError(
+                f"офлайн-режим: нет кэша {cache}. Нужны файлы data/raw/html/*.html "
+                f"или запуск с сетью.")
         if cache.exists():
             self.log.append({"kind": "page", "url": url, "status": "cached",
                              "bytes": cache.stat().st_size,
@@ -116,61 +127,6 @@ def _norm(text: str) -> str:
     return text.strip()
 
 
-def extract_segments(body: Tag) -> tuple[str, str, list[dict]]:
-    """Возвращает (текст автора, полный текст, типизированные сегменты).
-
-    Цитата родительского комментария (blockquote) принадлежит не автору ответа,
-    а интерфейсу Хабра, поэтому она выносится в отдельный сегмент и не входит
-    в авторский текст: иначе слова одного человека считались бы дважды.
-    """
-    segments: list[dict] = []
-
-    def walk(node) -> str:
-        out: list[str] = []
-        for child in node.children:
-            if isinstance(child, NavigableString):
-                out.append(str(child))
-                continue
-            if not isinstance(child, Tag):
-                continue
-            name = child.name
-            if name == "blockquote":
-                text = _norm(child.get_text(" "))
-                segments.append({"kind": "quote", "text": text})
-                out.append("\n\n")
-            elif name in ("details",):
-                text = _norm(child.get_text("\n"))
-                segments.append({"kind": "spoiler", "text": text})
-                out.append("\n\n" + text + "\n\n")
-            elif name in ("pre", "code"):
-                text = child.get_text()
-                segments.append({"kind": "code", "text": text})
-                out.append("\n" + text + "\n")
-            elif name == "img":
-                alt = child.get("alt") or ""
-                segments.append({"kind": "image", "text": f"[изображение {alt}]".strip()})
-                out.append(" [изображение] ")
-            elif name == "iframe":
-                segments.append({"kind": "embed", "text": "[встроенное видео]"})
-                out.append(" [встроенное видео] ")
-            elif name == "a":
-                text = _norm(child.get_text(" "))
-                href = child.get("href", "")
-                segments.append({"kind": "link", "text": text, "href": href})
-                out.append(text)
-            elif name == "br":
-                out.append("\n")
-            elif name == "p":
-                out.append("\n\n" + walk(child) + "\n\n")
-            else:
-                out.append(walk(child))
-        return "".join(out)
-
-    own = _norm(walk(body))
-    full = _norm(body.get_text(" "))
-    return own, full, segments
-
-
 def parse_article(html: str, article_id: str, url: str) -> tuple[dict, list[dict]]:
     soup = BeautifulSoup(html, "lxml")
 
@@ -181,10 +137,11 @@ def parse_article(html: str, article_id: str, url: str) -> tuple[dict, list[dict
     hubs = [a.get_text(strip=True) for a in soup.select("a[href^='/ru/hubs/']")]
     hubs = [h for h in hubs if h != "Хабы"]
 
+    article_base = url.replace("/comments/", "/")
     article = {
         "article_id": article_id,
         "article_title": title,
-        "article_url": url.replace("/comments/", "/"),
+        "article_url": article_base,
         "published_at": published_at,
         "hubs": sorted(set(hubs)),
         "comments_on_page": 0,
@@ -228,10 +185,12 @@ def parse_article(html: str, article_id: str, url: str) -> tuple[dict, list[dict
         score_text = score_tag.get_text(" ", strip=True) if score_tag else ""
 
         if body is None:
-            own, full, segments = "", "", []
+            ext = extract("")
             article["missing_text"] += 1
         else:
-            own, full, segments = extract_segments(body)
+            ext = extract(str(body))
+        own, full, segments = (ext["author_text_exact"],
+                               ext["full_text_exact"], ext["segments"])
 
         if own and own in ("Комментарий удалён", "Комментарий недоступен"):
             article["deleted"] += 1
@@ -245,12 +204,17 @@ def parse_article(html: str, article_id: str, url: str) -> tuple[dict, list[dict
             "thread_id": thread_id,
             "depth": depth,
             "published_at": time_tag["datetime"] if time_tag else None,
-            "source_url": f"https://habr.com/ru/articles/{article_id}/#comment_{cid}",
+            "source_url": comment_url(article_base, cid),
             "author_alias": None,          # псевдоним присваивается отдельно, без профиля
             "author_login": user.get_text(strip=True) if user else None,
             "raw_html": str(body) if body is not None else "",
             "raw_text": own,
             "raw_text_full": full,
+            "author_text_exact": own,
+            "segment_counts": ext["counts"],
+            "has_code_block": ext["has_code_block"],
+            "has_inline_code": ext["has_inline_code"],
+            "has_media": ext["has_media"],
             "segments": segments,
             "has_quote": any(s["kind"] == "quote" for s in segments),
             "has_code": any(s["kind"] == "code" for s in segments),
@@ -269,8 +233,11 @@ def parse_article(html: str, article_id: str, url: str) -> tuple[dict, list[dict
 def main() -> None:
     ensure_dirs()
     cfg = load_config()
-    only = sys.argv[1:]
+    args = [a for a in sys.argv[1:] if not a.startswith("--")]
+    offline = "--from-cache" in sys.argv
+    only = args
     col = Collector(cfg)
+    col.offline = offline
     robots = col.robots()
 
     articles: list[dict] = []
@@ -301,7 +268,11 @@ def main() -> None:
         json.dumps(articles, ensure_ascii=False, indent=2), encoding="utf-8")
 
     log = {
-        "collected_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+        "mode": "from-cache" if offline else "network",
+        "collected_at": (json.loads((RAW / "collection_log.json").read_text(encoding="utf-8"))["collected_at"]
+                         if offline and (RAW / "collection_log.json").exists()
+                         else datetime.now(timezone.utc).isoformat(timespec="seconds")),
+        "reparsed_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "user_agent": cfg["net"]["user_agent"],
         "crawl_delay_sec": cfg["net"]["crawl_delay_sec"],
         "requests": col.log,

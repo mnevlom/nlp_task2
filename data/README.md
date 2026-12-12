@@ -11,11 +11,14 @@
 | `raw/robots.txt` | правила доступа площадки на дату сбора | 1,6 КБ |
 | `raw/corpus_raw.jsonl` | 375 извлечённых комментариев: id, родитель, ветка, глубина, дата, `raw_html` тела, `raw_text`, `raw_text_full`, сегменты, логин автора | 1,0 МБ |
 | `raw/articles.json`, `raw/collection_log.json` | метаданные публикаций и журнал запросов (URL, код, размер, sha256) | — |
-| `interim/comments_clean.jsonl` | `raw_text_exact` → `clean_text_v1`, карта позиций, предложения | 258 КБ |
+| `interim/comments_clean.jsonl` | авторский текст → `clean_text_v1`, карта координат, предложения (99 + 15 synthetic) | 260 КБ |
 | `processed/corpus.jsonl` | итоговый корпус: 99 комментариев 4 публикаций | 237 КБ |
 | `processed/tokens.jsonl` | токенизация T0/T1 по всем 5 535 токенам | 1,4 МБ |
 | `processed/tokens_M0/M1/M2a/M2b.jsonl` | выходы всех морфоанализаторов с альтернативами | по 5,7 МБ |
-| `gold/gold_tokens.csv` | ручной эталон: границы, лемма, UPOS, граммеры (622 токена) | 56 КБ |
+| `gold/gold_tokens.csv` | эталон: границы, лемма, UPOS, граммеры, координаты в `author_text_exact` (622 токена) | 60 КБ |
+| `gold/synthetic_texts.csv` | 15 сконструированных текстов — единственный источник для synthetic | 3 КБ |
+| `gold/annotation_guidelines.md` | соглашение о разметке, статусы, формат `alt` | 6 КБ |
+| `gold/review_for_user.csv` | таблица для проверки человеком (пустые колонки решения) | 300 КБ |
 | `gold/gold_annotations.tsv`, `gold_synthetic.tsv` | исходная разметка в текстовом виде | 37 КБ |
 | `gold/doc_texts.json`, `gold/sample_texts.txt` | тексты размеченных комментариев | — |
 | `gold/split_manifest.json`, `gold/gold_alignment_report.json` | правило выборки, dev/holdout, отчёт выравнивания | — |

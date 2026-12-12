@@ -37,7 +37,7 @@
 а|а|PART||CCONJ|вопрос с оттенком возражения
 кого|кто|PRON|Animacy=Anim,Case=Acc|
 вы|вы|PRON|Case=Nom,Number=Plur,Person=2|
-ищите|искать|VERB|Aspect=Imp,Mood=Ind,Number=Plur,Person=2,Tense=Pres,VerbForm=Fin|VERB:Mood=Imp|омонимия изъявительного и повелительного наклонения
+ищите|искать|VERB|Aspect=Imp,Mood=Imp,Number=Plur,Person=2,VerbForm=Fin|VERB:Mood=Ind,Tense=Pres,Number=Plur,Person=2|опечатка вместо «ищете»: поверхностная форма — императив, восстановленное намерение — изъявительное наклонение
 то|то|PART||
 ?|?|PUNCT||
 Джуна|джун|NOUN|Animacy=Anim,Case=Acc,Gender=Masc,Number=Sing|
@@ -46,7 +46,7 @@
 в|в|ADP||
 любом|любой|DET|Case=Loc,Gender=Masc,Number=Sing|
 случае|случай|NOUN|Animacy=Inan,Case=Loc,Gender=Masc,Number=Sing|
-придется|прийтись|VERB|Aspect=Perf,Mood=Ind,Number=Sing,Person=3,Tense=Pres,VerbForm=Fin|
+придется|прийтись|VERB|Aspect=Perf,Mood=Ind,Number=Sing,Person=3,Tense=Fut,VerbForm=Fin||перфектив в презентно-футуральной форме
 учить|учить|VERB|Aspect=Imp,VerbForm=Inf|
 ,|,|PUNCT||
 или|или|CCONJ||
@@ -140,7 +140,7 @@
 нравитесь|нравиться|VERB|Aspect=Imp,Mood=Ind,Number=Plur,Person=2,Tense=Pres,VerbForm=Fin|
 ...|...|PUNCT||
 А|а|CCONJ||
-молодежь|молодёжь|NOUN|Animacy=Anim,Case=Nom,Gender=Fem,Number=Sing||в тексте без ё
+молодежь|молодёжь|NOUN|Animacy=Inan,Case=Nom,Gender=Fem,Number=Sing||в тексте без ё; собирательное существительное грамматически неодушевлённое (ср. «вижу молодёжь»)
 все|всё|PART||PRON|усилительная частица «всё больше»
 больше|много|ADV|Degree=Cmp|
 за|за|ADP||
@@ -238,7 +238,7 @@ LLM|LLM|NOUN|Animacy=Inan,Case=Acc|PROPN|
 крестьянина|крестьянин|NOUN|Animacy=Anim,Case=Acc,Gender=Masc,Number=Sing|NOUN:Case=Gen|
 ,|,|PUNCT||
 в|в|ADP||
-его|его|DET|Case=Loc,Gender=Neut,Number=Sing,Person=3|PRON:Case=Gen|притяжательное употребление
+его|его|DET||PRON:Case=Gen,Gender=Masc,Number=Sing,Person=3|притяжательное «его» не согласуется с вершиной: падеж, род и число не наследуются
 нелегкой|нелёгкий|ADJ|Case=Loc,Gender=Fem,Number=Sing|
 работе|работа|NOUN|Animacy=Inan,Case=Loc,Gender=Fem,Number=Sing|
 .|.|PUNCT||
@@ -454,7 +454,7 @@ RUST|RUST|PROPN|Animacy=Inan,Case=Nom|NOUN|название языка, лати
 размер|размер|NOUN|Animacy=Inan,Case=Nom,Gender=Masc,Number=Sing|
 кода|код|NOUN|Animacy=Inan,Case=Gen,Gender=Masc,Number=Sing|
 и|и|CCONJ||
-его|его|DET|Case=Nom,Gender=Masc,Number=Sing,Person=3|PRON:Case=Gen|
+его|его|DET||PRON:Case=Gen,Gender=Masc,Number=Sing,Person=3|притяжательное «его» при «читаемость»: согласовательных граммем нет
 читаемость|читаемость|NOUN|Animacy=Inan,Case=Nom,Gender=Fem,Number=Sing|
 не|не|PART||
 важна|важный|ADJ|Case=Nom,Gender=Fem,Number=Sing,Variant=Short||краткое прилагательное

@@ -1,5 +1,7 @@
 {
+  "mode": "from-cache",
   "collected_at": "2026-12-11T10:33:31+00:00",
+  "reparsed_at": "2026-12-12T13:04:31+00:00",
   "user_agent": "MultiToolResearchBot/1.0 (student research project; +https://habr.com/ru/about/)",
   "crawl_delay_sec": 11,
   "requests": [
@@ -22,10 +24,8 @@
     {
       "kind": "page",
       "url": "https://habr.com/ru/companies/avito/articles/1060190/comments/",
-      "status": "200",
-      "final_url": "https://habr.com/ru/companies/avito/articles/1060190/comments/",
-      "bytes": 211229,
-      "encoding": "utf-8",
+      "status": "cached",
+      "bytes": 211501,
       "sha256": "543c8a8de9c0203367b271458749ef5ca4ee6cfc199a7d68860cd8dbdfe7052b"
     },
     {
@@ -38,37 +38,29 @@
     {
       "kind": "page",
       "url": "https://habr.com/ru/articles/1098676/comments/",
-      "status": "200",
-      "final_url": "https://habr.com/ru/articles/1098676/comments/",
-      "bytes": 891554,
-      "encoding": "utf-8",
+      "status": "cached",
+      "bytes": 891832,
       "sha256": "cef8884ac1b4d5176253ba681b80d189ab95fc584b0b4dbbdfd001cb6b2be301"
     },
     {
       "kind": "page",
       "url": "https://habr.com/ru/articles/1057200/comments/",
-      "status": "200",
-      "final_url": "https://habr.com/ru/articles/1057200/comments/",
-      "bytes": 275519,
-      "encoding": "utf-8",
+      "status": "cached",
+      "bytes": 275797,
       "sha256": "9686774992b0c08cd7a313f7d9d539f8d431d7749857675a772bf80cad09908e"
     },
     {
       "kind": "page",
       "url": "https://habr.com/ru/articles/1046698/comments/",
-      "status": "200",
-      "final_url": "https://habr.com/ru/articles/1046698/comments/",
-      "bytes": 256136,
-      "encoding": "utf-8",
+      "status": "cached",
+      "bytes": 256415,
       "sha256": "238859c1e5580c82f4a04ee7e51d63b7e7cbb5eb6d6b308766cb6b8ec81b6f9d"
     },
     {
       "kind": "page",
       "url": "https://habr.com/ru/articles/1107826/comments/",
-      "status": "200",
-      "final_url": "https://habr.com/ru/articles/1107826/comments/",
-      "bytes": 194460,
-      "encoding": "utf-8",
+      "status": "cached",
+      "bytes": 194734,
       "sha256": "c0ff49464aeca554e1effd6ea39af532b99f9e6a98983136031cbbae8b80f0c9"
     }
   ],

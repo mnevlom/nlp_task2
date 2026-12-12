@@ -1,6 +1,11 @@
 {
-  "comments": 99,
-  "t0_tokens": 5539,
-  "t1_tokens": 5535,
-  "comments_with_diff": 18
+  "docs": 114,
+  "t0": 5454,
+  "t1": 5465,
+  "t2": 5411,
+  "gaps_t0": 0,
+  "gaps_t1": 0,
+  "gaps_t2": 0,
+  "t0_eq_t1": 97,
+  "t2_diff_t1": 7
 }

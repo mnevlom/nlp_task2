@@ -1,247 +1,364 @@
 {
-  "summary": {
-    "M0": {
-      "total": 531,
-      "ok": 394,
-      "errors": {
-        "upos_error": 54,
-        "case_error": 36,
-        "convention": 18,
-        "lemma_pos_homonymy": 8,
-        "feat_error_Animacy": 7,
-        "lemma_other": 5,
-        "lemma_oov": 2,
-        "feat_error_Aspect": 2,
-        "feat_error_Mood": 1,
-        "feat_error_Tense": 1,
-        "feat_error_Voice": 1,
-        "yo_only": 1,
-        "feat_error_Person": 1
-      }
+  "scopes": {
+    "M0:natural_all": {
+      "ok": 396,
+      "upos_error": 44,
+      "case_error": 32,
+      "lemma_pos_homonymy": 17,
+      "alt_accepted": 17,
+      "convention": 10,
+      "lemma_other": 5,
+      "feat_error_Animacy": 3,
+      "feat_error_Person": 2,
+      "feat_error_Aspect": 2,
+      "feat_error_Gender": 1,
+      "lemma_oov": 1,
+      "feat_error_Voice": 1
     },
-    "M1": {
-      "total": 531,
-      "ok": 423,
-      "errors": {
-        "upos_error": 31,
-        "case_error": 19,
-        "convention": 10,
-        "feat_error_Animacy": 10,
-        "lemma_pos_homonymy": 9,
-        "yo_only": 9,
-        "lemma_other": 6,
-        "feat_error_Gender": 5,
-        "convention_aux": 4,
-        "feat_error_Aspect": 3,
-        "feat_error_Tense": 1,
-        "feat_error_Number": 1
-      }
+    "M0:dev": {
+      "ok": 183,
+      "case_error": 19,
+      "upos_error": 11,
+      "alt_accepted": 10,
+      "lemma_pos_homonymy": 6,
+      "convention": 4,
+      "feat_error_Animacy": 3,
+      "lemma_other": 3,
+      "feat_error_Gender": 1,
+      "feat_error_Aspect": 1,
+      "lemma_oov": 1
     },
-    "M2a": {
-      "total": 531,
-      "ok": 431,
-      "errors": {
-        "upos_error": 30,
-        "case_error": 19,
-        "convention": 11,
-        "feat_error_Animacy": 11,
-        "lemma_pos_homonymy": 9,
-        "lemma_other": 5,
-        "feat_error_Gender": 5,
-        "convention_aux": 4,
-        "feat_error_Aspect": 3,
-        "feat_error_Tense": 1,
-        "feat_error_Number": 1,
-        "yo_only": 1
-      }
+    "M0:holdout": {
+      "ok": 213,
+      "upos_error": 33,
+      "case_error": 13,
+      "lemma_pos_homonymy": 11,
+      "alt_accepted": 7,
+      "convention": 6,
+      "feat_error_Person": 2,
+      "lemma_other": 2,
+      "feat_error_Aspect": 1,
+      "feat_error_Voice": 1
+    },
+    "M0:synthetic": {
+      "ok": 64,
+      "case_error": 8,
+      "feat_error_Animacy": 4,
+      "alt_accepted": 4,
+      "lemma_pos_homonymy": 3,
+      "upos_error": 3,
+      "not_aligned": 2,
+      "lemma_other": 1,
+      "feat_error_Person": 1,
+      "lemma_oov": 1
+    },
+    "M0raw:natural_all": {
+      "ok": 396,
+      "upos_error": 44,
+      "case_error": 32,
+      "lemma_pos_homonymy": 17,
+      "alt_accepted": 17,
+      "convention": 10,
+      "lemma_other": 5,
+      "feat_error_Animacy": 3,
+      "feat_error_Person": 2,
+      "feat_error_Aspect": 2,
+      "feat_error_Gender": 1,
+      "lemma_oov": 1,
+      "feat_error_Voice": 1
+    },
+    "M0raw:dev": {
+      "ok": 183,
+      "case_error": 19,
+      "upos_error": 11,
+      "alt_accepted": 10,
+      "lemma_pos_homonymy": 6,
+      "convention": 4,
+      "feat_error_Animacy": 3,
+      "lemma_other": 3,
+      "feat_error_Gender": 1,
+      "feat_error_Aspect": 1,
+      "lemma_oov": 1
+    },
+    "M0raw:holdout": {
+      "ok": 213,
+      "upos_error": 33,
+      "case_error": 13,
+      "lemma_pos_homonymy": 11,
+      "alt_accepted": 7,
+      "convention": 6,
+      "feat_error_Person": 2,
+      "lemma_other": 2,
+      "feat_error_Aspect": 1,
+      "feat_error_Voice": 1
+    },
+    "M0raw:synthetic": {
+      "ok": 64,
+      "case_error": 8,
+      "feat_error_Animacy": 4,
+      "alt_accepted": 4,
+      "lemma_pos_homonymy": 3,
+      "upos_error": 3,
+      "not_aligned": 2,
+      "lemma_other": 1,
+      "feat_error_Person": 1,
+      "lemma_oov": 1
+    },
+    "M0_T2:natural_all": {
+      "ok": 396,
+      "upos_error": 44,
+      "case_error": 32,
+      "lemma_pos_homonymy": 17,
+      "alt_accepted": 17,
+      "convention": 10,
+      "lemma_other": 5,
+      "feat_error_Animacy": 3,
+      "feat_error_Person": 2,
+      "feat_error_Aspect": 2,
+      "feat_error_Gender": 1,
+      "lemma_oov": 1,
+      "feat_error_Voice": 1
+    },
+    "M0_T2:dev": {
+      "ok": 183,
+      "case_error": 19,
+      "upos_error": 11,
+      "alt_accepted": 10,
+      "lemma_pos_homonymy": 6,
+      "convention": 4,
+      "feat_error_Animacy": 3,
+      "lemma_other": 3,
+      "feat_error_Gender": 1,
+      "feat_error_Aspect": 1,
+      "lemma_oov": 1
+    },
+    "M0_T2:holdout": {
+      "ok": 213,
+      "upos_error": 33,
+      "case_error": 13,
+      "lemma_pos_homonymy": 11,
+      "alt_accepted": 7,
+      "convention": 6,
+      "feat_error_Person": 2,
+      "lemma_other": 2,
+      "feat_error_Aspect": 1,
+      "feat_error_Voice": 1
+    },
+    "M0_T2:synthetic": {
+      "ok": 65,
+      "case_error": 8,
+      "feat_error_Animacy": 4,
+      "alt_accepted": 4,
+      "lemma_pos_homonymy": 3,
+      "upos_error": 3,
+      "lemma_other": 1,
+      "not_aligned": 1,
+      "feat_error_Person": 1,
+      "lemma_oov": 1
+    },
+    "M1:natural_all": {
+      "ok": 424,
+      "alt_accepted": 24,
+      "case_error": 21,
+      "upos_error": 16,
+      "lemma_pos_homonymy": 13,
+      "yo_only": 8,
+      "lemma_other": 7,
+      "convention": 5,
+      "feat_error_Animacy": 5,
+      "feat_error_Gender": 4,
+      "feat_error_Number": 3,
+      "feat_error_Aspect": 1
+    },
+    "M1:dev": {
+      "ok": 192,
+      "case_error": 11,
+      "upos_error": 9,
+      "alt_accepted": 9,
+      "lemma_pos_homonymy": 5,
+      "convention": 4,
+      "feat_error_Animacy": 3,
+      "yo_only": 3,
+      "feat_error_Gender": 3,
+      "feat_error_Number": 2,
+      "lemma_other": 1
+    },
+    "M1:holdout": {
+      "ok": 232,
+      "alt_accepted": 15,
+      "case_error": 10,
+      "lemma_pos_homonymy": 8,
+      "upos_error": 7,
+      "lemma_other": 6,
+      "yo_only": 5,
+      "feat_error_Animacy": 2,
+      "feat_error_Number": 1,
+      "feat_error_Gender": 1,
+      "convention": 1,
+      "feat_error_Aspect": 1
+    },
+    "M1:synthetic": {
+      "ok": 68,
+      "upos_error": 7,
+      "lemma_pos_homonymy": 5,
+      "case_error": 3,
+      "feat_error_Gender": 3,
+      "alt_accepted": 2,
+      "not_aligned": 2,
+      "feat_error_Aspect": 1
+    },
+    "M2a:natural_all": {
+      "ok": 433,
+      "alt_accepted": 23,
+      "case_error": 21,
+      "upos_error": 16,
+      "lemma_pos_homonymy": 14,
+      "lemma_other": 6,
+      "convention": 5,
+      "feat_error_Animacy": 5,
+      "feat_error_Gender": 4,
+      "feat_error_Number": 3,
+      "feat_error_Aspect": 1
+    },
+    "M2a:dev": {
+      "ok": 195,
+      "case_error": 11,
+      "upos_error": 9,
+      "alt_accepted": 8,
+      "lemma_pos_homonymy": 6,
+      "convention": 4,
+      "feat_error_Animacy": 3,
+      "feat_error_Gender": 3,
+      "feat_error_Number": 2,
+      "lemma_other": 1
+    },
+    "M2a:holdout": {
+      "ok": 238,
+      "alt_accepted": 15,
+      "case_error": 10,
+      "lemma_pos_homonymy": 8,
+      "upos_error": 7,
+      "lemma_other": 5,
+      "feat_error_Animacy": 2,
+      "feat_error_Number": 1,
+      "feat_error_Gender": 1,
+      "convention": 1,
+      "feat_error_Aspect": 1
+    },
+    "M2a:synthetic": {
+      "ok": 68,
+      "upos_error": 7,
+      "lemma_pos_homonymy": 5,
+      "case_error": 3,
+      "feat_error_Gender": 3,
+      "alt_accepted": 2,
+      "not_aligned": 2,
+      "feat_error_Aspect": 1
+    },
+    "M2b:natural_all": {
+      "ok": 433,
+      "alt_accepted": 23,
+      "case_error": 21,
+      "upos_error": 16,
+      "lemma_pos_homonymy": 14,
+      "lemma_other": 6,
+      "convention": 5,
+      "feat_error_Animacy": 5,
+      "feat_error_Gender": 4,
+      "feat_error_Number": 3,
+      "feat_error_Aspect": 1
+    },
+    "M2b:dev": {
+      "ok": 195,
+      "case_error": 11,
+      "upos_error": 9,
+      "alt_accepted": 8,
+      "lemma_pos_homonymy": 6,
+      "convention": 4,
+      "feat_error_Animacy": 3,
+      "feat_error_Gender": 3,
+      "feat_error_Number": 2,
+      "lemma_other": 1
+    },
+    "M2b:holdout": {
+      "ok": 238,
+      "alt_accepted": 15,
+      "case_error": 10,
+      "lemma_pos_homonymy": 8,
+      "upos_error": 7,
+      "lemma_other": 5,
+      "feat_error_Animacy": 2,
+      "feat_error_Number": 1,
+      "feat_error_Gender": 1,
+      "convention": 1,
+      "feat_error_Aspect": 1
+    },
+    "M2b:synthetic": {
+      "ok": 68,
+      "upos_error": 7,
+      "lemma_pos_homonymy": 5,
+      "case_error": 3,
+      "feat_error_Gender": 3,
+      "alt_accepted": 2,
+      "not_aligned": 2,
+      "feat_error_Aspect": 1
+    },
+    "M2c:natural_all": {
+      "ok": 430,
+      "alt_accepted": 23,
+      "case_error": 21,
+      "upos_error": 16,
+      "lemma_pos_homonymy": 14,
+      "lemma_other": 9,
+      "convention": 5,
+      "feat_error_Animacy": 5,
+      "feat_error_Gender": 4,
+      "feat_error_Number": 3,
+      "feat_error_Aspect": 1
+    },
+    "M2c:dev": {
+      "ok": 193,
+      "case_error": 11,
+      "upos_error": 9,
+      "alt_accepted": 8,
+      "lemma_pos_homonymy": 6,
+      "convention": 4,
+      "feat_error_Animacy": 3,
+      "lemma_other": 3,
+      "feat_error_Gender": 3,
+      "feat_error_Number": 2
+    },
+    "M2c:holdout": {
+      "ok": 237,
+      "alt_accepted": 15,
+      "case_error": 10,
+      "lemma_pos_homonymy": 8,
+      "upos_error": 7,
+      "lemma_other": 6,
+      "feat_error_Animacy": 2,
+      "feat_error_Number": 1,
+      "feat_error_Gender": 1,
+      "convention": 1,
+      "feat_error_Aspect": 1
+    },
+    "M2c:synthetic": {
+      "ok": 68,
+      "upos_error": 7,
+      "lemma_pos_homonymy": 5,
+      "case_error": 3,
+      "feat_error_Gender": 3,
+      "alt_accepted": 2,
+      "not_aligned": 2,
+      "feat_error_Aspect": 1
     }
   },
-  "examples": {
-    "M1:convention_aux": [
-      "были",
-      "буду",
-      "быть",
-      "будет"
-    ],
-    "M2a:convention_aux": [
-      "были",
-      "буду",
-      "быть",
-      "будет"
-    ],
-    "M1:upos_error": [
-      "и",
-      "ИИ",
-      "а",
-      "целом"
-    ],
-    "M2a:upos_error": [
-      "и",
-      "ИИ",
-      "а",
-      "целом"
-    ],
-    "M0:convention": [
-      "раньше",
-      "ИИ",
-      "Джуна",
-      "Раньше"
-    ],
-    "M1:convention": [
-      "раньше",
-      "Джуна",
-      "Раньше",
-      "его"
-    ],
-    "M2a:convention": [
-      "раньше",
-      "Джуна",
-      "Раньше",
-      "полегче"
-    ],
-    "M0:feat_error_Animacy": [
-      "каждого",
-      "второго",
-      "кого",
-      "состоявшегося"
-    ],
-    "M1:feat_error_Animacy": [
-      "каждого",
-      "второго",
-      "кого",
-      "состоявшегося"
-    ],
-    "M2a:feat_error_Animacy": [
-      "каждого",
-      "второго",
-      "кого",
-      "состоявшегося"
-    ],
-    "M0:case_error": [
-      "всей",
-      "разработчика",
-      "умеющего",
-      "задачи"
-    ],
-    "M0:upos_error": [
-      "а",
-      "то",
-      "которого",
-      "возможно"
-    ],
-    "M0:feat_error_Mood": [
-      "ищите"
-    ],
-    "M1:lemma_pos_homonymy": [
-      "то",
-      "больше",
-      "неё",
-      "невозможно"
-    ],
-    "M2a:lemma_pos_homonymy": [
-      "то",
-      "больше",
-      "неё",
-      "невозможно"
-    ],
-    "M0:feat_error_Tense": [
-      "придется"
-    ],
-    "M1:feat_error_Tense": [
-      "придется"
-    ],
-    "M2a:feat_error_Tense": [
-      "придется"
-    ],
-    "M1:feat_error_Aspect": [
-      "умеющего",
-      "управляемые",
-      "Извини"
-    ],
-    "M2a:feat_error_Aspect": [
-      "умеющего",
-      "управляемые",
-      "Извини"
-    ],
-    "M0:lemma_oov": [
-      "пофиг",
-      "вайб-кодинг"
-    ],
-    "M0:lemma_other": [
-      "Есть",
-      "целом",
-      "есть",
-      "большая"
-    ],
-    "M1:lemma_other": [
-      "интересней",
-      "чем",
-      "большая",
-      "скорее"
-    ],
-    "M0:lemma_pos_homonymy": [
-      "чем",
-      "больше",
-      "легче",
-      "её"
-    ],
-    "M2a:lemma_other": [
-      "чем",
-      "большая",
-      "скорее",
-      "Скорее"
-    ],
-    "M1:yo_only": [
-      "счету",
-      "молодежь",
-      "все",
-      "нелегкой"
-    ],
-    "M1:feat_error_Number": [
-      "нравитесь"
-    ],
-    "M2a:feat_error_Number": [
-      "нравитесь"
-    ],
-    "M0:feat_error_Aspect": [
-      "выводили",
-      "оптимизировать"
-    ],
-    "M1:case_error": [
-      "соху",
-      "бороздой",
-      "трактора",
-      "его"
-    ],
-    "M2a:case_error": [
-      "соху",
-      "бороздой",
-      "трактора",
-      "его"
-    ],
-    "M1:feat_error_Gender": [
-      "многозубчатым",
-      "зодиака",
-      "баги",
-      "логи"
-    ],
-    "M2a:feat_error_Gender": [
-      "многозубчатым",
-      "зодиака",
-      "баги",
-      "логи"
-    ],
-    "M2a:yo_only": [
-      "насчёт"
-    ],
-    "M0:feat_error_Voice": [
-      "поддерживаться"
-    ],
-    "M0:yo_only": [
-      "все"
-    ],
-    "M0:feat_error_Person": [
-      "Извини"
-    ]
-  }
+  "models": [
+    "M0",
+    "M0raw",
+    "M0_T2",
+    "M1",
+    "M2a",
+    "M2b",
+    "M2c"
+  ]
 }

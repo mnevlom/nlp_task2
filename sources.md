@@ -1,6 +1,6 @@
 # Источники
 
-Дата обращения ко всем сетевым источникам — **11.12.2026**. Для каждого
+Дата обращения ко всем сетевым источникам — **11.12.2026**, повторная проверка документации UD — **12.12.2026**. Для каждого
 источника указано, что именно он подтверждает в работе.
 
 ## Данные
@@ -27,6 +27,8 @@
 | 13 | <https://github.com/natasha/natasha> | `Segmenter`, `NewsEmbedding`, `NewsMorphTagger`, `MorphVocab` — контекстная модель M1. |
 | 14 | <https://universaldependencies.org/u/feat/index.html> | Инвентарь признаков UD, к которому приводится разметка обеих моделей. |
 | 15 | <https://universaldependencies.org/format.html> | CoNLL-U (использован как ориентир для полей разметки, сам файл не формировался). |
+| 15a | <https://universaldependencies.org/ru/index.html> | Страница русских ресурсов UD: какие treebanks и конвенции приняты для русского. |
+| 15b | <https://universaldependencies.org/u/pos/index.html> | Инвентарь UPOS, к которому приводятся обе разметки. |
 | 16 | <https://universaldependencies.org/u/overview/enhanced-syntax.html> | Расширенный синтаксис: пустые узлы, дополнительные дуги — теоретическая рамка пункта 5. |
 | 17 | <https://universaldependencies.org/u/dep/xcomp.html> | Отношение `xcomp`, используемое при описании контроля инфинитива. |
 | 18 | <https://universaldependencies.org/u/dep/orphan.html> | Отношение `orphan` для эллиптических конструкций. |

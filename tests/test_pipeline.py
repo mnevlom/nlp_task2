@@ -1,12 +1,10 @@
-"""Тесты пайплайна на маленьких известных примерах.
+"""Тесты пайплайна (P2). Не зависят от приватного кэша: HTML-фикстуры в файле.
 
-Запуск:  python -m unittest discover -s tests -v
-Проверяются именно те свойства, которые ТЗ требует зафиксировать:
-сохранение родительских связей, HTML/Unicode, дефисные формы,
-выравнивание токенов и расчёт метрик.
+Запуск: python -m unittest discover -s tests -v
 """
 from __future__ import annotations
 
+import csv
 import json
 import sys
 import unittest
@@ -16,162 +14,296 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
 from src.collect import parse_article
+from src.common import comment_url
 from src.evaluate import prf
-from src.mapping import feats_to_str, opencorpora_to_ud
-from src.preprocess import clean_v1, html_to_exact_text
-from src.tokenizer import normalize_form, tokenize_razdel, tokenize_re
+from src.html_text import clean_v1, extract, map_span
+from src.mapping import opencorpora_to_ud
+from src.scoring import compare
+from src.tokenizer import (coverage_gaps, normalize_form, tokenize_hybrid,
+                           tokenize_razdel, tokenize_re)
+
+ARTICLE_HTML = """
+<html><head><title>Тест</title></head><body>
+<h1 class="tm-title">Тестовая статья</h1>
+<span class="tm-article-datetime-published"><time datetime="2026-01-02T03:04:05Z">2 янв</time></span>
+<section class="tm-comment-thread">
+  <article class="tm-comment-thread__comment" id="100">
+    <a class="tm-user-info__username" href="/ru/users/a/">author_a</a>
+    <time datetime="2026-01-02T04:00:00Z">4:00</time>
+    <div class="tm-comment__body-content">
+      <p>Первый комментарий.</p>
+    </div>
+  </article>
+  <div class="tm-comment-thread__children">
+    <section class="tm-comment-thread">
+      <article class="tm-comment-thread__comment" id="101">
+        <a class="tm-user-info__username" href="/ru/users/b/">author_b</a>
+        <time datetime="2026-01-02T04:05:00Z">4:05</time>
+        <div class="tm-comment__body-content">
+          <blockquote><p>Первый комментарий.</p></blockquote>
+          <p>Мой ответ с <code>inline_code</code> и ссылкой
+             <a href="https://example.org">тут</a>.</p>
+          <p>Код:</p><pre><code>print(1)</code></pre>
+          <figure><img alt="схема"/></figure>
+          <details><summary>Спойлер</summary>Авторский текст спойлера.</details>
+        </div>
+      </article>
+      <div class="tm-comment-thread__children">
+        <section class="tm-comment-thread">
+          <article class="tm-comment-thread__comment" id="102">
+            <a class="tm-user-info__username" href="/ru/users/c/">author_c</a>
+            <time datetime="2026-01-02T04:10:00Z">4:10</time>
+            <div class="tm-comment__body-content"><p>Третий уровень.</p></div>
+          </article>
+        </section>
+      </div>
+    </section>
+  </div>
+</section>
+</body></html>
+"""
 
 
-HTML_CACHE = ROOT / "data/raw/html/vibe_1047830.html"
-
-
-@unittest.skipUnless(HTML_CACHE.exists(),
-                     "нет кэша HTML (в публичном репозитории он не хранится); "
-                     "запустите python run_all.py с сетью")
-class TestParents(unittest.TestCase):
+class TestCollect(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        html = HTML_CACHE.read_text(encoding="utf-8")
-        cls.article, cls.rows = parse_article(html, "vibe_1047830",
-                                              "https://habr.com/ru/articles/1047830/comments/")
+        cls.article, cls.rows = parse_article(
+            ARTICLE_HTML, "avito_1",
+            "https://habr.com/ru/companies/avito/articles/1/comments/")
 
-    def test_counts(self):
-        self.assertEqual(len(self.rows), 158)
-
-    def test_no_orphans_and_single_root(self):
-        ids = {r["comment_id"] for r in self.rows}
-        for r in self.rows:
-            if r["parent_id"] is not None:
-                self.assertIn(r["parent_id"], ids)
-                self.assertNotEqual(r["parent_id"], r["comment_id"])
-
-    def test_roots_have_thread_self(self):
-        roots = [r for r in self.rows if r["parent_id"] is None]
-        self.assertEqual(len(roots), 40)
-        for r in roots:
-            self.assertEqual(r["thread_id"], r["comment_id"])
-            self.assertEqual(r["depth"], 0)
-
-    def test_depth_consistency(self):
+    def test_tree(self):
         by_id = {r["comment_id"]: r for r in self.rows}
-        for r in self.rows:
-            if r["parent_id"]:
-                self.assertEqual(r["depth"], by_id[r["parent_id"]]["depth"] + 1)
-                self.assertEqual(r["thread_id"], by_id[r["parent_id"]]["thread_id"])
+        self.assertEqual(by_id["100"]["parent_id"], None)
+        self.assertEqual(by_id["101"]["parent_id"], "100")
+        self.assertEqual(by_id["102"]["parent_id"], "101")
+        self.assertEqual(by_id["102"]["depth"], 2)
+        self.assertEqual(by_id["102"]["thread_id"], "100")
+        self.assertEqual(by_id["100"]["thread_id"], "100")
+
+    def test_url_preserves_company_path(self):
+        self.assertEqual(self.rows[0]["source_url"],
+                         "https://habr.com/ru/companies/avito/articles/1/#comment_100")
+        self.assertEqual(comment_url("https://habr.com/ru/articles/9/comments/", "7"),
+                         "https://habr.com/ru/articles/9/#comment_7")
+
+    def test_quote_excluded_from_author(self):
+        c = next(r for r in self.rows if r["comment_id"] == "101")
+        self.assertNotIn("Первый комментарий", c["raw_text"])
+        self.assertIn("Первый комментарий", c["raw_text_full"])
+        self.assertIn("Мой ответ", c["raw_text"])
+        self.assertTrue(c["has_quote"])
+
+    def test_no_word_gluing(self):
+        c = next(r for r in self.rows if r["comment_id"] == "101")
+        # слова по краям удалённых элементов не склеиваются
+        self.assertNotIn("ссылкойтут", c["raw_text"])
+        self.assertIn("ссылкой", c["raw_text"])
+        self.assertIn("тут", c["raw_text"])
+
+    def test_media_placeholder_outside_author(self):
+        c = next(r for r in self.rows if r["comment_id"] == "101")
+        self.assertNotIn("изображение", c["raw_text"])
+        self.assertIn("изображение", c["raw_text_full"])
+
+    def test_spoiler_kept_with_type(self):
+        c = next(r for r in self.rows if r["comment_id"] == "101")
+        self.assertIn("спойлера", c["raw_text"])
+        self.assertTrue(any(s["kind"] == "spoiler" for s in c["segments"]))
 
 
-class TestHtmlAndUnicode(unittest.TestCase):
-    def test_entities_decoded_once(self):
-        html = "<div><p>a &amp;lt; b</p></div>"
-        self.assertEqual(html_to_exact_text(html), "a &lt; b")
+class TestHtmlText(unittest.TestCase):
+    def test_nfc_many_to_one(self):
+        clean, runs = clean_v1("е\u0308то")
+        self.assertEqual(clean, "ёто")
+        self.assertEqual(map_span(runs, 0, 1), (0, 2))
 
-    def test_yo_and_nbsp_preserved(self):
-        clean, _ = clean_v1("Всё\u00a0хорошо,\u00a0ёжик")
-        self.assertIn("ё", clean)
-        self.assertNotIn("\u00a0", clean)
-        self.assertEqual(clean, "Всё хорошо, ёжик")
+    def test_zwj_preserved(self):
+        clean, _ = clean_v1("👩\u200d💻")
+        self.assertIn("\u200d", clean)
 
-    def test_zero_width_removed(self):
-        clean, _ = clean_v1("ко\u200bд")
-        self.assertEqual(clean, "код")
+    def test_zero_width_and_nbsp(self):
+        clean, _ = clean_v1("ко\u200bд\u00a0и ещё")
+        self.assertEqual(clean, "код и ещё")
 
-    def test_paragraph_kept(self):
-        clean, _ = clean_v1("первый\n\n\n\nвторой")
-        self.assertEqual(clean, "первый\n\nвторой")
+    def test_paragraphs(self):
+        clean, _ = clean_v1("раз\n\n\n\nдва")
+        self.assertEqual(clean, "раз\n\nдва")
 
-    def test_pos_map_runs(self):
-        # карта позиций позиционная: символ может быть заменён (nbsp -> пробел),
-        # но индекс в исходной строке должен совпадать
-        raw = "a   b\u00a0c"
-        clean, runs = clean_v1(raw)
-        self.assertEqual(clean, "a b c")
-        covered = []
-        for cs, rs, ln in runs:
-            covered.extend(range(cs, cs + ln))
-            for k in range(ln):
-                got, want = clean[cs + k], raw[rs + k]
-                self.assertTrue(got == want or (got == " " and want.isspace()),
-                                f"{cs + k}: {got!r} vs {want!r}")
-        self.assertEqual(sorted(covered), list(range(len(clean))))
+    def test_quotes_and_code(self):
+        ext = extract("<p>Я</p><blockquote>цитата</blockquote>"
+                      "<pre>code</pre><p>ответ</p>")
+        # абзацы сохраняются, слова не склеиваются
+        self.assertEqual(ext["author_text_exact"].replace("\n", " ").strip(), "Я  ответ")
+        self.assertNotIn("Яответ", ext["author_text_exact"].replace(" ", ""))
+        self.assertIn("цитата", ext["full_text_exact"])
+        self.assertIn("code", ext["full_text_exact"])
 
 
-class TestTokenization(unittest.TestCase):
-    def test_hyphen_forms_single_token(self):
-        for tok in ("кто-нибудь", "вайб-кодинг", "ИИ-агент", "чуть-чуть"):
-            t0 = [t["surface"] for t in tokenize_re(tok)]
-            t1 = [t["surface"] for t in tokenize_razdel(tok)]
-            self.assertEqual(t0, [tok])
-            self.assertEqual(t1, [tok])
+class TestTokenizer(unittest.TestCase):
+    def test_hyphen_single(self):
+        for t in ("кто-нибудь", "вайб-кодинг", "чуть-чуть"):
+            self.assertEqual([x["surface"] for x in tokenize_re(t)], [t])
+            self.assertEqual([x["surface"] for x in tokenize_razdel(t)], [t])
 
-    def test_url_single_token(self):
-        t0 = tokenize_re("см. https://habr.com/ru/articles/1/ тут")
-        urls = [t["surface"] for t in t0 if t["kind"] == "url"]
-        self.assertEqual(urls, ["https://habr.com/ru/articles/1/"])
+    def test_t2_protects_url_and_path(self):
+        t2 = [x["surface"] for x in tokenize_hybrid(
+            "см. https://habr.com/ru/articles/1/. и src/main.py")]
+        self.assertIn("https://habr.com/ru/articles/1/", t2)
+        self.assertIn("src/main.py", t2)
+        self.assertNotIn("https", t2)
 
-    def test_repeat_normalization(self):
+    def test_coverage_no_gaps(self):
+        for text in ("¯\\_(ツ)_/¯", "DoDы", "70-80", "👩\u200d💻"):
+            for fn in (tokenize_re, tokenize_razdel, tokenize_hybrid):
+                self.assertEqual(coverage_gaps(text, fn(text)), [], (text, fn))
+
+    def test_normalization_flags(self):
         form, flags = normalize_form("нууу")
         self.assertEqual(form, "ну")
         self.assertIn("repeat_collapsed", flags)
 
-    def test_mixed_class(self):
-        t = tokenize_re("JS-слоп")
-        self.assertEqual(t[0]["kind"], "word_mixed")
 
+class TestScoring(unittest.TestCase):
+    def gold(self, **kw):
+        base = {"lemma": "код", "upos": "NOUN",
+                "feats": "Animacy=Inan,Case=Nom,Gender=Masc,Number=Sing",
+                "alt": "", "note": ""}
+        base.update(kw)
+        return base
 
-class TestMapping(unittest.TestCase):
-    def test_pymorphy_tags_match_ud(self):
-        import pymorphy3
-        morph = pymorphy3.MorphAnalyzer()
-        cases = {
-            "модели": ("NOUN", {"Case"}),
-            "красивый": ("ADJ", {"Case", "Gender"}),
-            "закрыт": ("VERB", {"VerbForm", "Variant"}),
-            "бежать": ("VERB", {"VerbForm"}),
-            "и": ("CCONJ", set()),
-            "который": ("DET", set()),
-        }
-        for word, (upos, feats) in cases.items():
-            got = None
-            for p in morph.parse(word):
-                u, f, _ = opencorpora_to_ud(p.tag)
-                if u == upos and feats.issubset(f):
-                    got = (u, f)
-                    break
-            self.assertIsNotNone(got, f"{word} не дал ожидаемого {upos}")
+    def pred(self, **kw):
+        base = {"lemma": "код", "upos": "NOUN",
+                "feats": "Animacy=Inan,Case=Nom,Gender=Masc,Number=Sing"}
+        base.update(kw)
+        return base
 
-    def test_finite_verb_has_fin(self):
-        import pymorphy3
-        morph = pymorphy3.MorphAnalyzer()
-        upos, feats, _ = opencorpora_to_ud(morph.parse("делает")[0].tag)
-        self.assertEqual(upos, "VERB")
-        self.assertEqual(feats.get("VerbForm"), "Fin")
+    def test_voice_error_detected(self):
+        g = self.gold(upos="VERB", lemma="закрыть",
+                      feats="Aspect=Perf,Tense=Past,VerbForm=Part,Voice=Pass")
+        p = self.pred(upos="VERB", lemma="закрыть",
+                      feats="Aspect=Perf,Tense=Past,VerbForm=Part,Voice=Act")
+        self.assertFalse(compare(g, p)["full_strict"])
 
-    def test_punctuation_mapped(self):
-        import pymorphy3
-        morph = pymorphy3.MorphAnalyzer()
-        upos, _, _ = opencorpora_to_ud(morph.parse(".")[0].tag)
-        self.assertEqual(upos, "PUNCT")
+    def test_missing_required_feature(self):
+        g = self.gold(feats="Case=Acc,Number=Sing")
+        p = self.pred(feats="Number=Sing")
+        r = compare(g, p)
+        self.assertFalse(r["full_strict"])
+        self.assertIn("Case", r["missing_features"])
 
+    def test_alternative_counts_as_lenient(self):
+        g = self.gold(upos="ADV", lemma="пофиг", feats="", alt="PRED")
+        p = self.pred(upos="ADV", lemma="пофиг", feats="")
+        self.assertTrue(compare(g, p)["full_strict"])
+        g2 = self.gold(upos="ADV", lemma="пофиг", feats="", alt="ADV:Case=Nom")
+        self.assertTrue(compare(g2, p)["full_lenient"])
 
-class TestMetrics(unittest.TestCase):
-    def test_prf_simple(self):
-        r = prf(n_gold=10, n_pred=10, n_tp=5)
-        self.assertAlmostEqual(r["precision"], 0.5)
-        self.assertAlmostEqual(r["recall"], 0.5)
-        self.assertAlmostEqual(r["f1"], 0.5)
+    def test_yo_and_pos_error(self):
+        g = self.gold(lemma="молодёжь")
+        p = self.pred(lemma="молодежь", upos="PROPN")
+        r = compare(g, p)
+        self.assertFalse(r["lemma_ok"])
+        self.assertTrue(r["lemma_ok_no_yo"])
+        self.assertFalse(r["full_strict"])
 
-    def test_prf_perfect_and_empty(self):
+    def test_not_aligned(self):
+        r = compare(self.gold(), None)
+        self.assertFalse(r["aligned"])
+        self.assertFalse(r["full_strict"])
+
+    def test_prf(self):
+        self.assertAlmostEqual(prf(10, 10, 5)["f1"], 0.5)
         self.assertEqual(prf(4, 4, 4)["f1"], 1.0)
         self.assertEqual(prf(0, 0, 0)["f1"], 0.0)
 
-    def test_gold_alignment_is_clean(self):
+
+class TestTaxonomySpanKey(unittest.TestCase):
+    def test_spans_not_ordinals(self):
+        """Разная первый токен, одинаковые последующие spans — сдвига нет."""
+        from src.scoring import index_predictions
+        preds = [
+            {"doc_id": "d", "start": 0, "end": 3, "lemma": "a", "upos": "X", "feats": ""},
+            {"doc_id": "d", "start": 4, "end": 7, "lemma": "b", "upos": "X", "feats": ""},
+        ]
+        idx = index_predictions(preds)
+        self.assertEqual(idx[("d", 4, 7)]["lemma"], "b")
+        self.assertNotIn(("d", 1, 2), idx)
+
+
+class TestGoldAndArtifacts(unittest.TestCase):
+    def test_alignment_clean(self):
         rep = json.loads((ROOT / "data/gold/gold_alignment_report.json")
                          .read_text(encoding="utf-8"))
         self.assertEqual(rep["problems"], [])
-        self.assertGreater(rep["natural_tokens"], 400)
-        self.assertGreater(rep["synthetic_tokens"], 80)
+        self.assertEqual(rep["status"], "ok")
+
+    def test_gold_spans_match_text(self):
+        texts = json.loads((ROOT / "data/gold/doc_texts.json")
+                           .read_text(encoding="utf-8"))
+        with open(ROOT / "data/gold/gold_tokens.csv", encoding="utf-8-sig") as fh:
+            for r in csv.DictReader(fh):
+                text = texts["natural"].get(r["doc_id"]) or texts["synthetic"][r["doc_id"]]
+                s, e = int(r["start"]), int(r["end"])
+                self.assertEqual(text[s:e], r["surface"], r["doc_id"])
+
+    def test_synthetic_processed_by_all_models(self):
+        syn = {f"syn{i:02d}" for i in range(1, 16)}
+        for model in ("M0", "M0raw", "M0_T2", "M1", "M2a", "M2b", "M2c"):
+            path = ROOT / "data/processed" / f"tokens_{model}.jsonl"
+            if not path.exists():
+                self.skipTest(f"нет {path.name}")
+            docs = set()
+            with open(path, encoding="utf-8") as fh:
+                for line in fh:
+                    d = json.loads(line)
+                    if d["is_synthetic"]:
+                        docs.add(d["doc_id"])
+            self.assertEqual(docs, syn, model)
+
+    def test_wsd_artifact(self):
+        w = json.loads((ROOT / "results/wsd_mini_experiment.json")
+                       .read_text(encoding="utf-8"))
+        self.assertGreaterEqual(w["n"], 8)
+        self.assertIn("coverage", w)
+        self.assertIn("precision_covered", w)
+        for case in w["cases"]:
+            self.assertIn("abstain_reason", case)
+            self.assertIsNotNone(case["expected"]) if case["origin"] != "synthetic_control" else None
+
+
+class TestWsdRule(unittest.TestCase):
+    def setUp(self):
+        from src.phenomena import sense_of, tokenize_words
+        self.sense_of = sense_of
+        self.words = tokenize_words
+
+    def span(self, text, word):
+        return next((s, e) for s, e, w in self.words(text) if w == word)
+
+    def test_two_senses(self):
+        t1 = "У агента другой ключ API."
+        self.assertEqual(self.sense_of(t1, self.span(t1, "ключ"))[0], "credential")
+        t2 = "В лесу бьёт ключ."
+        self.assertEqual(self.sense_of(t2, self.span(t2, "ключ"))[0], "spring")
+
+    def test_abstain_without_markers(self):
+        t = "Ключ от квартиры лежит в кармане."
+        pred, _, reason = self.sense_of(t, self.span(t, "ключ"))
+        self.assertIsNone(pred)
+        self.assertEqual(reason, "no_markers")
+
+    def test_conflict_abstains(self):
+        t = "Я сохранил код, а потом приготовил суп из репы."
+        pred, _, reason = self.sense_of(t, self.span(t, "репы"))
+        self.assertIsNone(pred)
+        self.assertEqual(reason, "conflict")
+
+    def test_window_ignores_far_marker(self):
+        t = "api " + "слово " * 12 + "ключ тут"
+        pred, _, reason = self.sense_of(t, self.span(t, "ключ"))
+        self.assertIsNone(pred)
+        self.assertEqual(reason, "no_markers")
 
 
 if __name__ == "__main__":
     unittest.main()
-

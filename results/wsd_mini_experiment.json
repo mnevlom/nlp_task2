@@ -3,53 +3,152 @@
     {
       "text": "У агента другой ключ API.",
       "target": "ключ",
+      "target_start": 16,
+      "target_end": 20,
       "expected": "credential",
       "predicted": "credential",
-      "subset": "synthetic",
+      "abstain_reason": "",
+      "markers": [
+        "credential:api"
+      ],
+      "origin": "synthetic",
       "ok": true
     },
     {
       "text": "В лесу бьёт ключ.",
       "target": "ключ",
+      "target_start": 12,
+      "target_end": 16,
       "expected": "spring",
       "predicted": "spring",
-      "subset": "synthetic",
+      "abstain_reason": "",
+      "markers": [
+        "spring:лес",
+        "spring:бьёт"
+      ],
+      "origin": "synthetic",
       "ok": true
     },
     {
       "text": "Код лежит в репе.",
       "target": "репе",
+      "target_start": 12,
+      "target_end": 16,
       "expected": "repo",
       "predicted": "repo",
-      "subset": "synthetic",
+      "abstain_reason": "",
+      "markers": [
+        "repo:код"
+      ],
+      "origin": "synthetic",
       "ok": true
     },
     {
       "text": "В репе много витаминов.",
       "target": "репе",
+      "target_start": 2,
+      "target_end": 6,
       "expected": "vegetable",
       "predicted": "vegetable",
-      "subset": "synthetic",
+      "abstain_reason": "",
+      "markers": [
+        "vegetable:витамин"
+      ],
+      "origin": "synthetic",
       "ok": true
     },
     {
       "text": "Сделайте мелкую репу в Гите, дате тестовое.",
       "target": "репу",
+      "target_start": 16,
+      "target_end": 20,
       "expected": "repo",
       "predicted": "repo",
-      "subset": "natural:30114750",
+      "abstain_reason": "",
+      "markers": [
+        "repo:гит"
+      ],
+      "origin": "natural",
       "ok": true
     },
     {
       "text": "его можно найти в моем репо в бранче publish",
       "target": "репо",
+      "target_start": 23,
+      "target_end": 27,
       "expected": "repo",
       "predicted": "repo",
-      "subset": "natural:30562060",
+      "abstain_reason": "",
+      "markers": [
+        "repo:бранч"
+      ],
+      "origin": "natural",
+      "ok": true
+    },
+    {
+      "text": "Я сохранил код, а потом приготовил суп из репы.",
+      "target": "репы",
+      "target_start": 42,
+      "target_end": 46,
+      "expected": "vegetable",
+      "predicted": null,
+      "abstain_reason": "conflict",
+      "markers": [
+        "repo:код",
+        "vegetable:суп"
+      ],
+      "origin": "synthetic_control",
+      "ok": false
+    },
+    {
+      "text": "Ключ от квартиры лежит в кармане.",
+      "target": "ключ",
+      "target_start": 0,
+      "target_end": 4,
+      "expected": null,
+      "predicted": null,
+      "abstain_reason": "no_markers",
+      "markers": [],
+      "origin": "synthetic_control",
+      "ok": true
+    },
+    {
+      "text": "Ветка дерева за окном качается.",
+      "target": "ветка",
+      "target_start": 0,
+      "target_end": 5,
+      "expected": "tree",
+      "predicted": "tree",
+      "abstain_reason": "",
+      "markers": [
+        "tree:дерев"
+      ],
+      "origin": "synthetic_control",
+      "ok": true
+    },
+    {
+      "text": "Нужно запушить в ветку main до вечера.",
+      "target": "ветку",
+      "target_start": 17,
+      "target_end": 22,
+      "expected": "git",
+      "predicted": "git",
+      "abstain_reason": "",
+      "markers": [
+        "git:main"
+      ],
+      "origin": "synthetic_control",
       "ok": true
     }
   ],
-  "n": 6,
-  "ok": 6,
-  "accuracy": 1.0
+  "n": 10,
+  "covered": 8,
+  "coverage": 0.8,
+  "correct": 8,
+  "precision_covered": 1.0,
+  "abstain": 2,
+  "abstain_on_unknown": 1,
+  "wrong": 0,
+  "window_tokens": 6,
+  "note": "правило иллюстративное; маркеры подобраны на части примеров"
 }

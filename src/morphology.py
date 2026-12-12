@@ -1,12 +1,18 @@
-"""Шаг 7. Морфоанализ: M0 (pymorphy3), M1 (natasha), M2a/M2b (гибрид).
+"""Шаг 7. Морфоанализ: M0, M0_raw, M0_T2, M1, M2a, M2b, M2c.
 
-M0  — словарный baseline: токены Razdel, pymorphy3, первый разбор + все альтернативы.
-M1  — контекстная модель: сегментация и тегирование natasha, лемма через MorphVocab.
-M2a — M1 + лемматизация, согласованная с контекстной частью речи (pymorphy выбирает
-      лемму среди разборов, у которых UPOS совпадает с решением natasha).
-M2b — M2a + «спасение» токенов, которые natasha пометила как X: для них берётся
-      словарный разбор pymorphy, если он есть (иначе токен остаётся X).
-M2a и M2b задуманы как абляции: меняется ровно один компонент.
+* M0      — pymorphy3 на токенах T1, вход после нормализации (повтор букв).
+* M0_raw  — то же, но вход без нормализации: абляция нормализации.
+* M0_T2   — pymorphy3 на токенах T2: изолирует эффект токенизации.
+* M1      — natasha: собственная сегментация, контекстные POS/граммемы, MorphVocab.
+* M2a     — M1 + лемма из разбора pymorphy, согласованного по POS (soft score).
+* M2b     — M2a + правило аббревиатур/смешанных написаний (отклонено ранее,
+             сохранено как зафиксированная абляция).
+* M2c     — M1 + осторожный выбор леммы: кандидат принимается, только если
+             нет противоречий по Case/Number/Gender/Tense/Person.
+
+Сегментация natasha на этом корпусе совпадает с Razdel (проверено: 5465/5465
+спанов), поэтому M1 можно сопоставлять с T1 по интервалам; T2 проверяется
+отдельно на M0.
 """
 from __future__ import annotations
 
@@ -21,15 +27,17 @@ from natasha import (Doc, MorphVocab, NewsEmbedding, NewsMorphTagger,
 
 if __package__ in (None, ""):
     sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
-    from src.common import PROCESSED, ensure_dirs, env_versions, read_jsonl, write_jsonl
-    from src.mapping import (feats_to_str, opencorpora_to_ud, parse_feats)
-    from src.tokenizer import normalize_form, tokenize_razdel
+    from src.common import (PROCESSED, ensure_dirs, env_versions, read_jsonl,
+                            write_jsonl)
+    from src.mapping import feats_to_str, opencorpora_to_ud, parse_feats
+    from src.tokenizer import normalize_form
 else:
-    from .common import PROCESSED, ensure_dirs, env_versions, read_jsonl, write_jsonl
+    from .common import (PROCESSED, ensure_dirs, env_versions, read_jsonl,
+                         write_jsonl)
     from .mapping import feats_to_str, opencorpora_to_ud, parse_feats
-    from .tokenizer import normalize_form, tokenize_razdel
+    from .tokenizer import normalize_form
 
-PYMORPH_VERSION = "pymorphy3+dict OpenCorpora"
+MATCH_FEATURES = ("Case", "Number", "Gender", "Tense", "Person")
 
 
 class DictAnalyzer:
@@ -37,13 +45,10 @@ class DictAnalyzer:
         self.morph = pymorphy3.MorphAnalyzer()
 
     def analyze(self, form: str) -> dict:
-        parses = self.morph.parse(form)
         alts = []
-        for p in parses:
+        for p in self.morph.parse(form):
             upos, feats, unmapped = opencorpora_to_ud(p.tag)
             methods = [m[0].__class__.__name__ for m in p.methods_stack]
-            # «словарность» строго: UnknownPrefixAnalyzer разбирает слово как
-            # «неизвестная приставка + известное слово», это НЕ словарная статья
             if "UnknownPrefixAnalyzer" in methods:
                 method = "prefix_guess"
             elif "FakeDictionary" in methods and "KnownSuffixAnalyzer" in methods:
@@ -54,18 +59,16 @@ class DictAnalyzer:
                 method = "known_prefix_guess"
             else:
                 method = "other_guess"
-            in_dict = method == "dictionary"
             alts.append({
                 "lemma": p.normal_form, "upos": upos, "feats": feats_to_str(feats),
                 "score": round(float(p.score), 4), "raw_tag": str(p.tag),
-                "in_dict": in_dict, "method": method, "unmapped": unmapped,
+                "in_dict": method == "dictionary", "method": method,
+                "unmapped": unmapped,
             })
         best = alts[0]
-        return {
-            "lemma": best["lemma"], "upos": best["upos"], "feats": best["feats"],
-            "raw_tag": best["raw_tag"], "alternatives": alts,
-            "in_dict": best["in_dict"], "method": best["method"],
-        }
+        return {"lemma": best["lemma"], "upos": best["upos"], "feats": best["feats"],
+                "raw_tag": best["raw_tag"], "alternatives": alts,
+                "in_dict": best["in_dict"], "method": best["method"]}
 
 
 class ContextAnalyzer:
@@ -82,103 +85,119 @@ class ContextAnalyzer:
         out = []
         for tok in doc.tokens:
             feats = dict(tok.feats or {})
-            lemma = ""
             try:
                 lemma = self.vocab.lemmatize(tok.text, tok.pos, feats) or ""
-            except Exception:
+            except Exception as exc:  # не маскируем пустой строкой без диагностики
                 lemma = ""
-            out.append({
-                "start": tok.start, "end": tok.stop, "surface": tok.text,
-                "lemma": lemma, "upos": tok.pos, "feats": feats_to_str(feats),
-                "raw_tag": f"{tok.pos} {' '.join(sorted(feats))}".strip(),
-            })
+                print(f"lemma error {tok.text!r}: {type(exc).__name__}", file=sys.stderr)
+            out.append({"start": tok.start, "end": tok.stop, "surface": tok.text,
+                        "lemma": lemma, "upos": tok.pos, "feats": feats_to_str(feats),
+                        "raw_tag": f"{tok.pos} {' '.join(sorted(feats))}".strip()})
         return out
 
 
-def pick_lemma_by_pos(cand: dict, want_upos: str, want_feats: dict) -> dict | None:
-    """Лучший разбор pymorphy с той же частью речи, что предсказала natasha."""
+def pick_lemma_soft(cand: dict, want_upos: str, want_feats: dict) -> dict | None:
+    """M2a: мягкий выбор (agree*10 + score), как в первой версии."""
     best = None
     for alt in cand["alternatives"]:
         if alt["upos"] != want_upos:
             continue
         af = parse_feats(alt["feats"])
-        agree = 0
-        for key in ("Case", "Number", "Gender", "Tense"):
-            if key in want_feats and key in af:
-                agree += int(af[key] == want_feats[key])
+        agree = sum(1 for k in MATCH_FEATURES
+                    if k in want_feats and k in af and af[k] == want_feats[k])
         score = agree * 10 + alt["score"]
         if best is None or score > best[0]:
             best = (score, alt)
     return best[1] if best else None
 
 
-def run(comments: list[dict], version: str, mode: str) -> list[dict]:
+def pick_lemma_strict(cand: dict, want_upos: str, want_feats: dict) -> dict | None:
+    """M2c: кандидат отвергается при любом противоречии по общей категории."""
+    for alt in cand["alternatives"]:
+        if alt["upos"] != want_upos:
+            continue
+        af = parse_feats(alt["feats"])
+        conflict = any(k in want_feats and k in af and af[k] != want_feats[k]
+                       for k in MATCH_FEATURES)
+        if not conflict:
+            return alt
+    return None
+
+
+def run_dict(docs: list[dict], token_key: str, use_norm: bool, version: str) -> list[dict]:
+    an = DictAnalyzer()
+    rows = []
+    for d in docs:
+        for tok in d[token_key]:
+            form = tok["form_norm"] if use_norm else tok["surface"]
+            res = an.analyze(form)
+            rows.append({
+                "doc_id": d["doc_id"], "is_synthetic": d["is_synthetic"],
+                "subset": d["subset"], "model": version,
+                "tok_id": len(rows), "start": tok["start"], "end": tok["end"],
+                "surface": tok["surface"], "lemma": res["lemma"],
+                "upos": res["upos"], "feats": res["feats"],
+                "raw_tag": res["raw_tag"], "alternatives": res["alternatives"],
+                "method": res["method"], "is_guess": not res["in_dict"],
+                "token_kind": tok["kind"],
+            })
+    return rows
+
+
+def run_context(docs: list[dict], mode: str) -> list[dict]:
+    ctx = ContextAnalyzer()
     dict_an = DictAnalyzer()
-    ctx_an = ContextAnalyzer() if mode != "M0" else None
-    rows: list[dict] = []
-    for c in comments:
-        text = c["text"]
-        cid = c["comment_id"]
-        if mode == "M0":
-            preds = []
-            for tok in tokenize_razdel(text):
-                res = dict_an.analyze(tok["form_norm"])
-                feats = parse_feats(res["feats"])
-                preds.append({
-                    "start": tok["start"], "end": tok["end"],
-                    "surface": tok["surface"], "lemma": res["lemma"],
-                    "upos": res["upos"], "feats": feats_to_str(feats),
-                    "raw_tag": res["raw_tag"], "alternatives": res["alternatives"],
-                    "is_guess": not res["in_dict"], "method": res["method"],
-                    "token_kind": tok["kind"],
-                })
-        else:
-            preds = []
-            for tok in ctx_an.analyze(text):
-                surface = tok["surface"]
-                form, _flags = normalize_form(surface)
+    rows = []
+    for d in docs:
+        preds = ctx.analyze(d["text"])
+        for i, tok in enumerate(preds):
+            lemma, upos, feats = tok["lemma"], tok["upos"], tok["feats"]
+            surface = tok["surface"]
+            if mode != "M1":
+                form, _ = normalize_form(surface)
                 cand = dict_an.analyze(form)
-                lemma, upos, feats = tok["lemma"], tok["upos"], tok["feats"]
-                is_guess = False
-                if mode in ("M2a", "M2b"):
-                    want = parse_feats(feats)
-                    chosen = pick_lemma_by_pos(cand, upos, want)
-                    if chosen is not None:
-                        lemma = chosen["lemma"]
-                    elif mode == "M2b":
-                        # правило для аббревиатур и смешанных латино-кириллических
-                        # написаний: леммой считается сама форма. Основание: словарь
-                        # трактует «ИИ» как форму слова «ия», а дефисные гибриды
-                        # не склоняются; см. журнал исследований.
-                        is_upper = (surface.isupper() and len(surface) >= 2
-                                    and any(c.isalpha() for c in surface))
-                        mixed = (re.search(r"[A-Za-z]", surface) is not None
-                                 and re.search(r"[А-Яа-яЁё]", surface) is not None)
-                        if (is_upper or mixed) and upos in ("NOUN", "PROPN", "X"):
-                            lemma = surface.lower()
-                    if upos == "X":
-                        is_guess = True
-                preds.append({
-                    "start": tok["start"], "end": tok["end"], "surface": surface,
-                    "lemma": lemma, "upos": upos, "feats": feats,
-                    "raw_tag": tok["raw_tag"], "alternatives": cand["alternatives"],
-                    "is_guess": is_guess, "token_kind": None,
-                })
-        for i, p in enumerate(preds):
-            p.update({"comment_id": cid, "model": version, "tok_id": i,
-                      "sent_id": next((s["sent_id"] for s in c["sentences"]
-                                       if s["start"] <= p["start"] < s["end"]), -1)})
-        rows.extend(preds)
+                if mode == "M2a":
+                    chosen = pick_lemma_soft(cand, upos, parse_feats(feats))
+                elif mode == "M2c":
+                    chosen = pick_lemma_strict(cand, upos, parse_feats(feats))
+                else:  # M2b
+                    chosen = pick_lemma_soft(cand, upos, parse_feats(feats))
+                if chosen is not None:
+                    lemma = chosen["lemma"]
+                elif mode == "M2b":
+                    is_upper = (surface.isupper() and len(surface) >= 2
+                                and any(c.isalpha() for c in surface))
+                    mixed = (re.search(r"[A-Za-z]", surface) is not None
+                             and re.search(r"[А-Яа-яЁё]", surface) is not None)
+                    if (is_upper or mixed) and upos in ("NOUN", "PROPN", "X"):
+                        lemma = surface.lower()
+            rows.append({
+                "doc_id": d["doc_id"], "is_synthetic": d["is_synthetic"],
+                "subset": d["subset"], "model": mode,
+                "tok_id": i, "start": tok["start"], "end": tok["end"],
+                "surface": surface, "lemma": lemma, "upos": upos,
+                "feats": feats, "raw_tag": tok["raw_tag"],
+                "alternatives": [], "method": "context",
+                "is_guess": upos == "X", "token_kind": None,
+            })
     return rows
 
 
 def main() -> None:
     ensure_dirs()
-    comments = read_jsonl(PROCESSED / "tokens.jsonl")
+    docs = read_jsonl(PROCESSED / "tokens.jsonl")
     versions = env_versions()
-    for name, mode in [("tokens_M0.jsonl", "M0"), ("tokens_M1.jsonl", "M1"),
-                       ("tokens_M2a.jsonl", "M2a"), ("tokens_M2b.jsonl", "M2b")]:
-        rows = run(comments, mode, mode)
+    jobs = [
+        ("tokens_M0.jsonl", lambda: run_dict(docs, "t1", True, "M0")),
+        ("tokens_M0raw.jsonl", lambda: run_dict(docs, "t1", False, "M0raw")),
+        ("tokens_M0_T2.jsonl", lambda: run_dict(docs, "t2", False, "M0_T2")),
+        ("tokens_M1.jsonl", lambda: run_context(docs, "M1")),
+        ("tokens_M2a.jsonl", lambda: run_context(docs, "M2a")),
+        ("tokens_M2b.jsonl", lambda: run_context(docs, "M2b")),
+        ("tokens_M2c.jsonl", lambda: run_context(docs, "M2c")),
+    ]
+    for name, fn in jobs:
+        rows = fn()
         write_jsonl(PROCESSED / name, rows)
         print(name, len(rows))
     (PROCESSED / "morph_env.json").write_text(
@@ -187,9 +206,3 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
-
-
-
-
-
-
