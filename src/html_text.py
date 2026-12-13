@@ -104,7 +104,7 @@ def extract(html: str) -> dict:
     author_parts: list[str] = []
     author_pos = 0
     full_parts: list[str] = []
-    counted = {k: 0 for k in set(s["kind"] for s in segs)}
+    counted = {k: 0 for k in sorted({s["kind"] for s in segs})}
     for seg in segs:
         counted[seg["kind"]] = counted.get(seg["kind"], 0) + len(seg["text"])
         if seg["kind"] in AUTHOR_KINDS:

@@ -272,7 +272,12 @@ def main() -> None:
         "collected_at": (json.loads((RAW / "collection_log.json").read_text(encoding="utf-8"))["collected_at"]
                          if offline and (RAW / "collection_log.json").exists()
                          else datetime.now(timezone.utc).isoformat(timespec="seconds")),
-        "reparsed_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+        # дата первой пересборки из кэша: повторные прогоны её не меняют,
+        # иначе файл журнала «шумит» в git при каждом запуске
+        "reparsed_at": (json.loads((RAW / "collection_log.json").read_text(encoding="utf-8")).get("reparsed_at")
+                        if offline and (RAW / "collection_log.json").exists()
+                        and json.loads((RAW / "collection_log.json").read_text(encoding="utf-8")).get("reparsed_at")
+                        else datetime.now(timezone.utc).isoformat(timespec="seconds")),
         "user_agent": cfg["net"]["user_agent"],
         "crawl_delay_sec": cfg["net"]["crawl_delay_sec"],
         "requests": col.log,

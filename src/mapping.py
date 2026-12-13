@@ -63,7 +63,7 @@ def opencorpora_to_ud(tag) -> tuple[str, dict, list[str]]:
     if pos is None:
         # pymorphy3 отдаёт POS=None для «специальных» тегов (PNCT, NUMB, LATN):
         # часть речи приходится брать из граммем. Найдено на пилоте, до оценки.
-        for g in map(str, tag.grammemes):
+        for g in sorted(map(str, tag.grammemes)):
             if g in POS_MAP:
                 pos = g
                 break
@@ -72,7 +72,7 @@ def opencorpora_to_ud(tag) -> tuple[str, dict, list[str]]:
     upos, base = POS_MAP.get(pos, ("X", {}))
     feats.update(base)
 
-    grams = [str(g) for g in tag.grammemes]
+    grams = sorted(str(g) for g in tag.grammemes)
     for g in grams:
         if g == pos:
             continue

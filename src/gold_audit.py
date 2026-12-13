@@ -283,32 +283,6 @@ def main() -> None:
     (RESULTS / "gold_flags.json").write_text(
         json.dumps(flags, ensure_ascii=False, indent=2), encoding="utf-8")
 
-    # таблица для человека: все токены с контекстом и пустой колонкой решения
-    docs = {d["comment_id"]: d for d in read_jsonl(INTERIM / "comments_clean.jsonl")}
-    gold_rows = list(csv.DictReader(open(GOLD / "gold_tokens.csv",
-                                         encoding="utf-8-sig")))
-    review = []
-    changed = {(c["doc_id"], c["surface"]) for c in CHANGES}
-    for g in gold_rows:
-        d = docs.get(g["doc_id"], {})
-        text = d.get("clean_text_v1", "")
-        s, e = int(g["start"]), int(g["end"])
-        ctx = text[max(0, s - 45):e + 45].replace("\n", " ") if text else ""
-        review.append({
-            "doc_id": g["doc_id"], "subset": g["subset"], "tok_id": g["tok_id"],
-            "surface": g["surface"], "context": ctx,
-            "lemma": g["lemma"], "upos": g["upos"], "feats": g["feats"],
-            "alt": g["alt"], "note": g["note"],
-            "agent_status": ("revised" if (g["doc_id"], g["surface"]) in changed
-                             else "agent_reviewed"),
-            "human_decision": "", "human_comment": "",
-        })
-    with open(GOLD / "review_for_user.csv", "w", encoding="utf-8-sig",
-              newline="") as fh:
-        w = csv.DictWriter(fh, fieldnames=list(review[0].keys()))
-        w.writeheader()
-        w.writerows(review)
-
     print("правок применено:", len(log))
     for r in log:
         print(f'  {r["doc_id"]} {r["surface"]:12s} {r["old_upos"]}/{r["old_feats"][:35]:35s}'
@@ -316,7 +290,6 @@ def main() -> None:
     print("флагов для проверки:", len(flags))
     for f in flags[:12]:
         print("  !", f["doc_id"], f["surface"], "-", f["flag"], "|", f["feats"])
-    print("review_for_user.csv:", len(review), "строк")
 
 
 if __name__ == "__main__":
