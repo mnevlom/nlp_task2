@@ -114,6 +114,7 @@ def read_tsv(path: Path) -> tuple[list[str], dict[str, list[dict]]]:
 
 def apply_changes(path: Path, changes: list[dict], log: list[dict]) -> None:
     lines, docs = read_tsv(path)
+    human = human_tokens()
     for ch in changes:
         doc = docs.get(ch["doc_id"])
         if not doc:
@@ -123,6 +124,9 @@ def apply_changes(path: Path, changes: list[dict], log: list[dict]) -> None:
             raise SystemExit(f"{ch['doc_id']}: нет вхождения {ch['occ']} "
                              f"для «{ch['surface']}»")
         rec = hits[ch["occ"]]
+        tok_index = doc.index(rec)
+        if (ch["doc_id"], str(tok_index)) in human:
+            continue  # строку правил человек — агент её не трогает
         old = list(rec["parts"])
         new = [ch["surface"], ch["lemma"], ch["upos"], ch["feats"],
                ch["alt"], ch["note"]]
@@ -144,11 +148,14 @@ def apply_changes(path: Path, changes: list[dict], log: list[dict]) -> None:
 def strip_preposition_case(path: Path, log: list[dict]) -> int:
     """UD: у ADP нет падежа. Правило применяется к обоим файлам одинаково."""
     lines, docs = read_tsv(path)
+    human = human_tokens()
     n = 0
     for doc_id, rows in docs.items():
-        for rec in rows:
+        for tok_index, rec in enumerate(rows):
             p = rec["parts"]
             if len(p) < 4 or p[2] != "ADP":
+                continue
+            if (doc_id, str(tok_index)) in human:
                 continue
             feats = parse_feats(p[3])
             if "Case" not in feats:
@@ -198,10 +205,20 @@ def scan_flags(docs: dict[str, list[dict]]) -> list[dict]:
     return flags
 
 
+def human_tokens() -> set[tuple[str, str]]:
+    """(doc_id, tok_id) строк, которые правил человек: их не приписываем агенту."""
+    path = GOLD / "human_overrides.csv"
+    if not path.exists():
+        return set()
+    with open(path, encoding="utf-8-sig") as fh:
+        return {(r["doc_id"], str(int(r["tok_id"]))) for r in csv.DictReader(fh)}
+
+
 def diff_against_baseline() -> list[dict]:
     base_dir = GOLD.parent.parent / "runs" / "baseline" / "gold"
     if not base_dir.exists():
         return []
+    human = human_tokens()
     reasons = {(c["doc_id"], c["surface"], c["occ"]): (c["reason"], c["rule"])
                for c in CHANGES}
     out = []
@@ -218,6 +235,8 @@ def diff_against_baseline() -> list[dict]:
                 occ = occ_seen.get(nr["parts"][0], 0)
                 occ_seen[nr["parts"][0]] = occ + 1
                 if i >= len(old_rows):
+                    continue
+                if (doc_id, str(i)) in human:
                     continue
                 op = old_rows[i]["parts"]
                 np_ = nr["parts"]

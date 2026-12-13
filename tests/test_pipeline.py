@@ -305,5 +305,66 @@ class TestWsdRule(unittest.TestCase):
         self.assertEqual(reason, "no_markers")
 
 
+
+class TestHumanReview(unittest.TestCase):
+    """Ревью пользователя — постоянный слой: применяется и не затирается агентом."""
+
+    def clean(self, v):
+        return (v or "").replace("|", ";").replace("\n", " ").strip()
+
+    def test_gold_matches_human_review(self):
+        import csv
+        rev = {(r["doc_id"], str(int(r["tok_id"]))): r for r in csv.DictReader(
+            open(ROOT / "data/gold/human_review.csv", encoding="utf-8-sig"))}
+        gold = list(csv.DictReader(
+            open(ROOT / "data/gold/gold_tokens.csv", encoding="utf-8-sig")))
+        self.assertEqual(len(gold), 622)
+        diffs = []
+        for g in gold:
+            key = (g["doc_id"], g["tok_id"])
+            r = rev.get(key)
+            if r is None:
+                diffs.append((key, "нет в ревью"))
+                continue
+            for f in ("lemma", "upos", "feats", "alt"):
+                if self.clean(r[f]) != self.clean(g[f]):
+                    diffs.append((key, f, g[f], r[f]))
+        self.assertEqual(diffs, [])
+        self.assertEqual({g["annotation_status"] for g in gold}, {"human_verified"})
+
+    def test_apply_is_idempotent(self):
+        import subprocess
+        stats_path = ROOT / "data/gold/human_review_stats.json"
+        env = {"PYTHONPATH": str(ROOT), "PYTHONIOENCODING": "utf-8"}
+        import os
+        subprocess.run([sys.executable, str(ROOT / "src/apply_human_review.py")],
+                       cwd=ROOT, env={**os.environ, **env}, check=True,
+                       capture_output=True)
+        first = json.loads(stats_path.read_text(encoding="utf-8"))
+        subprocess.run([sys.executable, str(ROOT / "src/apply_human_review.py")],
+                       cwd=ROOT, env={**os.environ, **env}, check=True,
+                       capture_output=True)
+        second = json.loads(stats_path.read_text(encoding="utf-8"))
+        self.assertEqual(second["files_changed"], 0)
+        self.assertEqual(first["manual_decisions"], 38)
+
+    def test_agent_keeps_human_rows(self):
+        import hashlib
+        import subprocess
+        import os
+        def digest(path):
+            return hashlib.sha256(path.read_bytes()).hexdigest()
+        paths = [ROOT / "data/gold/gold_annotations.tsv",
+                 ROOT / "data/gold/gold_synthetic.tsv"]
+        before = [digest(p) for p in paths]
+        env = {**os.environ, "PYTHONPATH": str(ROOT), "PYTHONIOENCODING": "utf-8"}
+        subprocess.run([sys.executable, str(ROOT / "src/gold_audit.py")],
+                       cwd=ROOT, env=env, check=True, capture_output=True)
+        subprocess.run([sys.executable, str(ROOT / "src/apply_human_review.py")],
+                       cwd=ROOT, env=env, check=True, capture_output=True)
+        after = [digest(p) for p in paths]
+        self.assertEqual(before, after)
+
+
 if __name__ == "__main__":
     unittest.main()

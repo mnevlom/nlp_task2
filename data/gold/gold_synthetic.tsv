@@ -12,9 +12,9 @@
 прототип|прототип|NOUN|Animacy=Inan,Case=Acc,Gender=Masc,Number=Sing|
 .|.|PUNCT||
 ###syn03|Оркестратор спавнит сабагентов.
-Оркестратор|оркестратор|NOUN|Animacy=Anim,Case=Nom,Gender=Masc,Number=Sing|
+Оркестратор|оркестратор|NOUN|Animacy=Inan,Case=Nom,Gender=Masc,Number=Sing||Грамматически неодушевлённый программный компонент; одушевлённое употребление возможно при разговорной персонификации.
 спавнит|спавнить|VERB|Aspect=Imp,Mood=Ind,Number=Sing,Person=3,Tense=Pres,VerbForm=Fin||сленговый заимствованный глагол
-сабагентов|сабагент|NOUN|Animacy=Anim,Case=Acc,Gender=Masc,Number=Plur|NOUN:Case=Gen|Gen/Acc омонимия у одушевлённых
+сабагентов|сабагент|NOUN|Animacy=Anim,Case=Acc,Gender=Masc,Number=Plur||Gen/Acc омонимия у одушевлённых ; [AI-правка] Формальная омонимия важна для исследования, но альтернативный падеж/число исключается синтаксическим контекстом; прежняя альтернатива сохранена в журнале. Исходный alt: NOUN:Case=Gen.
 .|.|PUNCT||
 ###syn04|Это какой-то JS-слоп.
 Это|это|PRON|Case=Nom,Gender=Neut,Number=Sing|DET|
@@ -22,22 +22,22 @@
 JS-слоп|JS-слоп|NOUN|Animacy=Inan,Case=Nom,Gender=Masc,Number=Sing||латиница + кириллица в одном дефисном токене
 .|.|PUNCT||
 ###syn05|Настройки модели слетели.
-Настройки|настройка|NOUN|Animacy=Inan,Case=Nom,Gender=Fem,Number=Plur|NOUN:Case=Gen,Number=Sing|«настройки» = им. мн. при сказуемом «слетели»
-модели|модель|NOUN|Animacy=Inan,Case=Gen,Gender=Fem,Number=Sing|NOUN:Case=Nom,Number=Plur|
+Настройки|настройка|NOUN|Animacy=Inan,Case=Nom,Gender=Fem,Number=Plur||«настройки» = им. мн. при сказуемом «слетели» ; [AI-правка] Формальная омонимия важна для исследования, но альтернативный падеж/число исключается синтаксическим контекстом; прежняя альтернатива сохранена в журнале. Исходный alt: NOUN:Case=Gen,Number=Sing.
+модели|модель|NOUN|Animacy=Inan,Case=Gen,Gender=Fem,Number=Sing||[AI-правка] Формальная омонимия важна для исследования, но альтернативный падеж/число исключается синтаксическим контекстом; прежняя альтернатива сохранена в журнале. Исходный alt: NOUN:Case=Nom,Number=Plur.
 слетели|слететь|VERB|Aspect=Perf,Mood=Ind,Number=Plur,Tense=Past,VerbForm=Fin|
 .|.|PUNCT||
 ###syn06|Мы сравнили модели.
 Мы|мы|PRON|Case=Nom,Number=Plur,Person=1|
 сравнили|сравнить|VERB|Aspect=Perf,Mood=Ind,Number=Plur,Tense=Past,VerbForm=Fin|
-модели|модель|NOUN|Animacy=Inan,Case=Acc,Gender=Fem,Number=Plur|NOUN:Case=Gen,Number=Sing|вин. мн. при переходном глаголе
+модели|модель|NOUN|Animacy=Inan,Case=Acc,Gender=Fem,Number=Plur||вин. мн. при переходном глаголе ; [AI-правка] Формальная омонимия важна для исследования, но альтернативный падеж/число исключается синтаксическим контекстом; прежняя альтернатива сохранена в журнале. Исходный alt: NOUN:Case=Gen,Number=Sing.
 .|.|PUNCT||
 ###syn07|Агент собрал данные.
 Агент|агент|NOUN|Animacy=Anim,Case=Nom,Gender=Masc,Number=Sing|
 собрал|собрать|VERB|Aspect=Perf,Mood=Ind,Gender=Masc,Number=Sing,Tense=Past,VerbForm=Fin|
-данные|данные|NOUN|Animacy=Inan,Case=Acc,Gender=Neut,Number=Plur||pluralia tantum
+данные|данные|NOUN|Animacy=Inan,Case=Acc,Number=Plur||pluralia tantum ; [AI-правка] Данные — существительное pluralia tantum; род не устанавливается, число Plur.
 .|.|PUNCT||
 ###syn08|Данные агенту инструкции устарели.
-Данные|данный|VERB|Animacy=Inan,Aspect=Perf,Case=Nom,Number=Plur,Tense=Past,VerbForm=Part,Voice=Pass|ADJ|причастие «данные (кем-то)»
+Данные|дать|VERB|Animacy=Inan,Aspect=Perf,Case=Nom,Number=Plur,Tense=Past,VerbForm=Part,Voice=Pass|ADJ|причастие «данные (кем-то)» ; [AI-правка] Глагольное страдательное причастие «данные агенту» образовано от дать; лемма — инфинитив.
 агенту|агент|NOUN|Animacy=Anim,Case=Dat,Gender=Masc,Number=Sing|
 инструкции|инструкция|NOUN|Animacy=Inan,Case=Nom,Gender=Fem,Number=Plur|
 устарели|устареть|VERB|Aspect=Perf,Mood=Ind,Number=Plur,Tense=Past,VerbForm=Fin|
@@ -45,9 +45,9 @@ JS-слоп|JS-слоп|NOUN|Animacy=Inan,Case=Nom,Gender=Masc,Number=Sing||ла
 ###syn09|У агента другой ключ API.
 У|у|ADP||
 агента|агент|NOUN|Animacy=Anim,Case=Gen,Gender=Masc,Number=Sing|
-другой|другой|ADJ|Case=Nom,Degree=Pos,Gender=Masc,Number=Sing|
+другой|другой|DET|Case=Nom,Gender=Masc,Number=Sing||[Вопрос к человеку] «Другой ключ» — ADJ или DET? Согласовать с 30116900/50 и /100.
 ключ|ключ|NOUN|Animacy=Inan,Case=Nom,Gender=Masc,Number=Sing||значение «credential»
-API|API|X||NOUN|латинское несклоняемое, приложение к «ключ»
+API|API|NOUN|Animacy=Inan,Case=Gen||латинское несклоняемое, приложение к «ключ» ; [Вопрос к человеку] «Ключ API»: X или NOUN для аббревиатуры названия интерфейса? Если NOUN, падеж Gen возможен по смыслу «ключ интерфейса».
 .|.|PUNCT||
 ###syn10|В лесу бьёт ключ.
 В|в|ADP||
@@ -64,7 +64,7 @@ API|API|X||NOUN|латинское несклоняемое, приложени�
 ###syn12|В репе много витаминов.
 В|в|ADP||
 репе|репа|NOUN|Animacy=Inan,Case=Loc,Gender=Fem,Number=Sing|
-много|много|ADV||NUM|
+много|много|NUM|Case=Nom||[Вопрос к человеку] «Много витаминов» — NUM (квантификатор) или ADV? Предпочтение NUM, согласовать с 30201328/24 и 30117254/49.
 витаминов|витамин|NOUN|Animacy=Inan,Case=Gen,Gender=Masc,Number=Plur|
 .|.|PUNCT||
 ###syn13|Файл лежит в ~/repo/api-keys.yaml, проверь https://habr.com/ru/articles/1/
@@ -85,7 +85,7 @@ https://habr.com/ru/articles/1/|https://habr.com/ru/articles/1/|X|||URL одни
 .|.|PUNCT||
 —|—|PUNCT||
 А|а|CCONJ||
-тесты|тест|NOUN|Animacy=Inan,Case=Nom,Gender=Masc,Number=Plur||эллипсис предиката «[починил ли он] тесты»
+тесты|тест|NOUN|Animacy=Inan,Case=Acc,Gender=Masc,Number=Plur|NOUN:Animacy=Inan,Case=Nom,Gender=Masc,Number=Plur|эллипсис предиката «[починил ли он] тесты» ; [Вопрос к человеку] «А тесты?» допускает «[починил ли он] тесты» (Acc) и тематическое «тесты [починены?]» (Nom). Предлагаю Acc основным, Nom альтернативным; требуется решение.
 ?|?|PUNCT||
 —|—|PUNCT||
 Тоже|тоже|ADV||PART|эллипсис «тоже [починил]»
@@ -97,13 +97,13 @@ https://habr.com/ru/articles/1/|https://habr.com/ru/articles/1/|X|||URL одни
 ,|,|PUNCT||
 но|но|CCONJ||
 он|он|PRON|Case=Nom,Gender=Masc,Number=Sing,Person=3||«он» = конфиг, не агент
-всё|всё|PART||ADV|в составе «всё равно»
-равно|равно|PART||ADV|в составе «всё равно»
+всё|всё|PRON|Animacy=Inan,Case=Nom,Gender=Neut,Number=Sing||в составе «всё равно» ; [Вопрос к человеку] «Всё равно»: PART или ADV для первого компонента устойчивого оборота? Согласовать с токеном 7.
+равно|равный|ADJ|Gender=Neut,Number=Sing,Variant=Short||в составе «всё равно» ; [Вопрос к человеку] «Всё равно» — целое выражает уступку; PART либо ADV для «равно». Согласовать единое правило с токеном 6.
 падал|падать|VERB|Aspect=Imp,Mood=Ind,Gender=Masc,Number=Sing,Tense=Past,VerbForm=Fin|
 :|:|PUNCT||
 видимо|видимо|ADV||
 ,|,|PUNCT||
 он|он|PRON|Case=Nom,Gender=Masc,Number=Sing,Person=3|
 читал|читать|VERB|Aspect=Imp,Mood=Ind,Gender=Masc,Number=Sing,Tense=Past,VerbForm=Fin|
-старый|старый|ADJ|Case=Acc,Degree=Pos,Gender=Masc,Number=Sing||эллипсис «старый [конфиг]»
+старый|старый|ADJ|Case=Acc,Gender=Masc,Number=Sing||эллипсис «старый [конфиг]»
 .|.|PUNCT||

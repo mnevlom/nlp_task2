@@ -11,13 +11,13 @@
 с|с|ADP||
 чтением|чтение|NOUN|Animacy=Inan,Case=Ins,Gender=Neut,Number=Sing|
 были|быть|VERB|Aspect=Imp,Mood=Ind,Number=Plur,Tense=Past,VerbForm=Fin|
-и|и|CCONJ||
+и|и|PART|||[AI-правка] Присоединительная частица «и раньше» (= также раньше), а не сочинительный союз.
 раньше|раньше|ADV||
 ,|,|PUNCT||
 примерно|примерно|ADV||
 у|у|ADP||
 каждого|каждый|DET|Animacy=Anim,Case=Gen,Gender=Masc,Number=Sing|
-второго|второй|ADJ|Animacy=Anim,Case=Gen,Gender=Masc,Number=Sing|NOUN|субстантивация порядкового числительного
+второго|второй|ADJ|Case=Gen,Gender=Masc,Number=Sing||субстантивация порядкового числительного ; [Вопрос к человеку] «У каждого второго»: сохранить ADJ с субстантивированным употреблением или выбрать NOUN? Предпочтение: ADJ, если эллипсис не меняет UPOS. ; Ручное решение: субстантивированное употребление ADJ.
 .|.|PUNCT||
 И|и|CCONJ||
 по|по|ADP||
@@ -25,7 +25,7 @@
 видимости|видимость|NOUN|Animacy=Inan,Case=Dat,Gender=Fem,Number=Sing|
 ,|,|PUNCT||
 теперь|теперь|ADV||
-ИИ|ИИ|NOUN|Animacy=Inan,Case=Nom,Gender=Masc,Number=Sing|PROPN|неизменяемая аббревиатура
+ИИ|ИИ|NOUN|Animacy=Inan,Case=Nom,Gender=Masc,Number=Sing||неизменяемая аббревиатура ; [AI-правка] ИИ — нарицательное сокращение «искусственный интеллект», не имя собственное. Исходный alt: PROPN.
 эту|этот|DET|Case=Acc,Gender=Fem,Number=Sing|
 ситуацию|ситуация|NOUN|Animacy=Inan,Case=Acc,Gender=Fem,Number=Sing|
 сильно|сильно|ADV||
@@ -34,7 +34,7 @@
 ### 30116690
 Автору|автор|NOUN|Animacy=Anim,Case=Dat,Gender=Masc,Number=Sing|
 :|:|PUNCT||
-а|а|PART||CCONJ|вопрос с оттенком возражения
+а|а|PART|||вопрос с оттенком возражения ; [Вопрос к человеку] «Автору: а кого вы ищите то?» — PART (вопросительная/дискурсивная частица) или CCONJ (связь с предыдущей репликой)?
 кого|кто|PRON|Animacy=Anim,Case=Acc|
 вы|вы|PRON|Case=Nom,Number=Plur,Person=2|
 ищите|искать|VERB|Aspect=Imp,Mood=Imp,Number=Plur,Person=2,VerbForm=Fin|VERB:Mood=Ind,Tense=Pres,Number=Plur,Person=2|опечатка вместо «ищете»: поверхностная форма — императив, восстановленное намерение — изъявительное наклонение
@@ -50,8 +50,8 @@
 учить|учить|VERB|Aspect=Imp,VerbForm=Inf|
 ,|,|PUNCT||
 или|или|CCONJ||
-состоявшегося|состояться|VERB|Animacy=Anim,Aspect=Perf,Case=Acc,Gender=Masc,Number=Sing,Tense=Past,VerbForm=Part,Voice=Mid|VERB:Case=Gen|форма совпадает с родительным; падеж снимается управлением
-разработчика|разработчик|NOUN|Animacy=Anim,Case=Acc,Gender=Masc,Number=Sing|NOUN:Case=Gen|Gen/Acc омонимия у одушевлённых
+состоявшегося|состояться|VERB|Animacy=Anim,Aspect=Perf,Case=Acc,Gender=Masc,Number=Sing,Tense=Past,VerbForm=Part,Voice=Mid||форма совпадает с родительным; падеж снимается управлением ; [Вопрос к человеку] «Состоявшегося разработчика»: лексикализованное ADJ или причастие VERB? Если VERB, Voice=Mid допустим в UD, но src/mapping.py не выдаёт Mid; нужно согласовать конвенцию. Case=Acc однозначен, альтернативный Gen относится только к форме вне контекста.
+разработчика|разработчик|NOUN|Animacy=Anim,Case=Acc,Gender=Masc,Number=Sing||Gen/Acc омонимия у одушевлённых ; [AI-правка] После «ищите» это прямое дополнение в винительном; родительный — омонимия формы вне контекста. Исходный alt: NOUN:Case=Gen.
 ,|,|PUNCT||
 умеющего|уметь|VERB|Aspect=Imp,Case=Acc,Gender=Masc,Number=Sing,Tense=Pres,VerbForm=Part|
 решать|решать|VERB|Aspect=Imp,VerbForm=Inf|
@@ -69,7 +69,7 @@
 мне|я|PRON|Case=Dat,Number=Sing,Person=1|
 вообще|вообще|ADV||
 пофиг|пофиг|ADV||PRED|предикатив; словарная норма не устоялась
-что|что|PRON|Animacy=Inan,Case=Acc|SCONJ|
+что|что|PRON|Animacy=Inan,Case=Acc||[AI-правка] «Что делать / что имеем» — местоимение-объект; союз не заполняет эту позицию. Исходный alt: SCONJ.
 именно|именно|PART||
 делать|делать|VERB|Aspect=Imp,VerbForm=Inf|
 .|.|PUNCT||
@@ -98,18 +98,18 @@
 да|да|PART||INTJ|
 ,|,|PUNCT||
 в|в|ADP||
-общем|общий|ADJ|Case=Loc,Gender=Neut,Number=Sing|NOUN|вводное сочетание «в общем»
+общем|общий|ADJ|Case=Loc,Gender=Neut,Number=Sing||вводное сочетание «в общем» ; [Вопрос к человеку] «В общем и целом»: ADJ (субстантивированное в устойчивом обороте) или NOUN? Выбрать единообразно с токеном 41. ; Ручное решение: ADJ; положительная степень немаркирована.
 и|и|CCONJ||
-целом|целый|NOUN|Animacy=Inan,Case=Loc,Gender=Neut,Number=Sing|ADJ|субстантивация
+целом|целый|ADJ|Case=Loc,Gender=Neut,Number=Sing||субстантивация ; [Вопрос к человеку] «В общем и целом»: сейчас NOUN, тогда как «общем» — ADJ. Предлагаю ADJ для обоих, если считаем это эллипсисом/устойчивой формой прилагательного. ; Ручное решение: субстантивированное употребление ADJ.
 ,|,|PUNCT||
 конечно|конечно|ADV|||вводное слово
 ,|,|PUNCT||
 некоторыми|некоторый|DET|Case=Ins,Number=Plur|
 вещами|вещь|NOUN|Animacy=Inan,Case=Ins,Gender=Fem,Number=Plur|
-интересней|интересный|ADJ|Degree=Cmp|ADV|предикативное употребление компаратива
+интересней|интересно|ADV|Degree=Cmp||предикативное употребление компаратива ; [Вопрос к человеку] «Интересней заниматься» — предикатив: ADV с леммой «интересно» (по п. 6 соглашения) или ADJ с леммой «интересный»?
 заниматься|заниматься|VERB|Aspect=Imp,VerbForm=Inf|
-чем|что|SCONJ||PRON|эллипсис «чем другими [вещами]»
-другими|другой|ADJ|Case=Ins,Number=Plur|
+чем|чем|SCONJ|||эллипсис «чем другими [вещами]» ; [AI-правка] Сравнительный союз «чем»; лемма союза — чем, а не местоимение что. Исходный alt: PRON.
+другими|другой|DET|Case=Ins,Number=Plur||[Вопрос к человеку] «Чем другими [вещами]» — ADJ или местоименный определитель DET? Согласовать с «Другой вопрос» (tok_id=100) и syn09/2.
 ,|,|PUNCT||
 но|но|CCONJ||
 по|по|ADP||
@@ -130,7 +130,7 @@
 тебе|ты|PRON|Case=Dat,Number=Sing,Person=2|
 -|-|PUNCT||
 не|не|PART||
-буду|быть|VERB|Aspect=Imp,Mood=Ind,Number=Sing,Person=1,Tense=Fut,VerbForm=Fin|AUX|
+буду|быть|AUX|Aspect=Imp,Mood=Ind,Number=Sing,Person=1,Tense=Fut,VerbForm=Fin||[AI-правка] «Буду стричь» — аналитическое будущее время, быть — AUX. Исходный alt: AUX.
 вас|вы|PRON|Case=Acc,Number=Plur,Person=2|
 стричь|стричь|VERB|Aspect=Imp,VerbForm=Inf|
 ,|,|PUNCT||
@@ -141,7 +141,7 @@
 ...|...|PUNCT||
 А|а|CCONJ||
 молодежь|молодёжь|NOUN|Animacy=Inan,Case=Nom,Gender=Fem,Number=Sing||в тексте без ё; собирательное существительное грамматически неодушевлённое (ср. «вижу молодёжь»)
-все|всё|PART||PRON|усилительная частица «всё больше»
+все|всё|PART|||усилительная частица «всё больше» ; [AI-правка] «Всё больше» — усилительная частица, не местоимение. Исходный alt: PRON.
 больше|много|ADV|Degree=Cmp|
 за|за|ADP||
 хайпом|хайп|NOUN|Animacy=Inan,Case=Ins,Gender=Masc,Number=Sing|
@@ -149,28 +149,28 @@
 ,|,|PUNCT||
 а|а|CCONJ||
 нынче|нынче|ADV||
-LLM|LLM|NOUN|Animacy=Inan,Case=Nom|PROPN|латиница; род в тексте не выражен
+LLM|LLM|NOUN|Animacy=Inan,Case=Nom||латиница; род в тексте не выражен ; [AI-правка] LLM — общее название класса моделей, не имя конкретной модели. Исходный alt: PROPN.
 на|на|ADP||
 хайпе|хайп|NOUN|Animacy=Inan,Case=Loc,Gender=Masc,Number=Sing|
 ,|,|PUNCT||
-потому|потому|ADV||SCONJ|
-и|и|PART||CCONJ|
+потому|потому|ADV|||[AI-правка] «Потому и имеем» — причинное наречие; нет придаточного, которое вводил бы союз. Исходный alt: SCONJ.
+и|и|PART|||[AI-правка] Усилительно-присоединительное и, не соединяет однородные члены. Исходный alt: CCONJ.
 имеем|иметь|VERB|Aspect=Imp,Mood=Ind,Number=Plur,Person=1,Tense=Pres,VerbForm=Fin|
-что|что|PRON|Animacy=Inan,Case=Acc|SCONJ|
+что|что|PRON|Animacy=Inan,Case=Acc||[AI-правка] «Что делать / что имеем» — местоимение-объект; союз не заполняет эту позицию. Исходный alt: SCONJ.
 имеем|иметь|VERB|Aspect=Imp,Mood=Ind,Number=Plur,Person=1,Tense=Pres,VerbForm=Fin|
 .|.|PUNCT||
-Другой|другой|ADJ|Case=Nom,Gender=Masc,Number=Sing|
+Другой|другой|DET|Case=Nom,Gender=Masc,Number=Sing||[Вопрос к человеку] «Другой вопрос»: ADJ или DET (местоименное прилагательное)? То же правило для 30116900/50 и syn09/2.
 вопрос|вопрос|NOUN|Animacy=Inan,Case=Nom,Gender=Masc,Number=Sing|
 что|что|SCONJ||
-и|и|PART||CCONJ|
+и|и|PART|||[AI-правка] Усилительно-присоединительное и, не соединяет однородные члены. Исходный alt: CCONJ.
 некоторые|некоторый|DET|Case=Nom,Number=Plur|
 работодатели|работодатель|NOUN|Animacy=Anim,Case=Nom,Gender=Masc,Number=Plur|
 (|(|PUNCT||
-пока|пока|ADV||SCONJ|
+пока|пока|ADV|||[AI-правка] «Пока?» — самостоятельное обстоятельственное наречие, без придаточного. Исходный alt: SCONJ.
 ?|?|PUNCT||
 )|)|PUNCT||
 считают|считать|VERB|Aspect=Imp,Mood=Ind,Number=Plur,Person=3,Tense=Pres,VerbForm=Fin|
-LLM|LLM|NOUN|Animacy=Inan,Case=Acc|PROPN|
+LLM|LLM|NOUN|Animacy=Inan,Case=Acc||[AI-правка] LLM — общее название класса моделей, не имя конкретной модели. Исходный alt: PROPN.
 абсолютным|абсолютный|ADJ|Case=Ins,Gender=Neut,Number=Sing|
 оружием|оружие|NOUN|Animacy=Inan,Case=Ins,Gender=Neut,Number=Sing|
 ...|...|PUNCT||
@@ -183,7 +183,7 @@ LLM|LLM|NOUN|Animacy=Inan,Case=Acc|PROPN|
 таких|такой|DET|Case=Loc,Number=Plur|
 статьях|статья|NOUN|Animacy=Inan,Case=Loc,Gender=Fem,Number=Plur|
 никогда|никогда|ADV||
-нет|нет|VERB|Aspect=Imp,Mood=Ind,Number=Sing,Person=3,Tense=Pres,VerbForm=Fin|PRED|отрицательное бытийное «нет»
+нет|нет|VERB|||отрицательное бытийное «нет» ; [Вопрос к человеку] «Никогда нет зарплаты»: UD-корпуса допускают бытийное VERB, но оно неизменяемо; либо ADV по локальной конвенции предикативов. Если VERB, следует ли оставить глагольные граммемы? Предлагаю решить явно, не приписывать автоматически вид/лицо/число.
 зарплаты|зарплата|NOUN|Animacy=Inan,Case=Gen,Gender=Fem,Number=Sing|
 .|.|PUNCT||
 Без|без|ADP||
@@ -214,7 +214,7 @@ LLM|LLM|NOUN|Animacy=Inan,Case=Acc|PROPN|
 ,|,|PUNCT||
 и|и|CCONJ||
 отсюда|отсюда|ADV||
-и|и|CCONJ||
+и|и|PART|||[AI-правка] «Отсюда и до вечера» — усилительное и перед конечной границей, не соединяет равноправные элементы.
 до|до|ADP||
 вечера|вечер|NOUN|Animacy=Inan,Case=Gen,Gender=Masc,Number=Sing|
 проходили|проходить|VERB|Aspect=Imp,Mood=Ind,Number=Plur,Tense=Past,VerbForm=Fin|
@@ -223,47 +223,47 @@ LLM|LLM|NOUN|Animacy=Inan,Case=Acc|PROPN|
 бороздой|борозда|NOUN|Animacy=Inan,Case=Ins,Gender=Fem,Number=Sing|
 .|.|PUNCT||
 Потом|потом|ADV||
-полегче|полегче|ADV|Degree=Cmp|ADJ|предикатив
-стало|стать|VERB|Aspect=Perf,Mood=Ind,Number=Sing,Tense=Past,VerbForm=Fin|
+полегче|легко|ADV|Degree=Cmp||предикатив ; [Вопрос к человеку] «Полегче стало»: сравнительный предикатив ADV. Лемма «полегче» (как самостоятельное наречие) или «легко» (сравнительная форма)?
+стало|стать|VERB|Aspect=Perf,Gender=Neut,Mood=Ind,Number=Sing,Tense=Past,VerbForm=Fin||[AI-правка] Безличная форма прошедшего времени «стало» — средний род.
 ,|,|PUNCT||
 появились|появиться|VERB|Aspect=Perf,Mood=Ind,Number=Plur,Tense=Past,VerbForm=Fin|
 паровые|паровой|ADJ|Case=Nom,Number=Plur|
-трактора|трактор|NOUN|Animacy=Inan,Case=Nom,Gender=Masc,Number=Plur|NOUN:Case=Gen,Number=Sing|просторечная форма им. п. мн. ч. омонимична род. п. ед. ч.
+трактора|трактор|NOUN|Animacy=Inan,Case=Nom,Gender=Masc,Number=Plur||просторечная форма им. п. мн. ч. омонимична род. п. ед. ч. ; [AI-правка] Альтернативная граммема/часть речи возможна для изолированной формы, но исключается синтаксической конструкцией в данном контексте. Исходный alt: NOUN:Case=Gen,Number=Sing.
 с|с|ADP||
 многозубчатым|многозубчатый|ADJ|Case=Ins,Gender=Masc,Number=Sing|
 плугом|плуг|NOUN|Animacy=Inan,Case=Ins,Gender=Masc,Number=Sing|
 .|.|PUNCT||
 Водитель|водитель|NOUN|Animacy=Anim,Case=Nom,Gender=Masc,Number=Sing|
 сменил|сменить|VERB|Aspect=Perf,Mood=Ind,Gender=Masc,Number=Sing,Tense=Past,VerbForm=Fin|
-крестьянина|крестьянин|NOUN|Animacy=Anim,Case=Acc,Gender=Masc,Number=Sing|NOUN:Case=Gen|
+крестьянина|крестьянин|NOUN|Animacy=Anim,Case=Acc,Gender=Masc,Number=Sing||[AI-правка] Альтернативная граммема/часть речи возможна для изолированной формы, но исключается синтаксической конструкцией в данном контексте. Исходный alt: NOUN:Case=Gen.
 ,|,|PUNCT||
 в|в|ADP||
-его|его|DET||PRON:Case=Gen,Gender=Masc,Number=Sing,Person=3|притяжательное «его» не согласуется с вершиной: падеж, род и число не наследуются
+его|его|DET|||притяжательное «его» не согласуется с вершиной: падеж, род и число не наследуются ; [AI-правка] Альтернативная граммема/часть речи возможна для изолированной формы, но исключается синтаксической конструкцией в данном контексте. Исходный alt: PRON:Case=Gen,Gender=Masc,Number=Sing,Person=3.
 нелегкой|нелёгкий|ADJ|Case=Loc,Gender=Fem,Number=Sing|
 работе|работа|NOUN|Animacy=Inan,Case=Loc,Gender=Fem,Number=Sing|
 .|.|PUNCT||
-Спустя|спустя|ADP||VERB|производный предлог
-немного|немного|ADV||DET|
+Спустя|спустя|ADP|||производный предлог ; [AI-правка] В сочетании «спустя немного времени» это производный предлог, не деепричастие. Исходный alt: VERB.
+немного|немного|NUM|Case=Acc||[Вопрос к человеку] «Немного времени»: количественное NUM или ADV? Предпочтение NUM по аналогии с «много времени»; согласовать с 30201328/24 и syn12/2.
 времени|время|NOUN|Animacy=Inan,Case=Gen,Gender=Neut,Number=Sing|
 ,|,|PUNCT||
-паровые|паровой|ADJ|Case=Nom,Number=Plur|
-трактора|трактор|NOUN|Animacy=Inan,Case=Nom,Gender=Masc,Number=Plur|
+паровые|паровой|ADJ|Case=Acc,Number=Plur||[AI-правка] «Паровые трактора заменили» — объект действия, а не подлежащее; согласованное прилагательное в винительном.
+трактора|трактор|NOUN|Animacy=Inan,Case=Acc,Gender=Masc,Number=Plur||[AI-правка] «Паровые трактора заменили» — винительный множественного, замена одних тракторов другими.
 заменили|заменить|VERB|Aspect=Perf,Mood=Ind,Number=Plur,Tense=Past,VerbForm=Fin|
 на|на|ADP||
-трактора|трактор|NOUN|Animacy=Inan,Case=Acc,Gender=Masc,Number=Plur|NOUN:Case=Nom|
+трактора|трактор|NOUN|Animacy=Inan,Case=Acc,Gender=Masc,Number=Plur||[AI-правка] Альтернативная граммема/часть речи возможна для изолированной формы, но исключается синтаксической конструкцией в данном контексте. Исходный alt: NOUN:Case=Nom.
 с|с|ADP||
-ДВС|ДВС|NOUN|Animacy=Inan,Case=Ins,Gender=Masc|PROPN|неизменяемая аббревиатура
+ДВС|ДВС|NOUN|Animacy=Inan,Case=Ins,Gender=Masc||неизменяемая аббревиатура ; [AI-правка] Нарицательная аббревиатура, а не имя собственное. Исходный alt: PROPN.
 .|.|PUNCT||
 Водителю|водитель|NOUN|Animacy=Anim,Case=Dat,Gender=Masc,Number=Sing|
-стало|стать|VERB|Aspect=Perf,Mood=Ind,Number=Sing,Tense=Past,VerbForm=Fin|
+стало|стать|VERB|Aspect=Perf,Gender=Neut,Mood=Ind,Number=Sing,Tense=Past,VerbForm=Fin||[AI-правка] Безличная форма прошедшего времени «стало» — средний род.
 легче|легко|ADV|Degree=Cmp|
 управлять|управлять|VERB|Aspect=Imp,VerbForm=Inf|
 ,|,|PUNCT||
-КПД|КПД|NOUN|Animacy=Inan,Case=Nom,Gender=Masc|PROPN|неизменяемая аббревиатура
-его|его|PRON|Case=Gen,Gender=Masc,Number=Sing,Person=3|DET|
+КПД|КПД|NOUN|Animacy=Inan,Case=Nom,Gender=Masc,Number=Sing||неизменяемая аббревиатура ; [AI-правка] Нарицательная аббревиатура, а не имя собственное.; Сказуемое «возрос» подтверждает единственное число КПД. Исходный alt: PROPN.
+его|его|DET|||[AI-правка] В «КПД его возрос» — постпозитивное притяжательное его, как в «его КПД»; согласно п. 2 соглашения это DET без согласовательных граммем. Исходный alt: DET.
 возрос|возрасти|VERB|Aspect=Perf,Mood=Ind,Gender=Masc,Number=Sing,Tense=Past,VerbForm=Fin|
 .|.|PUNCT||
-Спустя|спустя|ADP||VERB|
+Спустя|спустя|ADP|||[AI-правка] В сочетании «спустя ещё время» это производный предлог, не деепричастие. Исходный alt: VERB.
 еще|ещё|ADV||PART|
 время|время|NOUN|Animacy=Inan,Case=Acc,Gender=Neut,Number=Sing|
 ,|,|PUNCT||
@@ -271,19 +271,19 @@ LLM|LLM|NOUN|Animacy=Inan,Case=Acc|PROPN|
 первые|первый|ADJ|Case=Nom,Number=Plur||порядковое прилагательное
 беспилотные|беспилотный|ADJ|Case=Nom,Number=Plur|
 трактора|трактор|NOUN|Animacy=Inan,Case=Nom,Gender=Masc,Number=Plur|
-управляемые|управляемый|VERB|Aspect=Imp,Case=Nom,Number=Plur,Tense=Pres,VerbForm=Part,Voice=Pass|
+управляемые|управлять|VERB|Aspect=Imp,Case=Nom,Number=Plur,Tense=Pres,VerbForm=Part,Voice=Pass||[AI-правка] Причастие VERB от глагола управлять; лемма — инфинитив, а не форма причастия.
 по|по|ADP||
-GPS|GPS|PROPN|Case=Dat|X|несклоняемое латинское сокращение
+GPS|GPS|PROPN|Case=Dat||несклоняемое латинское сокращение ; [Вопрос к человеку] «По GPS»: PROPN (название конкретной системы), NOUN (название технологии) или X? Падеж Dat выводится из управления, а число/род неочевидны.
 .|.|PUNCT||
 Оператор|оператор|NOUN|Animacy=Anim,Case=Nom,Gender=Masc,Number=Sing|
 сменил|сменить|VERB|Aspect=Perf,Mood=Ind,Gender=Masc,Number=Sing,Tense=Past,VerbForm=Fin|
-водителя|водитель|NOUN|Animacy=Anim,Case=Acc,Gender=Masc,Number=Sing|NOUN:Case=Gen|
+водителя|водитель|NOUN|Animacy=Anim,Case=Acc,Gender=Masc,Number=Sing||[AI-правка] Альтернативная граммема/часть речи возможна для изолированной формы, но исключается синтаксической конструкцией в данном контексте. Исходный alt: NOUN:Case=Gen.
 и|и|CCONJ||
 стал|стать|VERB|Aspect=Perf,Mood=Ind,Gender=Masc,Number=Sing,Tense=Past,VerbForm=Fin|
 отслеживать|отслеживать|VERB|Aspect=Imp,VerbForm=Inf|
 работу|работа|NOUN|Animacy=Inan,Case=Acc,Gender=Fem,Number=Sing|
 сразу|сразу|ADV||
-нескольких|несколько|DET|Case=Gen,Number=Plur|NUM|
+нескольких|несколько|NUM|Case=Gen||[Вопрос к человеку] «Нескольких таких тракторов»: NUM (количественное, Case=Gen без Number) или DET? Предпочтение NUM; ср. статистику Taiga для «несколько».
 таких|такой|DET|Case=Gen,Number=Plur|
 тракторов|трактор|NOUN|Animacy=Inan,Case=Gen,Gender=Masc,Number=Plur|
 .|.|PUNCT||
@@ -291,25 +291,25 @@ GPS|GPS|PROPN|Case=Dat|X|несклоняемое латинское сокра�
 чуть-чуть|чуть-чуть|ADV||
 времени|время|NOUN|Animacy=Inan,Case=Gen,Gender=Neut,Number=Sing|
 и|и|CCONJ||
-ИИ|ИИ|NOUN|Animacy=Inan,Case=Nom,Gender=Masc,Number=Sing|PROPN|
+ИИ|ИИ|NOUN|Animacy=Inan,Case=Nom,Gender=Masc,Number=Sing||[AI-правка] Нарицательная аббревиатура, а не имя собственное. Исходный alt: PROPN.
 сменил|сменить|VERB|Aspect=Perf,Mood=Ind,Gender=Masc,Number=Sing,Tense=Past,VerbForm=Fin|
-оператора|оператор|NOUN|Animacy=Anim,Case=Acc,Gender=Masc,Number=Sing|NOUN:Case=Gen|
+оператора|оператор|NOUN|Animacy=Anim,Case=Acc,Gender=Masc,Number=Sing||[AI-правка] Альтернативная граммема/часть речи возможна для изолированной формы, но исключается синтаксической конструкцией в данном контексте. Исходный alt: NOUN:Case=Gen.
 на|на|ADP||
 посту|пост|NOUN|Animacy=Inan,Case=Loc,Gender=Masc,Number=Sing|
 .|.|PUNCT||
 Теперь|теперь|ADV||
 есть|быть|VERB|Aspect=Imp,Mood=Ind,Number=Sing,Person=3,Tense=Pres,VerbForm=Fin|
-ведущий|ведущий|ADJ|Case=Nom,Gender=Masc,Number=Sing|VERB|адъективация причастия
+ведущий|ведущий|ADJ|Case=Nom,Gender=Masc,Number=Sing||адъективация причастия ; [Вопрос к человеку] «Ведущий трактор» — техническое обозначение роли, ADJ или действительное причастие VERB от вести? Согласовать с «ведомые» (108).
 трактор|трактор|NOUN|Animacy=Inan,Case=Nom,Gender=Masc,Number=Sing|
 и|и|CCONJ||
-ведомые|ведомый|ADJ|Case=Nom,Number=Plur|VERB|адъективация причастия
+ведомые|ведомый|ADJ|Case=Nom,Number=Plur||адъективация причастия ; [Вопрос к человеку] «Ведомые трактора» — ADJ (технический термин) или страдательное причастие VERB от вести? Согласовать с 105.
 трактора|трактор|NOUN|Animacy=Inan,Case=Nom,Gender=Masc,Number=Plur|
 .|.|PUNCT||
 Также|также|ADV||CCONJ|
 происходит|происходить|VERB|Aspect=Imp,Mood=Ind,Number=Sing,Person=3,Tense=Pres,VerbForm=Fin|
-и|и|PART||CCONJ|
+и|и|PART|||[AI-правка] «И в IT» — присоединительная частица, нет сочинённых членов. Исходный alt: CCONJ.
 в|в|ADP||
-IT|IT|NOUN|Animacy=Inan,Case=Loc|PROPN|несклоняемое латинское сокращение
+IT|IT|NOUN|Animacy=Inan,Case=Loc||несклоняемое латинское сокращение ; [Вопрос к человеку] «В IT» — название области (NOUN) или неадаптированное вкрапление X? Предпочтение NOUN, не PROPN. ; Ручное решение: Решение А: NOUN, название отрасли; род и число не определены.
 ,|,|PUNCT||
 понимание|понимание|NOUN|Animacy=Inan,Case=Nom,Gender=Neut,Number=Sing|
 процесса|процесс|NOUN|Animacy=Inan,Case=Gen,Gender=Masc,Number=Sing|
@@ -325,7 +325,7 @@ IT|IT|NOUN|Animacy=Inan,Case=Loc|PROPN|несклоняемое латинско
 знака|знак|NOUN|Animacy=Inan,Case=Gen,Gender=Masc,Number=Sing|
 зодиака|зодиак|NOUN|Animacy=Inan,Case=Gen,Gender=Masc,Number=Sing|
 -|-|PUNCT||
-перебор|перебор|NOUN|Animacy=Inan,Case=Nom,Gender=Masc,Number=Sing|PRED|предикативное употребление
+перебор|перебор|NOUN|Animacy=Inan,Case=Nom,Gender=Masc,Number=Sing||предикативное употребление ; [AI-правка] Предикативная функция существительного «перебор» не меняет его часть речи; это именная часть сказуемого. Исходный alt: PRED.
 ,|,|PUNCT||
 слишком|слишком|ADV||
 большая|большой|ADJ|Case=Nom,Gender=Fem,Number=Sing|
@@ -338,26 +338,26 @@ IT|IT|NOUN|Animacy=Inan,Case=Loc|PROPN|несклоняемое латинско
 вообще|вообще|ADV||
 ни|ни|PART||
 о|о|ADP||
-чём|что|PRON|Animacy=Inan,Case=Loc|SCONJ|
+чём|что|PRON|Animacy=Inan,Case=Loc||[AI-правка] «Ни о чём» — местоимение после предлога, не союз. Исходный alt: SCONJ.
 не|не|PART||
 говорит|говорить|VERB|Aspect=Imp,Mood=Ind,Number=Sing,Person=3,Tense=Pres,VerbForm=Fin|
 ?|?|PUNCT||
 ### 30201328
 Для|для|ADP||
-этого|это|DET|Case=Gen,Gender=Neut,Number=Sing|PRON|
-гит|гит|NOUN|Animacy=Inan,Case=Nom,Gender=Masc,Number=Sing||разговорное написание без заглавной
+этого|это|PRON|Case=Gen,Gender=Neut,Number=Sing||[AI-правка] «Для этого» — самостоятельное указательное местоимение, не определитель при существительном. Исходный alt: PRON.
+гит|гит|PROPN|Animacy=Inan,Case=Nom,Gender=Masc,Number=Sing||разговорное написание без заглавной ; [Вопрос к человеку] «Гит есть» — имя системы Git, PROPN, или освоенное нарицательное гит, NOUN? Регистр автора сохранён. ; Ручное решение: Решение Б: PROPN, конкретное название системы Git, разговорное написание гит.
 есть|быть|VERB|Aspect=Imp,Mood=Ind,Number=Sing,Person=3,Tense=Pres,VerbForm=Fin|
 ,|,|PUNCT||
 рядом|рядом|ADV||
 с|с|ADP||
 кодом|код|NOUN|Animacy=Inan,Case=Ins,Gender=Masc,Number=Sing|
-должна|должный|ADJ|Case=Nom,Gender=Fem,Number=Sing,Variant=Short||краткое прилагательное
+должна|должный|ADJ|Gender=Fem,Number=Sing,Variant=Short||краткое прилагательное ; [AI-правка] У краткого прилагательного нет категории падежа, Variant=Short сохраняется.
 лежать|лежать|VERB|Aspect=Imp,VerbForm=Inf|
 документация|документация|NOUN|Animacy=Inan,Case=Nom,Gender=Fem,Number=Sing|
 актуальных|актуальный|ADJ|Case=Gen,Number=Plur|
 версий|версия|NOUN|Animacy=Inan,Case=Gen,Gender=Fem,Number=Plur|
 .|.|PUNCT||
-Людям|люди|NOUN|Animacy=Anim,Case=Dat,Gender=Masc,Number=Plur|
+Людям|человек|NOUN|Animacy=Anim,Case=Dat,Gender=Masc,Number=Plur||[Вопрос к человеку] «Людям»: супплетивная форма человек/люди. В корпусах встречаются разные леммы; какую используем в нашем эталоне? ; Ручное решение: Решение Б: супплетивная лемма человек, как в Taiga.
 тоже|тоже|ADV||PART|
 непросто|непросто|ADV||PRED|предикатив
 искать|искать|VERB|Aspect=Imp,VerbForm=Inf|
@@ -365,9 +365,9 @@ IT|IT|NOUN|Animacy=Inan,Case=Loc|PROPN|несклоняемое латинско
 баги|баг|NOUN|Animacy=Inan,Case=Acc,Gender=Masc,Number=Plur|
 ,|,|PUNCT||
 логи|лог|NOUN|Animacy=Inan,Case=Nom,Gender=Masc,Number=Plur|
-нужны|нужный|ADJ|Case=Nom,Number=Plur,Variant=Short||краткое прилагательное
+нужны|нужный|ADJ|Number=Plur,Variant=Short||краткое прилагательное ; [AI-правка] У краткого прилагательного нет категории падежа, Variant=Short сохраняется.
 и|и|CCONJ||
-много|много|ADV||NUM|
+много|много|NUM|Case=Acc|NUM:Case=Nom|[Вопрос к человеку] «Много времени» — количественное NUM или ADV? Предпочтение NUM; согласовать с syn12/2 и 30117254/49. ; Ручное решение: Решение Б: основной винительный при восстановлении «нужно потратить много времени»; форма совпадает с именительным, возможен альтернативный разбор при восстановлении «логи и много времени нужны». Само «нужно» не однозначно задаёт винительный.
 времени|время|NOUN|Animacy=Inan,Case=Gen,Gender=Neut,Number=Sing|
 в|в|ADP||
 них|они|PRON|Case=Loc,Number=Plur,Person=3|
@@ -389,7 +389,7 @@ IT|IT|NOUN|Animacy=Inan,Case=Loc|PROPN|несклоняемое латинско
 что|что|SCONJ||
 её|она|PRON|Case=Acc,Gender=Fem,Number=Sing,Person=3||«её» = «статью»
 тоже|тоже|ADV||PART|
-Claude|Claude|PROPN|Animacy=Anim,Case=Nom|NOUN|латинское имя, несклоняемое
+Claude|Claude|PROPN|Case=Nom||латинское имя, несклоняемое ; [Вопрос к человеку] «Claude писал»: PROPN — согласен; грамматическая одушевлённость имени модели не доказана контекстом, оставить Animacy=Anim или не задавать? ; Ручное решение: Решение В: имя модели в речи употребляется и как грамматически одушевлённое (спросить Клода), и как неодушевлённое (запустить Клод). В данном контексте одушевлённость не устанавливается; Animacy не оцениваем.
 писал|писать|VERB|Aspect=Imp,Mood=Ind,Gender=Masc,Number=Sing,Tense=Past,VerbForm=Fin|
 xD|xD|X|||смайл-эмотикон
 В|в|ADP||
@@ -421,17 +421,17 @@ RUST|RUST|PROPN|Animacy=Inan,Case=Nom|NOUN|название языка, лати
 ,|,|PUNCT||
 которая|который|PRON|Case=Nom,Gender=Fem,Number=Sing|
 имеет|иметь|VERB|Aspect=Imp,Mood=Ind,Number=Sing,Person=3,Tense=Pres,VerbForm=Fin|
-адептов|адепт|NOUN|Animacy=Anim,Case=Gen,Gender=Masc,Number=Plur|
+адептов|адепт|NOUN|Animacy=Anim,Case=Acc,Gender=Masc,Number=Plur||[AI-правка] «Имеет адептов» — прямое дополнение в винительном мн. ч.; родительный совпадает с ним только формально.
 )|)|PUNCT||
 Я|я|PRON|Case=Nom,Number=Sing,Person=1|
 вижу|видеть|VERB|Aspect=Imp,Mood=Ind,Number=Sing,Person=1,Tense=Pres,VerbForm=Fin|
 что|что|SCONJ||
-скорее|скоро|ADV|Degree=Cmp||в составе «скорее всего»
-всего|всего|PART||PRON|в составе «скорее всего»
-это|это|PRON|Case=Nom,Gender=Neut,Number=Sing|DET|
-должен|должный|ADJ|Case=Nom,Gender=Masc,Number=Sing,Variant=Short||краткое прилагательное
-быть|быть|VERB|Aspect=Imp,VerbForm=Inf||связка
-компилируемый|компилируемый|VERB|Aspect=Imp,Case=Nom,Gender=Masc,Number=Sing,Tense=Pres,VerbForm=Part,Voice=Pass|
+скорее|скорее|ADV|Degree=Cmp||в составе «скорее всего» ; [Вопрос к человеку] «Скорее всего»: лемма скорее (лексикализованное модальное наречие) или скоро (сравнительная форма)? Согласовать с 84. ; Ручное решение: Решение Б: лемма скорее в модальном выражении «скорее всего».
+всего|всё|PRON|Animacy=Inan,Case=Gen,Gender=Neut,Number=Sing||в составе «скорее всего» ; [Вопрос к человеку] «Скорее всего»: второй компонент как PART по текущему разбору или местоименная форма весь (PRON/DET, Gen)? Согласовать с 85. ; Ручное решение: Решение Б: PRON, лемма всё; сохраняем внутреннюю морфологию устойчивого выражения.
+это|это|PRON|Animacy=Inan,Case=Nom,Gender=Neut,Number=Sing||[Вопрос к человеку] «Это должен быть компилируемый язык»: указательное PRON или указательная частица PART при именном предикате? ; Ручное решение: Решение А: PRON, самостоятельное указательное местоимение.
+должен|должный|ADJ|Gender=Masc,Number=Sing,Variant=Short||краткое прилагательное ; [AI-правка] У краткого прилагательного нет категории падежа, Variant=Short сохраняется.
+быть|быть|AUX|Aspect=Imp,VerbForm=Inf||связка ; [AI-правка] «Должен быть ... язык» — быть как связка при именном сказуемом, AUX.
+компилируемый|компилировать|VERB|Aspect=Imp,Case=Nom,Gender=Masc,Number=Sing,Tense=Pres,VerbForm=Part,Voice=Pass||[AI-правка] При выбранной части речи VERB лемма причастия — компилировать. ; [Вопрос к человеку] «Компилируемый язык»: терминологическое ADJ или страдательное причастие VERB? Лемма исправлена на компилировать для VERB; если ADJ, вернуть компилируемый. ; Ручное решение: Решение А: VERB, страдательное причастие настоящего времени.
 язык|язык|NOUN|Animacy=Inan,Case=Nom,Gender=Masc,Number=Sing|
 программирования|программирование|NOUN|Animacy=Inan,Case=Gen,Gender=Neut,Number=Sing|
 с|с|ADP||
@@ -454,28 +454,28 @@ RUST|RUST|PROPN|Animacy=Inan,Case=Nom|NOUN|название языка, лати
 размер|размер|NOUN|Animacy=Inan,Case=Nom,Gender=Masc,Number=Sing|
 кода|код|NOUN|Animacy=Inan,Case=Gen,Gender=Masc,Number=Sing|
 и|и|CCONJ||
-его|его|DET||PRON:Case=Gen,Gender=Masc,Number=Sing,Person=3|притяжательное «его» при «читаемость»: согласовательных граммем нет
+его|его|DET|||притяжательное «его» при «читаемость»: согласовательных граммем нет ; [AI-правка] «Его читаемость» — притяжательное употребление; PRON Gen не является альтернативой по принятому соглашению. Исходный alt: PRON:Case=Gen,Gender=Masc,Number=Sing,Person=3.
 читаемость|читаемость|NOUN|Animacy=Inan,Case=Nom,Gender=Fem,Number=Sing|
 не|не|PART||
-важна|важный|ADJ|Case=Nom,Gender=Fem,Number=Sing,Variant=Short||краткое прилагательное
+важна|важный|ADJ|Gender=Fem,Number=Sing,Variant=Short||краткое прилагательное ; [AI-правка] У краткого прилагательного нет категории падежа, Variant=Short сохраняется.
 ,|,|PUNCT||
 если|если|SCONJ||
 принять|принять|VERB|Aspect=Perf,VerbForm=Inf|
 что|что|SCONJ||
 код|код|NOUN|Animacy=Inan,Case=Nom,Gender=Masc,Number=Sing|
 написанный|написать|VERB|Aspect=Perf,Case=Nom,Gender=Masc,Number=Sing,Tense=Past,VerbForm=Part,Voice=Pass|
-ИИ|ИИ|NOUN|Animacy=Inan,Case=Ins,Gender=Masc,Number=Sing|PROPN|омонимия им. и тв. падежа
-будет|быть|VERB|Aspect=Imp,Mood=Ind,Number=Sing,Person=3,Tense=Fut,VerbForm=Fin||связка
+ИИ|ИИ|NOUN|Animacy=Inan,Case=Ins,Gender=Masc,Number=Sing||омонимия им. и тв. падежа ; [AI-правка] ИИ — нарицательное сокращение, не имя собственное. Исходный alt: PROPN.
+будет|быть|AUX|Aspect=Imp,Mood=Ind,Number=Sing,Person=3,Tense=Fut,VerbForm=Fin||связка ; [AI-правка] В «будет поддерживаться» быть образует аналитическое будущее, AUX.
 в|в|ADP||
 дальнейшем|дальнейший|ADJ|Case=Loc,Gender=Neut,Number=Sing|
 поддерживаться|поддерживаться|VERB|Aspect=Imp,VerbForm=Inf,Voice=Pass|
 только|только|PART||
-ИИ|ИИ|NOUN|Animacy=Inan,Case=Ins,Gender=Masc,Number=Sing|PROPN|
+ИИ|ИИ|NOUN|Animacy=Inan,Case=Ins,Gender=Masc,Number=Sing||[AI-правка] ИИ — нарицательное сокращение, не имя собственное. Исходный alt: PROPN.
 и|и|CCONJ||
-ИИ|ИИ|NOUN|Animacy=Inan,Case=Nom,Gender=Masc,Number=Sing|PROPN|
+ИИ|ИИ|NOUN|Animacy=Inan,Case=Nom,Gender=Masc,Number=Sing||[AI-правка] ИИ — нарицательное сокращение, не имя собственное. Исходный alt: PROPN.
 не|не|PART||
 делает|делать|VERB|Aspect=Imp,Mood=Ind,Number=Sing,Person=3,Tense=Pres,VerbForm=Fin|
-ошибки|ошибка|NOUN|Animacy=Inan,Case=Gen,Gender=Fem,Number=Sing|NOUN:Case=Acc,Number=Plur|родительный при отрицании конкурирует с винительным мн. ч.
+ошибки|ошибка|NOUN|Animacy=Inan,Case=Acc,Gender=Fem,Number=Plur||родительный при отрицании конкурирует с винительным мн. ч. ; [AI-правка] Относительное местоимение «которые» подтверждает множественное число ошибок; форма «ошибки» — Acc Plur, Gen Sing в данном контексте исключён. Исходный alt: NOUN:Case=Acc,Number=Plur.
 за|за|ADP||
 которые|который|PRON|Case=Acc,Number=Plur|
 мы|мы|PRON|Case=Nom,Number=Plur,Person=1|
@@ -484,30 +484,30 @@ RUST|RUST|PROPN|Animacy=Inan,Case=Nom|NOUN|название языка, лати
 "|"|PUNCT||
 любим|любить|VERB|Aspect=Imp,Mood=Ind,Number=Plur,Person=1,Tense=Pres,VerbForm=Fin|
 "|"|PUNCT||
-С|С|PROPN|Case=Acc,Gender=Masc,Number=Sing||кириллическая «С» вместо латинской C
+С|С|PROPN|Case=Acc||кириллическая «С» вместо латинской C ; [Вопрос к человеку] Автор написал кириллическую «С» вместо латинской C (язык программирования). Сохранить поверхностную лемму С или нормализовать до C с пояснением? Согласовать с 86. ; Ручное решение: Решение А: сохраняем кириллическую С; имеется в виду язык программирования C; род и число не определяем.
 )|)|PUNCT||
 )|)|PUNCT||
 )|)|PUNCT||
 )|)|PUNCT||
 )|)|PUNCT||
 .|.|PUNCT||
-Скорее|скоро|ADV|Degree=Cmp||
-всего|всего|PART||PRON|
-С|С|PROPN|Case=Nom,Gender=Masc,Number=Sing||
+Скорее|скорее|ADV|Degree=Cmp||[Вопрос к человеку] Повтор «скорее всего»: применить решение для tok_id=19. ; Ручное решение: Решение Б: лемма скорее в модальном выражении; аналогично № 21.
+всего|всё|PRON|Animacy=Inan,Case=Gen,Gender=Neut,Number=Sing||[Вопрос к человеку] Повтор «скорее всего»: применить решение для tok_id=20. ; Ручное решение: Решение Б: сохраняем внутреннюю морфологию устойчивого выражения; аналогично № 22.
+С|С|PROPN|||[Вопрос к человеку] «С подобное»: предположительно С-подобное. Сохранить два токена по исходному написанию; лемма С или C? Падеж и UPOS первой части спорны, т.к. это раздельно написанный композит. ; Ручное решение: Решение Б: сохраняем кириллическую С и исходную токенизацию; нестандартное раздельное написание сложного прилагательного C-подобное. Граммемы компонента не определяем.
 подобное|подобный|ADJ|Case=Nom,Gender=Neut,Number=Sing|
 ,|,|PUNCT||
 с|с|ADP||
 сильно|сильно|ADV||
-урезанным|урезанный|VERB|Aspect=Perf,Case=Ins,Gender=Masc,Number=Sing,Tense=Past,VerbForm=Part,Voice=Pass|
+урезанным|урезать|VERB|Aspect=Perf,Case=Ins,Gender=Masc,Number=Sing,Tense=Past,VerbForm=Part,Voice=Pass||[AI-правка] При выбранном глагольном разборе причастия лемма — урезать. ; [Вопрос к человеку] «Урезанный синтаксис» — признак/лексикализованное ADJ или результат действия, VERB? Лемма урезать соответствует текущему VERB. ; Ручное решение: Решение А: страдательное причастие прошедшего времени.
 синтаксисом|синтаксис|NOUN|Animacy=Inan,Case=Ins,Gender=Masc,Number=Sing|
 .|.|PUNCT||
 ### 30563196
-Извини|извинить|VERB|Aspect=Perf,Mood=Imp,Number=Sing,Person=2,VerbForm=Fin|PART|вводное употребление
+Извини|извинить|VERB|Aspect=Perf,Mood=Imp,Number=Sing,Person=2,VerbForm=Fin||вводное употребление ; [AI-правка] «Извини» — самостоятельная реплика-побуждение, императив глагола, не частица. Исходный alt: PART.
 .|.|PUNCT||
 (|(|PUNCT||
 с|с|X||ADP|подпись «(с)», не предлог
 )|)|PUNCT||
-ИИ|ИИ|NOUN|Animacy=Inan,Case=Nom,Gender=Masc,Number=Sing|PROPN|подпись автора-ИИ
+ИИ|ИИ|NOUN|Animacy=Inan,Case=Nom,Gender=Masc,Number=Sing||подпись автора-ИИ ; [AI-правка] ИИ — нарицательное сокращение; подпись не превращает его в собственное имя. Исходный alt: PROPN.
 .|.|PUNCT||
 ### 30565282
 Интересный|интересный|ADJ|Case=Nom,Gender=Masc,Number=Sing|
@@ -520,14 +520,14 @@ RUST|RUST|PROPN|Animacy=Inan,Case=Nom|NOUN|название языка, лати
 решается|решаться|VERB|Aspect=Imp,Mood=Ind,Number=Sing,Person=3,Tense=Pres,VerbForm=Fin|
 ситуация|ситуация|NOUN|Animacy=Inan,Case=Nom,Gender=Fem,Number=Sing|
 ,|,|PUNCT||
-когда|когда|SCONJ||ADV|
+когда|когда|ADV|||[Вопрос к человеку] «Ситуация, когда аудитор дал PASS»: союз SCONJ или относительное наречие ADV? Предпочтение SCONJ, если придаточное определяет ситуацию целиком. ; Ручное решение: Решение Б: относительное наречие в определительном придаточном (ситуация, в которой…).
 аудитор|аудитор|NOUN|Animacy=Anim,Case=Nom,Gender=Masc,Number=Sing|
 дал|дать|VERB|Aspect=Perf,Mood=Ind,Gender=Masc,Number=Sing,Tense=Past,VerbForm=Fin|
-PASS|PASS|NOUN|Animacy=Inan,Case=Acc,Gender=Masc,Number=Sing||латинское несклоняемое
+PASS|PASS|NOUN|Animacy=Inan,Case=Acc||латинское несклоняемое ; [Вопрос к человеку] «Дал PASS»: NOUN (название результата проверки), X (вкрапление) или PROPN (буквальное имя статуса)? Род Masc и число Sing не подтверждены формой.
 ,|,|PUNCT||
 а|а|CCONJ||
 после|после|ADP||
-этого|это|PRON|Case=Gen,Gender=Neut,Number=Sing|DET|
+этого|это|PRON|Case=Gen,Gender=Neut,Number=Sing||[AI-правка] «После этого» — самостоятельное указательное местоимение, не определитель. Исходный alt: DET.
 код|код|NOUN|Animacy=Inan,Case=Nom,Gender=Masc,Number=Sing|
 в|в|ADP||
 ветке|ветка|NOUN|Animacy=Inan,Case=Loc,Gender=Fem,Number=Sing|
@@ -536,13 +536,13 @@ PASS|PASS|NOUN|Animacy=Inan,Case=Acc,Gender=Masc,Number=Sing||латинское
 ?|?|PUNCT||
 Проверка|проверка|NOUN|Animacy=Inan,Case=Nom,Gender=Fem,Number=Sing|
 как-то|как-то|ADV||
-привязана|привязать|VERB|Aspect=Perf,Case=Nom,Gender=Fem,Number=Sing,Tense=Past,VerbForm=Part,Voice=Pass||краткое страдательное причастие
+привязана|привязать|VERB|Aspect=Perf,Gender=Fem,Number=Sing,Tense=Past,Variant=Short,VerbForm=Part,Voice=Pass||краткое страдательное причастие ; [AI-правка] Краткое страдательное причастие: Variant=Short, Voice=Pass; падеж у краткой формы не выражается.
 к|к|ADP||
 конкретной|конкретный|ADJ|Case=Dat,Gender=Fem,Number=Sing|
 ревизии|ревизия|NOUN|Animacy=Inan,Case=Dat,Gender=Fem,Number=Sing|
 /|/|PUNCT||
-commit|commit|X||NOUN|иноязычное вкрапление без адаптации
-SHA|SHA|PROPN|Animacy=Inan,Case=Nom||латинское сокращение
+commit|commit|X|||иноязычное вкрапление без адаптации ; [Вопрос к человеку] «К конкретной ревизии / commit SHA»: X или NOUN у commit? Английская группа внутри русского текста, точные граммемы не выражены.
+SHA|SHA|X|||латинское сокращение ; [Вопрос к человеку] «commit SHA»: SHA — NOUN (название алгоритма/хеша), PROPN или X? Case=Nom сомнителен из-за управления «к» и английской группы.
 или|или|CCONJ||
 цикл|цикл|NOUN|Animacy=Inan,Case=Nom,Gender=Masc,Number=Sing|
 просто|просто|ADV||PART|

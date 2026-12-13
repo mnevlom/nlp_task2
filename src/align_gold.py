@@ -24,7 +24,7 @@ else:
 
 FIELDS = ["doc_id", "subset", "tok_id", "sent_id", "start", "end", "surface",
           "lemma", "upos", "feats", "alt", "note", "is_synthetic",
-          "start_exact", "end_exact"]
+          "start_exact", "end_exact", "annotation_status"]
 KNOWN_SUBSETS = {"dev", "holdout", "synthetic"}
 
 
@@ -78,8 +78,17 @@ def align(text: str, tokens: list[dict], doc_id: str) -> tuple[list[dict], list[
     return out, problems
 
 
+def load_human() -> dict[tuple[str, str], dict]:
+    path = GOLD / "human_review.csv"
+    if not path.exists():
+        return {}
+    with open(path, encoding="utf-8-sig") as fh:
+        return {(r["doc_id"], str(int(r["tok_id"]))): r for r in csv.DictReader(fh)}
+
+
 def main() -> None:
     ensure_dirs()
+    human = load_human()
     docs = {d["doc_id"]: d for d in read_jsonl(INTERIM / "comments_clean.jsonl")}
     manifest = json.loads((GOLD / "split_manifest.json").read_text(encoding="utf-8"))
     split_of = {str(x["comment_id"]): x["split"] for x in manifest["sample"]}
@@ -122,6 +131,9 @@ def main() -> None:
                 "alt": tok["alt"], "note": tok["note"], "is_synthetic": is_syn,
                 "start_exact": exact[0] if exact else "",
                 "end_exact": exact[1] if exact else "",
+                "annotation_status": ("human_verified"
+                                      if (doc_id, str(tok["tok_id"])) in human
+                                      else "agent_reviewed"),
             })
 
     for doc_id, toks in natural.items():
@@ -189,8 +201,11 @@ def main() -> None:
             "context": text[max(0, s - 45):e + 45].replace("\n", " "),
             "lemma": r["lemma"], "upos": r["upos"], "feats": r["feats"],
             "alt": r["alt"], "note": r["note"],
-            "agent_status": "agent_reviewed", "human_decision": "",
-            "human_comment": "",
+            "agent_status": r["annotation_status"],
+            "human_decision": human.get((r["doc_id"], str(r["tok_id"])),
+                                        {}).get("human_decision", ""),
+            "human_comment": human.get((r["doc_id"], str(r["tok_id"])),
+                                       {}).get("human_comment", ""),
         })
     with open(GOLD / "review_for_user.csv", "w", encoding="utf-8-sig",
               newline="") as fh:

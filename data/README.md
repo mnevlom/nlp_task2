@@ -15,10 +15,13 @@
 | `processed/corpus.jsonl` | итоговый корпус: 99 комментариев 4 публикаций | 237 КБ |
 | `processed/tokens.jsonl` | токенизация T0/T1 по всем 5 535 токенам | 1,4 МБ |
 | `processed/tokens_M0/M1/M2a/M2b.jsonl` | выходы всех морфоанализаторов с альтернативами | по 5,7 МБ |
-| `gold/gold_tokens.csv` | эталон: границы, лемма, UPOS, граммеры, координаты в `author_text_exact` (622 токена) | 60 КБ |
+| `gold/gold_tokens.csv` | эталон: границы, лемма, UPOS, граммеры, координаты, `annotation_status=human_verified` (622 токена) | 62 КБ |
 | `gold/synthetic_texts.csv` | 15 сконструированных текстов — единственный источник для synthetic | 3 КБ |
 | `gold/annotation_guidelines.md` | соглашение о разметке, статусы, формат `alt` | 6 КБ |
-| `gold/review_for_user.csv` | таблица для проверки человеком (пустые колонки решения) | 300 КБ |
+| `gold/human_review.csv` | ревью пользователя: 622 строки, решения `+` / `fix`, пояснения | 235 КБ |
+| `gold/human_overrides.csv` | 99 принятых правок «агентский эталон → решение» | 40 КБ |
+| `gold/human_review_stats.json` | счётчики: 38 ручных решений, 61 принятая AI-правка | — |
+| `gold/review_for_user.csv` | та же таблица с заполненными решениями | 300 КБ |
 | `gold/gold_annotations.tsv`, `gold_synthetic.tsv` | исходная разметка в текстовом виде | 37 КБ |
 | `gold/doc_texts.json`, `gold/sample_texts.txt` | тексты размеченных комментариев | — |
 | `gold/split_manifest.json`, `gold/gold_alignment_report.json` | правило выборки, dev/holdout, отчёт выравнивания | — |

@@ -21,7 +21,8 @@ CACHE = ROOT / "data/raw/html"
 STEPS = [
     ("src/collect.py", "Разбор HTML (кэш или сеть)", ["--from-cache"]),
     ("src/selection.py", "Отбор корпуса (замороженный состав)", []),
-    ("src/gold_audit.py", "Аудит эталона и журнал ревизий", []),
+    ("src/gold_audit.py", "Агентский аудит эталона и журнал ревизий", []),
+    ("src/apply_human_review.py", "Применение человеческого ревью (постоянный слой)", []),
     ("src/preprocess.py", "Предобработка, карта координат, предложения", []),
     ("src/tokenizer.py", "Токенизация T0 / T1 / T2", []),
     ("src/morphology.py", "M0, M0raw, M0_T2, M1, M2a, M2b, M2c", []),
